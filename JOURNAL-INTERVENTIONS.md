@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-28 — Bruit!Bruit! · Canevas sonore Beat 01
+
+Canevas HTML autonome de la Zone Beat intégré à une copie de Bloc dub v4. Quatre pistes, seize pas par piste, frappes pré-rendues du moteur DRUMS ZuluTek, banque WEST et balance voix/sample en direct. Transport, édition pendant la lecture, mélange, coupure individuelle et réouverture d’une copie exportée vérifiés sur hôte. À éprouver sur Redmi en vue normale et agrandie. [Fiche de livraison du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/81d5b9797d584bff73d8ca6b1da568f350372bbf/projets/bruit-bruit/audio-blocs-et-garage.md#canevas-beat-01--essai-sonore-et-tactile-du-28-novembre-2026)
+
 ## 2026-11-28 — Bruit!Bruit! · Interface et écoute du mode drum
 
 HammerHead de Bram Bos inspire l’ergonomie du mode Beat. La façade Bloc dub v4 de Bruit!Bruit! reste la référence graphique. Flying Zulu précise que l’écoute et l’ergonomie doivent être éprouvées ensemble dans la Zone. [Référence et premier essai prévu sur Redmi](https://github.com/FlyingZulu/Atelier-zulu/blob/15f375793746fdcbc341b599de3a72ebf537630d/projets/bruit-bruit/audio-blocs-et-garage.md#beat--sources-des-quatre-pistes)
