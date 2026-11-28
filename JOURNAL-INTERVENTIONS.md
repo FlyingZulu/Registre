@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-28 — Bruit!Bruit! · Superposition et MIX par piste Beat
+
+Flying Zulu tranche le point laissé ouvert lors du premier échange. Une frappe déclenche ensemble une voix de percussion ZuluTek et un sample de Bruit!Bruit!. Chacune des quatre pistes possède sa propre balance entre les deux sources. Le raccord et l’essai d’écoute sur Redmi sont documentés. La validation porte sur le comportement souhaité. [Fiche du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/5fdff4009c7d1398c4e5a3a1e5ccc8b2ad9b8985/projets/bruit-bruit/audio-blocs-et-garage.md#beat--sources-des-quatre-pistes)
+
 ## 2026-11-28 — Bruit!Bruit! · Sources des quatre pistes Beat
 
 Flying Zulu confirme le choix par piste entre voix de percussion ZuluTek et sample de Bruit!Bruit!. La superposition des deux sur une même frappe reste ouverte. Le premier essai sur Redmi portera sur un rythme mixte et le CUT d’une seule piste. Décision de conception, écoute à venir. [Décision et essai du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/96c0a4c210e1c022788a2aac34881ececf15e58e/projets/bruit-bruit/audio-blocs-et-garage.md#beat--sources-des-quatre-pistes)
