@@ -1,5 +1,15 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-28 — Bruit!Bruit! · UI Bloc dub validée, préparation du banc audio
+
+Flying Zulu retient la façade **Bloc dub v4** comme référence de travail. Le canevas autonome et son image sont archivés à l’identique dans la branche projet de l’Atelier. La fiche de portage renvoie à cette version et prend en compte huit samples et huit loopers.
+
+- **Vérifié sur hôte.** Deux accès aux mêmes réglages de Turntable, retour au côté A/B choisi, CUT momentané ou maintenu, sens Hamster, échange des côtés, menu Pitch distinct du potard et rappel des valeurs. Le sélecteur de source REC reste à raccorder.
+- **Documenté pour le Garage.** Carte des ports avec sens, types, conditions et observations à relever. Elle distingue capture, écoute, rééchantillonnage, rendu de capsule et rappels MIDI. Les sources donneuses du Garage sont identifiées dans la fiche.
+- **À éprouver.** Capture d’un slot, scratch à deux mains sur une boucle indépendante et comparaison écoute/export sur le Redmi puis le FM-1. Validation audio en attente. Cette intervention porte sur la documentation et l’archivage de la façade.
+
+[Fiche de reprise et essais](https://github.com/FlyingZulu/Atelier-zulu/blob/3b893af25fc588ad683f53fdd9e17541b850e805/projets/bruit-bruit/audio-blocs-et-garage.md) · [Entrée du chantier Android](https://github.com/FlyingZulu/ZuluTek/blob/73455205e4c067c5e65cccec7b83d8d544ff8fdf/docs/bruit-bruit/README.md)
+
 ## 2026-11-26 — EAST 0195 et WEST 0036 · Looper MIDI du Garage
 
 Outil du Garage à quatre slots dans les deux variantes. Maintien et glissé bas pour armer, tap au relâchement pour démarrer et terminer l’enregistrement, tap d’un slot rempli pour basculer le mute. Coupe au dernier temps complet (5,5 → 5), de 1 temps à 64 pas. Le tempo global conserve la phase des loops et sert d’horloge optionnelle indépendante au Turing et à l’ARP. Inspiration [Roland SP-404MKII BPM SYNC](https://static.roland.com/manuals/sp-404mk2_reference_v4/en-US/7886580378450315.html).
