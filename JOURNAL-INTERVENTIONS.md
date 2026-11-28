@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-28 — Bruit!Bruit! · Sources des quatre pistes Beat
+
+Flying Zulu confirme le choix par piste entre voix de percussion ZuluTek et sample de Bruit!Bruit!. La superposition des deux sur une même frappe reste ouverte. Le premier essai sur Redmi portera sur un rythme mixte et le CUT d’une seule piste. Décision de conception, écoute à venir. [Décision et essai du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/96c0a4c210e1c022788a2aac34881ececf15e58e/projets/bruit-bruit/audio-blocs-et-garage.md#beat--sources-des-quatre-pistes)
+
 ## 2026-11-28 — Bruit!Bruit! · UI Bloc dub validée, préparation du banc audio
 
 Flying Zulu retient la façade **Bloc dub v4** comme référence de travail. Le canevas autonome et son image sont archivés à l’identique dans la branche projet de l’Atelier. La fiche de portage renvoie à cette version et prend en compte huit samples et huit loopers.
