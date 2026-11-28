@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-28 — Bruit!Bruit! · Zone verticale Beat 02
+
+Bandeau de modes sous le BPM, commandes de jeu de Beat et Turing, et vérification des calques hérités. Contrôle sur navigateur 393 × 795. Essai sur Redmi en attente. [Garage et règle de vérification à chaque itération](https://github.com/FlyingZulu/Atelier-zulu/blob/d97587ca80b957534f827a7f60da2e3be5c45709/projets/grille-gestes-garage.md)
+
 ## 2026-11-28 — Bruit!Bruit! · Canevas sonore Beat 01
 
 Canevas HTML autonome de la Zone Beat intégré à une copie de Bloc dub v4. Quatre pistes, seize pas par piste, frappes pré-rendues du moteur DRUMS ZuluTek, banque WEST et balance voix/sample en direct. Transport, édition pendant la lecture, mélange, coupure individuelle et réouverture d’une copie exportée vérifiés sur hôte. À éprouver sur Redmi en vue normale et agrandie. [Fiche de livraison du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/81d5b9797d584bff73d8ca6b1da568f350372bbf/projets/bruit-bruit/audio-blocs-et-garage.md#canevas-beat-01--essai-sonore-et-tactile-du-28-novembre-2026)
