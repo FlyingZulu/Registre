@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-28 — Bruit!Bruit! · Interface et écoute du mode drum
+
+HammerHead de Bram Bos devient la référence demandée pour l’interface de Beat. Flying Zulu précise que l’écoute et l’ergonomie doivent être éprouvées ensemble dans la Zone. [Référence et premier essai prévu sur Redmi](https://github.com/FlyingZulu/Atelier-zulu/blob/a9f42dc598702a8461b8afd746e7f3546d7dc5df/projets/bruit-bruit/audio-blocs-et-garage.md#beat--sources-des-quatre-pistes)
+
 ## 2026-11-28 — Bruit!Bruit! · Superposition et MIX par piste Beat
 
 Flying Zulu tranche le point laissé ouvert lors du premier échange. Une frappe déclenche ensemble une voix de percussion ZuluTek et un sample de Bruit!Bruit!. Chacune des quatre pistes possède sa propre balance entre les deux sources. Le raccord et l’essai d’écoute sur Redmi sont documentés. La validation porte sur le comportement souhaité. [Fiche du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/5fdff4009c7d1398c4e5a3a1e5ccc8b2ad9b8985/projets/bruit-bruit/audio-blocs-et-garage.md#beat--sources-des-quatre-pistes)
