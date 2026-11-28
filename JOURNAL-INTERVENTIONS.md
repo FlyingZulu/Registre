@@ -2,7 +2,7 @@
 
 ## 2026-11-28 — Bruit!Bruit! · Interface et écoute du mode drum
 
-HammerHead de Bram Bos devient la référence demandée pour l’interface de Beat. Flying Zulu précise que l’écoute et l’ergonomie doivent être éprouvées ensemble dans la Zone. [Référence et premier essai prévu sur Redmi](https://github.com/FlyingZulu/Atelier-zulu/blob/a9f42dc598702a8461b8afd746e7f3546d7dc5df/projets/bruit-bruit/audio-blocs-et-garage.md#beat--sources-des-quatre-pistes)
+HammerHead de Bram Bos inspire l’ergonomie du mode Beat. La façade Bloc dub v4 de Bruit!Bruit! reste la référence graphique. Flying Zulu précise que l’écoute et l’ergonomie doivent être éprouvées ensemble dans la Zone. [Référence et premier essai prévu sur Redmi](https://github.com/FlyingZulu/Atelier-zulu/blob/15f375793746fdcbc341b599de3a72ebf537630d/projets/bruit-bruit/audio-blocs-et-garage.md#beat--sources-des-quatre-pistes)
 
 ## 2026-11-28 — Bruit!Bruit! · Superposition et MIX par piste Beat
 
