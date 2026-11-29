@@ -1,5 +1,19 @@
 # Journal des interventions — ZuluTek Android
 
+<a id="vinyle-015"></a>
+
+## 2026-11-29 — Bruit!Bruit! · Banc vinyle 01.5, correction du grain et livraison Redmi
+
+**Retour avant correction.** Flying Zulu a pu charger un de ses samples et juge le suivi du disque plutôt fidèle. Le défaut prioritaire concerne le son pendant les poussées rapides, les allers-retours vifs et l’accélération du plateau. Les microgestes lents se sont améliorés et gardent un léger grain.
+
+**Livré.** Filtre anti-repliement plus sélectif à grande vitesse et interpolation sur 24 points à très basse vitesse. Trajectoire tactile identique à 01.4. Le banc conserve son repère blanc et son menu ···. La pastille orange, ajoutée au prototype, a été retirée. Les choix d’habillage et l’emplacement définitif du menu concernent la réintégration dans la façade complète, après le débrief sonore.
+
+**Vérifié.** Comparaison des lecteurs extraits des deux APK à 44,1 et 48 kHz. À 48 kHz, le parasite à 16 kHz d’une source de 4 kHz poussée à ×8 passe de −19,9 à −83,7 dB par rapport à l’entrée. Sur les portions rapides d’allers-retours à ±8×, il passe de −19,9 à −61,0 dB. En frottement simulé à 1/48 de la vitesse nominale, la première image parasite passe de −10,6 à −77,7 dB par rapport à la tonalité lue. Rotation nominale, CUT à 1 ms, arrêt, inversion, silence sur tampon constant, accès aux réglages et à l’aide vérifiés sur banc. La signature Android couvre notamment l’API 29, certificat identique à la 01.4. Le ZIP contient le même binaire.
+
+**Publication.** APK autonome `1.5-test`, code 5, paquet `com.flyingzulu.bruitbruit.vinyle`. Source publiée `750d1423cf63b6c04aabc9c8e481c4ea88cebd93`. SHA-256 de l’APK `0489fb8795f0a3983f86d150b89deec233f291b182097671f55aa9bd797a08e9`. [Téléchargement dans Brave](https://bruit-bruit-banc-vinyle-01.confidentfield16.chatgpt.site/android.html) · [Handoff du banc](https://chatgpt.com/library?file_id=libfile_fde3_f-856cd67a65d481918e7035dc327475cc_49eb179c2df08191992effac39907316&account_id=personal)
+
+**À essayer sur Redmi.** Sur le même sample sec, pousser et inverser rapidement, comparer avec le plateau seul à pitch +50 %, puis frotter très lentement sur quelques millimètres. Noter le geste précis et ce qui s’entend. Latence, fluidité sur appareil et Shinobi physique restent à confirmer. [Grille du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/grille-gestes-garage.md#banc-vinyle)
+
 <a id="banc-vinyle-01-4"></a>
 
 ## 2026-11-29 — Bruit!Bruit! · Banc vinyle 01 à 01.4 et livraison dans Brave
