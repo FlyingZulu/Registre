@@ -1,5 +1,30 @@
 # Journal des interventions — ZuluTek Android
 
+<a id="banc-vinyle-01-4"></a>
+
+## 2026-11-29 — Bruit!Bruit! · Banc vinyle 01 à 01.4 et livraison dans Brave
+
+**Décision de jeu.** Flying Zulu privilégie la précision du scratch et du CUT pour le live. La source d’essai est un sample importé et décodé en mémoire. Le son est propre par défaut. Le grain « vieux vinyle » reste facultatif. La compression était une latitude donnée pour préserver le geste. Le correctif livré agit sur la lecture du sample et le suivi du doigt, sans ajouter de compression. Le pilotage des effets par la platine reste un usage distinct, et l’entrée audio en direct une piste pour plus tard.
+
+| Version du banc | Évolution | Résultat connu |
+| --- | --- | --- |
+| 01 · prototype HTML | À pitch neutre, la platine tourne à 33⅓ tr/min, soit un tour en 1,8 s. Le doigt déplace la tête de lecture dans les deux sens et la seconde main actionne le CUT. L’affichage suit la position audio. La waveform du tour courant est redessinée sans accumulation et peut être masquée. L’animation est plafonnée à 30 images/s. | Flying Zulu apprécie la sensation générale et valide la possibilité de masquer la waveform. Doigt posé, les très petits mouvements lents produisent des craquements numériques. Il demande un repère qui reste visible. |
+| 01.2 · APK `1.2-test`, code 2 | Lissage entre relevés tactiles, suppression de la composante continue pendant le scratch, raccord adouci des boucles courtes et trait blanc mobile même waveform masquée. | Essais logiciels à 44,1 et 48 kHz. Sur le Redmi, Flying Zulu entend une amélioration insuffisante et ses WAV et MP3 personnels ne se chargent pas. |
+| 01.3 · APK `1.3-test`, code 3 | Le sélecteur Android ouvre le fichier choisi et le décode une fois en PCM. Un refus conserve le sample précédent. Lecture inspirée du SC1000, avec vitesse signée continue, niveau qui décroît à l’arrêt, interpolation cubique sur quatre points à faible vitesse et filtrage anti-repliement en lecture rapide. | Un WAV stéréo 24 bits et un MP3 ont été décodés avec le lecteur de l’APK en navigateur. À ±4× sur signal d’essai, le repliement a diminué de 74 à 75 dB face à la version précédente. Ces mesures ne qualifient pas le toucher sur téléphone. |
+| 01.4 · APK `1.4-test`, code 4 | Trois skins, **Simple**, **Studio** et **Graffiti**. Six couleurs de disque et six couleurs de waveform, mémorisées séparément. Le trait blanc tourne avec le vinyle. Sur la pastille fixe, toucher lance ou freine, maintenir 650 ms ouvre le menu, glisser engage le scratch. Le menu peut détecter les périphériques USB et apprendre un CC, une note ou un pitch bend pour le CUT, avec sens inversable. | Gestes des trois skins et mémorisation vérifiés en navigateur. CUT et inversion vérifiés sur messages MIDI simulés. Le moteur audio embarqué et le certificat de signature sont identiques à ceux de la 01.3. |
+
+**Références.** Koala DECKARD, Shinobi DJ et Traktor ont été cités comme références d’usage. Le lecteur du SC1000 documente la relation entre mouvement, sens et restitution du PCM. La WOW & Flutter de Headache Sound sert de comparaison au toucher. Pour le Shinobi Fader, le branchement USB et le fonctionnement avec Shinobi DJ sont documentés. Le port et le message émis par l’exemplaire de Flying Zulu restent à relever. [Lecteur du SC1000](https://github.com/rasteri/SC1000/blob/master/software/player.c) · [Documentation Shinobi](https://www.nkyc-lab.com/faq)
+
+**Livraison.** Pour les essais sur son Redmi, Flying Zulu demande de reprendre la page privée de téléchargement dans Brave. La page du Banc vinyle a été publiée avec `Bruit-Bruit-Vinyle-01.4.apk` et un ZIP de secours. La publication et l’essai sur téléphone sont consignés séparément. [Télécharger la 01.4](https://bruit-bruit-banc-vinyle-01.confidentfield16.chatgpt.site/android.html) · [Procédure et message de livraison](https://github.com/FlyingZulu/Atelier-zulu/blob/main/methodes/README.md#apk-brave)
+
+**À rejouer sur le Redmi Note 8 Pro, Android 10, avec la 01.4.**
+
+1. Importer un WAV personnel puis un MP3. Relever le fichier concerné et le message affiché si le chargement échoue.
+2. Sur la même syllabe, CUT ouvert et son propre, avancer et reculer de quelques millimètres très lentement, immobiliser le doigt puis revenir vite sur l’attaque. Signaler à quel instant un craquement s’entend.
+3. Brancher le Shinobi Fader en USB OTG, ouvrir le menu Platine et déplacer le fader. Relever le port et le message détectés, puis vérifier à l’oreille la coupure et son inversion.
+
+[Gestes et résultats du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/grille-gestes-garage.md#banc-vinyle)
+
 ## 2026-11-29 — Bruit!Bruit! · Platine XY et mémoires de Kit
 
 Façade 02 éditable. Le menu Turntable couvre la sélection multiple de sources, le Master, les bandeaux FX assignés, les paramètres FX directs et le pad XY. Quatre points sur les sillons, indépendants de la page du bas, donnent accès à FX1–3 et HOLD. Les Kits disposent d’une écriture explicite et d’un rappel de la configuration musicale représentée dans le canevas. Distinction entre Kit global et Snap de jeu consignée. Contrôles navigateur réussis sur les gestes de la platine, les trois formats portrait, les valeurs momentanées ou tenues, l’indépendance du Delay et le rappel de deux Kits après réouverture. Manipulation au pouce et restitution audio à vérifier sur appareil. [Décisions et contrôles](https://github.com/FlyingZulu/Atelier-zulu/blob/c8431e642a0cc7638b68cb549055bbedd131e507/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md)
