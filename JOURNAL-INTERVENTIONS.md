@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Retouches de la façade 02
+
+Libellés Beat / PCM / Turing / Brain / FX, dé dans le coin supérieur gauche du Delay, fondamentales fuchsia et halo des commandes actives. Le petit HOLD à pourtour strié passe du blanc à l’orange lumineux pendant le maintien des Samples. La copie éditable a été mise à jour et testée dans le navigateur en trois formats portrait, notamment le cas de deux Samples maintenus puis libérés individuellement. Aspect sur Redmi à valider. [Fiche de façade](https://github.com/FlyingZulu/Atelier-zulu/blob/9bca70da4930560bd49aea58c65ee0f16f6c4612/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#reprise-visuelle-sur-bloc-dub-v4)
+
 ## 2026-11-29 — Bruit!Bruit! · Façade 02 éditable sur Bloc dub v4
 
 Reprise du fichier source de la v4. Façade 01 écartée pour son déplacement des Loops et des Kits. Sur la 02, ces blocs conservent leurs positions. Ligne des modules, dé sous le burger, petit panneau FX en carré avec ses quatre sélecteurs, HOLD des Samples et anneau de Cutoff master intégrés au canevas. La fiche distingue les décisions de fonctionnement, les placements proposés en éditeur et les écoutes à venir. Comparaison des régions de référence au pixel près et essais de gestes, édition et export/import dans le navigateur hôte. Le confort au pouce reste à essayer sur le Redmi avant la revue de Beat agrandi. [Fiche et canevas éditable](https://github.com/FlyingZulu/Atelier-zulu/blob/44746af303ba857802ea6d4b67d8169c474ad137/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#reprise-visuelle-sur-bloc-dub-v4)
