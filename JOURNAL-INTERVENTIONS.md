@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Un groupe Sidechain dans Choke
+
+Flying Zulu demande un groupe partagé dont le leader fait pomper les autres membres pendant que leur lecture se poursuit. La fiche distingue la demande et la proposition de commande Pump, à valider avant la maquette du menu. Le réglage à l’oreille viendra sur APK. [Fiche dans l’Atelier](https://github.com/FlyingZulu/Atelier-zulu/blob/8406520fe917fec5899603a005e5bea7e0a81287/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#groupes-de-choke-communs-aux-samples-et-à-beat)
+
 ## 2026-11-29 — Bruit!Bruit! · Kick leader et continuité de la boucle Sample
 
 Flying Zulu précise que le kick leader rend temporairement inaudible le Sample en boucle de son groupe. Le lecteur avance pendant chaque frappe. La boucle se réentend à sa position courante à la fin du son du kick. Essai à réaliser sur Redmi avec une boucle parlée, des frappes manuelles et séquencées et HOLD actif. [Règle et essai](https://github.com/FlyingZulu/Atelier-zulu/blob/ce4f7a18861ef3b01b75d33c24e731142f689a60/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#groupes-de-choke-communs-aux-samples-et-à-beat)
