@@ -25,6 +25,8 @@ Le test de repliement de la 01.5 est rejoué. À 48 kHz en ×8 stable, le parasi
 
 **Sur Redmi.** Charger le même sample, journal actif, patine coupée. Pousser puis inverser deux fois sur l’attaque, frotter très lentement et transmettre le journal en indiquant le geste concerné. Fidélité musicale, fluidité, presse-papiers et partage du fichier à confirmer. [Téléchargement Brave](https://bruit-bruit-banc-vinyle-01.confidentfield16.chatgpt.site/android.html) · [Grille du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/grille-gestes-garage.md#banc-vinyle)
 
+**Retour Redmi du 29 novembre, après livraison.** La prise horodatée de 16,93 s comporte 344 commandes. Aucune inversion en attente remplacée. Pendant une poussée continue, la vitesse chute de ×2,483 à ×0,1165 puis remonte à ×1,6267. Le rejeu au rythme des commandes reçues reproduit le creux sur le moteur extrait de l’APK. Un deuxième rejeu confirme que le lâcher peut retarder la reprise du plateau. Ces constats portent sur le mouvement de la tête ; l’appréciation sonore de la prise attend le retour de Flying Zulu. [Passages et contre-essais dans la grille du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/grille-gestes-garage.md#vinyle-016-prise-redmi)
+
 <a id="vinyle-015"></a>
 
 ## 2026-11-29 — Bruit!Bruit! · Banc vinyle 01.5, correction du grain et livraison Redmi
