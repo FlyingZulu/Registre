@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Retouche de SHIFT et lisibilité de l’empreinte
+
+Façade 02 éditable. Empreinte grisée agrandie d’environ 14 %. SHIFT réduit de 8 % et décalé vers l’angle inférieur droit de son panneau. Vérifications sur le canevas en navigateur tactile simulé, en tenant SHIFT au centre ou près des bords pour ouvrir les pages Sample, Loop et Probi. Comparaison avant/après du dessin et contrôle des limites dans trois formats portrait. À essayer sur Redmi pour le confort du pouce et la lisibilité de l’empreinte en jeu. [Fiche de façade](https://github.com/FlyingZulu/Atelier-zulu/blob/3fcde24d040698cbbfcb37f50225d9641e554077/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#reprise-visuelle-sur-bloc-dub-v4)
+
 ## 2026-11-29 — Bruit!Bruit! · Empreinte des boutons et dé du Delay
 
 Façade 02. Une empreinte digitale grisée signale les boutons enclenchés. HOLD, blanc au repos, répond désormais en orange dès qu’on le touche, y compris lors d’une tape seule. Avec un ou plusieurs Samples maintenus, son halo orange reste visible jusqu’à leur libération. Le dé du Delay se rapproche légèrement de l’angle supérieur gauche. Essais tactiles simulés en navigateur réussis pour le dé local, SHIFT + dé, HOLD seul, le maintien de deux Samples puis leur libération. Les emplacements des quatre potards du Delay sont vérifiés par comparaison d’images. Contraste et accès au pouce à apprécier sur Redmi. [Fiche de façade](https://github.com/FlyingZulu/Atelier-zulu/blob/6f90cd0944424722a0fd4fd593b5427cb9c8f87a/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#reprise-visuelle-sur-bloc-dub-v4)
