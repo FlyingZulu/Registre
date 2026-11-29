@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Mini-dé Probi de Beat
+
+Décision de fonctionnement de Flying Zulu. Beat comporte un seul mini-dé. La tape déclenche un tirage sur les cibles de la piste, le maintien arme Probi au relâchement et SHIFT + mini-dé ouvre ses réglages. Le seuil de maintien reste à confirmer. L’extension à Grain est en discussion. Essai Redmi à réaliser après implémentation. [Fiche de fonctionnement](https://github.com/FlyingZulu/Atelier-zulu/blob/0c6191b9057b9a066e9e27372e141a2361062f68/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md)
+
 ## 2026-11-29 — Bruit!Bruit! · Décisions de reprise, design différé
 
 Flying Zulu écarte la dernière maquette Panel et reprendra le design ultérieurement. Bloc dub v4 demeure la référence visuelle et Beat 02 la référence de comportement Beat validée. L’Atelier consigne les gestes REC, les huit Samples et leur HOLD, les Loops audio/MIDI/motions, le choix de Merge, la capture Pre/Post FX, le PCM inspiré d’EAST, Turing, Brain, les trois boards et leurs trois XY communs. Le bilan distingue les essais hôte sur Garage 0001 et les arbitrages encore ouverts. Intervention documentaire, sans nouvelle APK ni essai matériel. [Compte-rendu de reprise](https://github.com/FlyingZulu/Atelier-zulu/blob/c0fb0dace7e3210498550020758bab048c6d6aed/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md).
