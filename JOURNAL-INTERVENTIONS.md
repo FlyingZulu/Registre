@@ -1,5 +1,21 @@
 # Journal des interventions — ZuluTek Android
 
+<a id="bribri-0113"></a>
+
+## Bruit!Bruit! · façade globale et Garage · APK 1.13-test (13)
+
+Les pads de la façade atteignent les entrées audio du Garage Bruit-Bruit-Garage-0001. Beat et la platine se jouent ensemble. Brain donne accès au mix des quatre pistes, au routage des huit slots de samples vers Direct ou six effets, à l’apprentissage MIDI et à la carte BLOK. La carte présente les liaisons de référence. Le câblage libre entre tous les BLOK reste à réaliser.
+
+**Façade.** CUT agit sur le son et le repère devient rouge pendant que le vinyle tourne. Les HOLD des trois pads FX sont indépendants. Le bouton sous le gros pitch sélectionne Page ou Vinyle et rappelle la valeur associée. Les quatre cues sont resserrés sur le bord extérieur, REV se trouve entre Wow et Flutter. Le geste de spin conserve un sens et un dosage. Le mode spectral dispose d’un traitement FFT stéréo de 512 points.
+
+**Vérifications.** Sur la façade mobile et les ressources de l’APK, les huit pads arrivent au master. Couper les quatre pistes Beat ramène leur mix au silence, puis le rétablir restitue le signal. Arrêter Beat laisse la platine tourner. Les six traitements Stutter, BPM Loop, Loop↔, Loop LP, Stut LP et Rev LP modifient le signal témoin et le retour à Direct annule la différence. L’apprentissage d’un CC et la saisie de notes MIDI ont été exercés avec des événements simulés, puis l’affectation a été retrouvée après rechargement. Le gel spectral restitue les deux partiels du signal d’essai à 44,1 et 48 kHz. La signature Android a été contrôlée pour les API 26, 29, 30 et 33, avec le même certificat que la 01.12. L’écoute et le toucher sur Redmi restent à valider.
+
+**Prochaine étape du raccordement.** Turing attend la vérification audio/MIDI de N.TU.1 et N.TU.2 avec le moteur de référence. Turbo PCM attend le portage des deux oscillateurs et du mélangeur EAST. Les références Garage sont EAST 0188 et WEST 0029. Le commit moteur indiqué dans la passation, `808b4f2fd298be4674dbfe629b46f815b2a9e7ef`, n’a pas été retrouvé dans les dépôts consultés. Le lecteur de samples de cette livraison peut déjà être testé.
+
+**Traçabilité.** Commit de livraison `39cf84f6886a9bcff1ddcd1619495e97a3a2af18`. SHA-256 de l’APK `9d522b7e7ee3114fb5a7354606217fa122a1b951f4790d41dac9040aeeabddf8`.
+
+[Grille des gestes sur Redmi](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/grille-gestes-garage.md#bribri-0113) · [Téléchargement dans Brave](https://bruit-bruit-banc-vinyle-01.confidentfield16.chatgpt.site/android.html)
+
 <a id="vinyle-0112"></a>
 
 ## Bruit!Bruit! · première intégration du vinyle en façade globale
