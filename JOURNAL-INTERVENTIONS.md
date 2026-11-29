@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Façade 02 éditable sur Bloc dub v4
+
+Reprise du fichier source de la v4. Façade 01 écartée pour son déplacement des Loops et des Kits. Sur la 02, ces blocs conservent leurs positions. Ligne des modules, dé sous le burger, petit panneau FX en carré avec ses quatre sélecteurs, HOLD des Samples et anneau de Cutoff master intégrés au canevas. La fiche distingue les décisions de fonctionnement, les placements proposés en éditeur et les écoutes à venir. Comparaison des régions de référence au pixel près et essais de gestes, édition et export/import dans le navigateur hôte. Le confort au pouce reste à essayer sur le Redmi avant la revue de Beat agrandi. [Fiche et canevas éditable](https://github.com/FlyingZulu/Atelier-zulu/blob/44746af303ba857802ea6d4b67d8169c474ad137/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#reprise-visuelle-sur-bloc-dub-v4)
+
 ## 2026-11-29 — Bruit!Bruit! · Sidechain après atténuation, avant mute de piste
 
 Flying Zulu fixe le point de prélèvement du leader. Une atténuation reçue en amont diminue la pompe qu’il produit. Le mute manuel de sa piste le retire du mix tout en laissant ses frappes piloter les groupes. La fiche prévoit une comparaison sur APK Redmi avec le même motif, kick audible puis muté, et une atténuation appliquée pendant le mute. [Règle et essai](https://github.com/FlyingZulu/Atelier-zulu/blob/202f10f2c4f15b122bce9c380389f1c83b1c8dd6/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#groupes-de-choke-communs-aux-samples-et-à-beat)
