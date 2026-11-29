@@ -1,5 +1,27 @@
 # Journal des interventions — ZuluTek Android
 
+<a id="vinyle-0110"></a>
+
+## Bruit!Bruit! · Vinyle 01.10 · passages d’une vitesse à l’autre
+
+**29 novembre 2026. Retour du Redmi, APK 1.9-test (9).** Flying Zulu trouve les frottements « beaucoup mieux ». Il entend encore certaines transitions quand la main accélère et quand elle revient vers un mouvement plus lent. Il imagine une tête pour les micro-mouvements, une autre pour les gestes amples. Le point d’écoute est la continuité d’une syllabe tenue sous le doigt.
+
+**Ce que montre la prise.** WAV stéréo `how to unlock.wav`, 48 kHz, 44,7528 s. Autour des ordres 702 à 704, les points tactiles restent espacés de 16,6 à 16,7 ms. Les réceptions successives côté moteur sont espacées de 21,34, 10,66 et 21,34 ms. La vitesse sonore calculée passe notamment de +0,5729× à +0,3393× puis +0,5683×. Les 687 remplacements concernent les trajets en cours. Le compteur des segments en attente remplacés vaut zéro. La trace suit la tête et le pic dans le tampon rendu. L’instant précis du défaut perçu, les coupures du pilote et la latence acoustique restent indéterminés.
+
+**Changement sur le banc autonome 1.10-test (10).** Une seule tête lit le PCM. Pour les points successifs, le moteur compare le temps entre les points du doigt et le temps entre les réceptions. Dans la plage intermédiaire, il corrige l’échéance du trajet vers la position demandée. La correction temporelle du décalage est bornée à ±7 ms autour de 25 ms avec un plancher de 22 ms à plein effet. Son poids diminue aux vitesses extrêmes. Le coefficient qui fait suivre le doigt à la tête rejoint sa nouvelle valeur en 4 ms sur les raccords de geste réguliers. Les échantillons de la syllabe continuent de provenir d’une seule position. Source de la livraison `d4bd8c6dfaffcab0d5e889f5f7443d51b3fbc833`.
+
+| Comparaison sur les moteurs des deux APK signés | 1.9 | 1.10 |
+| --- | --- | --- |
+| Vitesse maximale moins minimale de 19 501,33 à 19 562,67 ms, mêmes déplacements et réceptions à 48 kHz, signal de substitution | 0,266× | 0,157× |
+| Plus grande variation de vitesse entre deux échantillons, de 4 810,67 à 5 024 ms, ralentissement puis demi-tour | 0,158× | 0,0037× |
+| Franchissement de zéro sur ce demi-tour, temps de trace | 4 913,27 ms | 4 914,02 ms |
+| Balayage synthétique de 0,06× à 5,2× et retour avec réceptions irrégulières. Erreur RMS de vitesse après alignement optimal, plage 0,15 à 2× | 0,131× | 0,019× |
+| Retard ajusté sur ce même balayage, plage 0,15 à 2×, après retrait du délai simulé de livraison des points | 22,5 ms | 26 ms |
+
+Le rejeu reprend deux extraits, avec un début de trajectoire local, puis continue jusqu’à l’arrêt exact au repère. Cinq vitesses de l’extrait en 1.9 concordent avec les relevés du Redmi à moins de 0,0005×. Les contrôles passent également à 44,1 kHz. Le test synthétique mesure un compromis de suivi du geste. Il ne mesure pas le délai entre le doigt et le haut-parleur. Contrôles complémentaires sur les APK : lecture stéréo, lecture rapide, CUT, relâchement, repos, journal et signature Android 10 avec le certificat de la 1.9. SHA-256 de l’APK 1.10 `5cd2805c6a07492621dd7cd939df32147964c29c4f1955a2ee9aae3b92ec7abe`.
+
+**Piste pour Grain, à reprendre après validation du vinyle.** Le suivi horodaté pourrait piloter le centre de lancement des prochains grains pendant une accélération. Pour le tester, garder la même taille, densité, enveloppe et hauteur des grains, et comparer sur la même consonne. L’essai 1.10 porte sur le vinyle seul. [Gestes à rejouer sur le Redmi](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/grille-gestes-garage.md#vinyle-0110)
+
 ## Vinyle 01.9 · APK 1.9-test (9)
 
 Raccord de vitesse progressif sur les déplacements intermédiaires successifs, jusqu’à 8 ms, avec compensation de distance pour retrouver le repère. Rejeu partiel des positions et réceptions des ordres 103 à 115 de la trace 1.8, sur un sinus à 48 kHz avec origine locale. Variation maximale de vitesse entre deux échantillons sur la portion mesurée : 0,144× en 1.8 et 0,125× en 1.9. Même position finale à l’arrêt. Signature vérifiée pour API 29 et certificat comparé à la 1.8. À écouter sur Redmi : même consonne à vitesse moyenne, doigt posé puis lâcher/reprise, avec contrôle lent et rapide.
