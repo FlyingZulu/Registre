@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Ordre de reprise de l’UI
+
+Flying Zulu demande d’examiner d’abord la façade normale à partir de Bloc dub v4 avec les décisions récentes, puis Beat dans sa vue verticale agrandie avec les contrôles de Beat 02 et son mini-dé unique. Les panneaux suivants se travaillent uniquement dans la Zone, en commençant par Turing, PCM spécial et Grain. Plan documentaire. La revue visuelle et l’essai tactile restent à effectuer. [Plan de revue](https://github.com/FlyingZulu/Atelier-zulu/blob/fb6223068f76cc6d4c500ba1d449559626a7af57/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#8-plan-de-revue-de-la-façade-et-des-modules)
+
 ## 2026-11-29 — Bruit!Bruit! · Start et Length du pas MIDI
 
 Flying Zulu valide les deux réglages temporels du pas MIDI. Start décale le Note On par rapport au début du pas. Length fixe le temps entre ce Note On et son Note Off. L’essai au Garage sur Redmi est prévu après intégration. [Éditeur de Loop dans la Zone](https://github.com/FlyingZulu/Atelier-zulu/blob/12b41620ed292cea8aa99fde14e55ccd9b415d91/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#éditeur-de-loop-dans-la-zone)
