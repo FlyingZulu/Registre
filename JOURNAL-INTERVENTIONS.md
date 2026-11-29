@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Platine animée et bande Octaves
+
+Façade 02, révision du canevas. La tape sur le graffiti démarre ou freine le disque. Le maintien ouvre Turntable, également accessible par CUT. SHIFT se tient sur l’axe. Les rampes de démarrage et de frein sont réglables séparément. Titre de page transféré à droite des octaves sur une bande indépendante. Contraste au repos, empreintes, proportions des douze potards et libellé MIX vérifiés. Les deux accès au menu, la relance en cours de freinage, les gestes tactiles de SHIFT et HOLD, le dé du Delay et la reprise des dispositions précédentes ont été rejoués en navigateur. Essai au pouce et validation audio sur Redmi à venir. [Décisions et valeurs d’essai](https://github.com/FlyingZulu/Atelier-zulu/blob/10c4a945330516673bc398374ff091f4298e9b92/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md)
+
 ## 2026-11-29 — Bruit!Bruit! · Retouche de SHIFT et lisibilité de l’empreinte
 
 Façade 02 éditable. Empreinte grisée agrandie d’environ 14 %. SHIFT réduit de 8 % et décalé vers l’angle inférieur droit de son panneau. Vérifications sur le canevas en navigateur tactile simulé, en tenant SHIFT au centre ou près des bords pour ouvrir les pages Sample, Loop et Probi. Comparaison avant/après du dessin et contrôle des limites dans trois formats portrait. À essayer sur Redmi pour le confort du pouce et la lisibilité de l’empreinte en jeu. [Fiche de façade](https://github.com/FlyingZulu/Atelier-zulu/blob/3fcde24d040698cbbfcb37f50225d9641e554077/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#reprise-visuelle-sur-bloc-dub-v4)
