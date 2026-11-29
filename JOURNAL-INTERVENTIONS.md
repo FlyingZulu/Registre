@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Probabilité et réglages par pas du looper
+
+Flying Zulu précise que chaque pas audio ou MIDI porte sa propre probabilité et partage les autres réglages du pas. Seuls le point de départ et la longueur de lecture diffèrent. Leur traitement côté MIDI reste à préciser. Correction de la spécification de l’éditeur, à essayer sur Redmi après intégration. [Fiche de fonctionnement](https://github.com/FlyingZulu/Atelier-zulu/blob/d344736bfc6118128a51b16fa3d2d2c5dce68759/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#éditeur-de-loop-dans-la-zone)
+
 ## 2026-11-29 — Bruit!Bruit! · Éditeur de Loop dans la Zone
 
 SHIFT + tap sur un des huit pads Loop ouvre son séquenceur de 16 pas et tous ses réglages de slot. La fiche distingue les réglages de la Loop, les verrous des pas audio en LOOP / ONE SHOT et l’édition des pas de notes MIDI. Le geste de Merge reste SHIFT + maintien puis glissé sur une autre Loop. Spécification documentée pour une prochaine intégration, essai Redmi en attente. [Éditeur de Loop dans la Zone](https://github.com/FlyingZulu/Atelier-zulu/blob/af501c212be76714f4a4ca52dfaef0543df4a966/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#éditeur-de-loop-dans-la-zone)
