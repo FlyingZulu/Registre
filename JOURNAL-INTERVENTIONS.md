@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Leaders communs et sidechains en cascade
+
+Flying Zulu précise que tout Sample ou toute piste Beat peut piloter un à six groupes. Une voix peut recevoir un sidechain et en commander un autre. La fiche donne les exemples du charley commun et du Sample qui atténue le kick pendant que le kick fait pomper une boucle. Le choix du signal avant ou après atténuation pour piloter le groupe suivant reste à valider à l’écoute sur Redmi. [Règle et essais](https://github.com/FlyingZulu/Atelier-zulu/blob/d63d611eb1dd0895fdffff606ac6c987851a886c/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#groupes-de-choke-communs-aux-samples-et-à-beat)
+
 ## 2026-11-29 — Bruit!Bruit! · Choke ou Sidechain au choix sur chacun des six groupes
 
 Flying Zulu étend le choix de mode aux six groupes communs à Beat et aux Samples. Chaque groupe Sidechain possède son leader et ses réglages Attack et Release. Pour le banc audio, la fiche retient le lissage de gain de PurestGain (Airwindows) comme référence à essayer. Écoute et mesure de charge avec les six groupes actifs restent à effectuer sur APK Redmi. [Décision à jour](https://github.com/FlyingZulu/Atelier-zulu/blob/78d9e3229df0c1c5d010534022af279820fc0b54/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#groupes-de-choke-communs-aux-samples-et-à-beat)
