@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Platine XY et mémoires de Kit
+
+Façade 02 éditable. Le menu Turntable couvre la sélection multiple de sources, le Master, les bandeaux FX assignés, les paramètres FX directs et le pad XY. Quatre points sur les sillons, indépendants de la page du bas, donnent accès à FX1–3 et HOLD. Les Kits disposent d’une écriture explicite et d’un rappel de la configuration musicale représentée dans le canevas. Distinction entre Kit global et Snap de jeu consignée. Contrôles navigateur réussis sur les gestes de la platine, les trois formats portrait, les valeurs momentanées ou tenues, l’indépendance du Delay et le rappel de deux Kits après réouverture. Manipulation au pouce et restitution audio à vérifier sur appareil. [Décisions et contrôles](https://github.com/FlyingZulu/Atelier-zulu/blob/c8431e642a0cc7638b68cb549055bbedd131e507/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md)
+
 ## 2026-11-29 — Bruit!Bruit! · Platine animée et bande Octaves
 
 Façade 02, révision du canevas. La tape sur le graffiti démarre ou freine le disque. Le maintien ouvre Turntable, également accessible par CUT. SHIFT se tient sur l’axe. Les rampes de démarrage et de frein sont réglables séparément. Titre de page transféré à droite des octaves sur une bande indépendante. Contraste au repos, empreintes, proportions des douze potards et libellé MIX vérifiés. Les deux accès au menu, la relance en cours de freinage, les gestes tactiles de SHIFT et HOLD, le dé du Delay et la reprise des dispositions précédentes ont été rejoués en navigateur. Essai au pouce et validation audio sur Redmi à venir. [Décisions et valeurs d’essai](https://github.com/FlyingZulu/Atelier-zulu/blob/10c4a945330516673bc398374ff091f4298e9b92/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md)
