@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## Vinyle 01.9 · APK 1.9-test (9)
+
+Raccord de vitesse progressif sur les déplacements intermédiaires successifs, jusqu’à 8 ms, avec compensation de distance pour retrouver le repère. Rejeu partiel des positions et réceptions des ordres 103 à 115 de la trace 1.8, sur un sinus à 48 kHz avec origine locale. Variation maximale de vitesse entre deux échantillons sur la portion mesurée : 0,144× en 1.8 et 0,125× en 1.9. Même position finale à l’arrêt. Signature vérifiée pour API 29 et certificat comparé à la 1.8. À écouter sur Redmi : même consonne à vitesse moyenne, doigt posé puis lâcher/reprise, avec contrôle lent et rapide.
+
 ## Bruit!Bruit! · Du scratch au balayage granulaire
 
 **29 novembre 2026 · Redmi Note 8 Pro · Vinyle 1.8-test (8).** Sur « how to unlock.wav » à 48 kHz, Flying Zulu entend une nette amélioration en mouvement rapide. Les va-et-vient à vitesse intermédiaire restent audibles par blocs. C’est la plage prioritaire en jeu. Le toucher lent de la 1.7 reste la référence d’écoute, avec un léger grain résiduel.
