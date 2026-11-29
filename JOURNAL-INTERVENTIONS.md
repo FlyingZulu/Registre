@@ -1,5 +1,17 @@
 # Journal des interventions — ZuluTek Android
 
+<a id="vinyle-017"></a>
+
+## 2026-11-29 — Bruit!Bruit! · Banc vinyle 01.7, frottement et reprise du plateau
+
+**Intervention autorisée.** À la suite de la trace Redmi 01.6, Flying Zulu signale le défaut surtout pendant le frottement, plus légèrement au lâcher. La conversion du toucher en déplacement et le lecteur PCM de la 01.6 servent de référence. La 01.7 ajuste la durée des segments simples sur l’horloge du moteur quand les ordres sont rapprochés. Pour un espacement de 6 à 22 ms et une durée demandée d’au moins 6 ms, le moteur accorde l’intervalle observé plus 5,5 ms, plafonné à 22 ms. Cela laisse une marge quand le bloc suivant arrive un peu plus tard. Les inversions groupées gardent leur minutage. Au lâcher, le plateau applique sa rampe de 7 ms dès le premier échantillon et entraîne le dernier mouvement jusqu’à sa cible. Le doigt tenu immobile garde son point. Le journal v2 indique la durée de lecture effectivement programmée, en trames de sortie. Les journaux 01.6 conservés sur le téléphone restent exportables.
+
+**Vérifications.** Rejeu des positions et des réceptions réelles sur les moteurs extraits des deux APK, avec un sinus de substitution. À 48 kHz, lors du petit frottement vers l’avant, trois relevés donnent ×0,0779, ×0,0773 et ×0,0712 en 01.7. Vers l’arrière, ×−0,1884, ×−0,1921 et ×−0,1590. La 01.6 traverse un quasi-arrêt dans les deux cas. Le minimum entre les ordres 28 et 29 passe de ×0,00049 à ×2,47839. Au lâcher 235, le seuil de ×0,1 est franchi en 0,73 ms après réception, contre 69,13 ms. Le comportement est aussi vérifié à 44,1 kHz. Ces chiffres décrivent la vitesse du lecteur, hors latence acoustique. Arrêt exact sur la cible, inversion en attente au lâcher, nouvel appui, CUT et lecture stéréo contrôlés. Au banc, les trames PCM sont identiques avec et sans journal. Les chaînes remises à la copie et au partage sont identiques sur une capture simulée.
+
+**Paquet.** `com.flyingzulu.bruitbruit.vinyle`, `1.7-test` (7), source `4caa1d5be214821b2d3fd31709ba4dcc7484b237`. APK signée avec le certificat de la 01.6, vérifiée avec les API 26, 29, 30 et 33. SHA-256 `2dc0ddcc89c3e85591678cd1ecf9bb5a9b0b56460bb3149f86c53fb10ccce0ef`. Le ZIP contient cette même APK. Rejeu ciblé par `node android-bench/redmi-scratch-check.js`, autres contrôles par `node android-bench/diagnostic-audio-check.js 01.7` et `node android-bench/audio-check.js 01.7`.
+
+**Sur Redmi.** Avec le même WAV et la patine coupée, frotter doucement une syllabe dans les deux sens puis lâcher en lecture. Écoute sur appareil en attente. [Téléchargement Brave](https://bruit-bruit-banc-vinyle-01.confidentfield16.chatgpt.site/android.html) · [Grille du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/grille-gestes-garage.md#vinyle-017)
+
 <a id="vinyle-016"></a>
 
 ## 2026-11-29 — Bruit!Bruit! · Banc vinyle 01.6, moteur de lecture et diagnostic
