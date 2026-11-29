@@ -1,5 +1,17 @@
 # Journal des interventions — ZuluTek Android
 
+<a id="vinyle-0111"></a>
+
+## Bruit!Bruit! · Vinyle 01.11 · essai Android autonome
+
+**29 novembre 2026. APK 1.11-test (11).** Le retour d’écoute de la 01.10 situe la gêne sur les transitions dans les médiums-aigus et sur les spins rapides. La 01.11 affine l’interpolation et le suivi de vitesse. À 48 kHz sur un spin uniforme à ×10, la plage mesurée passe de 7,88–12,20 à 9,96–10,02. Sur le signal de test à 2 kHz joué à ×16, la composante repliée baisse de 25,4 dB. Ces mesures portent sur le moteur. L’écoute et la charge du téléphone restent à valider.
+
+Le mode **Scratch granulaire** est sélectionnable dans *Platine → Gestes*. Il joue le sample chargé. L’angle pilote la position, le sens de rotation pilote le sens de lecture, la vitesse angulaire dose les attaques et la distance au centre dose la durée du grain. Le doigt posé maintient un fragment. À rayon fixe les essais à 44,1 et 48 kHz comptent 9 et 34 attaques en 650 ms, selon la vitesse du frottement. Le scratch classique est le réglage initial.
+
+Le lancer à deux doigts est actif par défaut et débrayable. Les quatre cues se trouvent au bord extérieur, sur des cibles distinctes du disque. Le maintien de plus d’une seconde enregistre à l’arrêt et un tap rappelle la position. La frise rose répétée neuf fois est le dessin par défaut, le dessin original et la palette sont disponibles. Les tests du moteur embarqué, le rappel des cues, les préférences et la signature Android API 29 sont vérifiés au banc. La prochaine étape dépend du retour sur Redmi avant intégration à la façade.
+
+[Grille des gestes du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/grille-gestes-garage.md#vinyle-0111)
+
 <a id="vinyle-0110"></a>
 
 ## Bruit!Bruit! · Vinyle 01.10 · passages d’une vitesse à l’autre
