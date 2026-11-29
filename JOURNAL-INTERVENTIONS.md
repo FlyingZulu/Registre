@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Éditeur de Loop dans la Zone
+
+SHIFT + tap sur un des huit pads Loop ouvre son séquenceur de 16 pas et tous ses réglages de slot. La fiche distingue les réglages de la Loop, les verrous des pas audio en LOOP / ONE SHOT et l’édition des pas de notes MIDI. Le geste de Merge reste SHIFT + maintien puis glissé sur une autre Loop. Spécification documentée pour une prochaine intégration, essai Redmi en attente. [Éditeur de Loop dans la Zone](https://github.com/FlyingZulu/Atelier-zulu/blob/af501c212be76714f4a4ca52dfaef0543df4a966/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#éditeur-de-loop-dans-la-zone)
+
 ## 2026-11-29 — Bruit!Bruit! · Dés locaux et sélection globale Probi
 
 Flying Zulu valide un dé local pour Beat (mini-dé unique), Turing, PCM, Grain, FX et chacun des trois pedalboards. Le global déclenche les dés sélectionnés dans SHIFT + dé global. Chacun applique ses propres cibles et probabilités. Un dé retiré de la sélection reste jouable à la main. Le bypass suspend sa randomisation pendant que la lecture continue. Décision de fonctionnement documentée. L’essai sur Redmi suivra l’implémentation. [Fiche de fonctionnement](https://github.com/FlyingZulu/Atelier-zulu/blob/b3fd036ba92580b8d36087f2e624a76785a251c9/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#dés-probi-locaux-et-dé-global)
