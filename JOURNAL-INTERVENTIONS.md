@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Empreinte des boutons et dé du Delay
+
+Façade 02. Une empreinte digitale grisée signale les boutons enclenchés. HOLD, blanc au repos, répond désormais en orange dès qu’on le touche, y compris lors d’une tape seule. Avec un ou plusieurs Samples maintenus, son halo orange reste visible jusqu’à leur libération. Le dé du Delay se rapproche légèrement de l’angle supérieur gauche. Essais tactiles simulés en navigateur réussis pour le dé local, SHIFT + dé, HOLD seul, le maintien de deux Samples puis leur libération. Les emplacements des quatre potards du Delay sont vérifiés par comparaison d’images. Contraste et accès au pouce à apprécier sur Redmi. [Fiche de façade](https://github.com/FlyingZulu/Atelier-zulu/blob/6f90cd0944424722a0fd4fd593b5427cb9c8f87a/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#reprise-visuelle-sur-bloc-dub-v4)
+
 ## 2026-11-29 — Bruit!Bruit! · Retouches de la façade 02
 
 Libellés Beat / PCM / Turing / Brain / FX, dé dans le coin supérieur gauche du Delay, fondamentales fuchsia et halo des commandes actives. Le petit HOLD à pourtour strié passe du blanc à l’orange lumineux pendant le maintien des Samples. La copie éditable a été mise à jour et testée dans le navigateur en trois formats portrait, notamment le cas de deux Samples maintenus puis libérés individuellement. Aspect sur Redmi à valider. [Fiche de façade](https://github.com/FlyingZulu/Atelier-zulu/blob/9bca70da4930560bd49aea58c65ee0f16f6c4612/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#reprise-visuelle-sur-bloc-dub-v4)
