@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Dés locaux et sélection globale Probi
+
+Flying Zulu valide un dé local pour Beat (mini-dé unique), Turing, PCM, Grain, FX et chacun des trois pedalboards. Le global déclenche les dés sélectionnés dans SHIFT + dé global. Chacun applique ses propres cibles et probabilités. Un dé retiré de la sélection reste jouable à la main. Le bypass suspend sa randomisation pendant que la lecture continue. Décision de fonctionnement documentée. L’essai sur Redmi suivra l’implémentation. [Fiche de fonctionnement](https://github.com/FlyingZulu/Atelier-zulu/blob/b3fd036ba92580b8d36087f2e624a76785a251c9/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#dés-probi-locaux-et-dé-global)
+
 ## 2026-11-29 — Bruit!Bruit! · Mini-dé Probi de Beat
 
 Décision de fonctionnement de Flying Zulu. Beat comporte un seul mini-dé. La tape déclenche un tirage sur les cibles de la piste, le maintien arme Probi au relâchement et SHIFT + mini-dé ouvre ses réglages. Le seuil de maintien reste à confirmer. L’extension à Grain est en discussion. Essai Redmi à réaliser après implémentation. [Fiche de fonctionnement](https://github.com/FlyingZulu/Atelier-zulu/blob/0c6191b9057b9a066e9e27372e141a2361062f68/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md)
