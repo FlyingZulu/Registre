@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## Vinyle 01.8 · APK 1.8-test (8)
+
+Sur Redmi en 01.7, toucher lent jugé presque parfait, chuintement et impression de retard sur les gestes rapides. En 01.8, réception tactile brute si disponible, durée des segments stabilisée en cas de livraisons rapprochées, rattrapage final borné et enveloppe de niveau légèrement adoucie sous 0,1×. Rejeu du même frottement à 48 kHz sur une syllabe de synthèse. À 5 293,33 ms, vitesse de 0,044× en 01.7 et de 1,625× en 01.8. Signature vérifiée pour API 29. À essayer sur Redmi avec le WAV original, en frottement rapide puis au lâcher et en retour lent.
+
 <a id="vinyle-017"></a>
 
 ## 2026-11-29 — Bruit!Bruit! · Banc vinyle 01.7, frottement et reprise du plateau
