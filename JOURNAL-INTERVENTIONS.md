@@ -1,5 +1,30 @@
 # Journal des interventions — ZuluTek Android
 
+<a id="vinyle-016"></a>
+
+## 2026-11-29 — Bruit!Bruit! · Banc vinyle 01.6, moteur de lecture et diagnostic
+
+**Demande.** Flying Zulu trouve les gestes plutôt bons et le son insatisfaisant. Il demande un moteur amélioré dès l’essai avec journal. La façon de capter le mouvement et les constantes du suivi de position reprennent la 01.5.
+
+**Audio livré.** Lecture à bande limitée sur 48 points pour les vitesses lentes et intermédiaires. À vitesse élevée, interpolation entre phases et bandes de filtrage voisines. Un raccord progressif au voisinage de la vitesse nominale accompagne l’accélération du disque.
+
+**Mesures.** Lecteurs extraits des deux APK, même sinusoïde stéréo, mêmes mouvements, 44,1 et 48 kHz. Le calcul compare les échantillons de sortie à un signal analytique lu à la position effective du moteur avec le même gain et le même traitement de composante continue. À 48 kHz, erreur RMS relative au signal attendu :
+
+| Mouvement | Source | 01.5 | 01.6 |
+| --- | --- | ---: | ---: |
+| Frottement à ×0,63 | 14 400 Hz | −15,8 dB | −82,2 dB |
+| Plateau à +37 %, montée en vitesse incluse après les 60 premières ms | 8 640 Hz | −37,2 dB | −91,7 dB |
+| Poussée à ×6,37 | 2 256 Hz | −57,5 dB | −88,3 dB |
+| Retours à ±6,37, inversions incluses | 2 256 Hz | −57,6 dB | −88,7 dB |
+
+Le test de repliement de la 01.5 est rejoué. À 48 kHz en ×8 stable, le parasite de l’essai reste à −83,7 dB. À ×1/48, la première image passe de −77,7 à −83,2 dB. Les positions de tête comparées tous les 192 échantillons sont identiques sur les quatre gestes. Sur l’hôte Node, le 95e centile du temps d’un bloc stéréo de 128 trames à ×6,37 passe de 0,084 à 0,095 ms (un passage, journal désactivé). Le coût sur le Redmi et la cause exacte du grain entendu restent ouverts.
+
+**Journal.** Enregistrement local, copie, export texte via le sélecteur de documents Android puis le partage système. Horodatage des commandes, points tactiles, positions de sortie, vitesse, CUT, pic stéréo et segments remplacés. Essai navigateur sur le break embarqué : 20 points/événements tactiles, 24 commandes transmises et 24 reçues, dont deux commandes de CUT. Fichier exporté relu. Essais logiciels : PCM identique avec ou sans observation, remplacement détecté sur un trajet simulé, ouverture/fermeture, lâcher et repos. L’horloge du bloc audio sert à la comparaison logicielle ; la latence jusqu’à la sortie physique demande un essai sur appareil.
+
+**Livraison.** `com.flyingzulu.bruitbruit.vinyle`, `1.6-test` (code 6), commit source `302fe87769424fe96f286e56670949bc8f84ba90`. SHA-256 `dc5c6efe7c2166219c0a68fb93a0a0f90c46fb2241ff4b745e13e180bc93b923`. Signature vérifiée sur les API 26, 29, 30 et 33, certificat identique à la 01.5. APK et ZIP de secours identiques après extraction. Contrôles reproductibles : `node android-bench/diagnostic-audio-check.js` et `node android-bench/audio-check.js 01.6`.
+
+**Sur Redmi.** Charger le même sample, journal actif, patine coupée. Pousser puis inverser deux fois sur l’attaque, frotter très lentement et transmettre le journal en indiquant le geste concerné. Fidélité musicale, fluidité, presse-papiers et partage du fichier à confirmer. [Téléchargement Brave](https://bruit-bruit-banc-vinyle-01.confidentfield16.chatgpt.site/android.html) · [Grille du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/grille-gestes-garage.md#banc-vinyle)
+
 <a id="vinyle-015"></a>
 
 ## 2026-11-29 — Bruit!Bruit! · Banc vinyle 01.5, correction du grain et livraison Redmi
