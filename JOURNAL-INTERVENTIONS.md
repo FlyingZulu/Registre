@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Sidechain après atténuation, avant mute de piste
+
+Flying Zulu fixe le point de prélèvement du leader. Une atténuation reçue en amont diminue la pompe qu’il produit. Le mute manuel de sa piste le retire du mix tout en laissant ses frappes piloter les groupes. La fiche prévoit une comparaison sur APK Redmi avec le même motif, kick audible puis muté, et une atténuation appliquée pendant le mute. [Règle et essai](https://github.com/FlyingZulu/Atelier-zulu/blob/202f10f2c4f15b122bce9c380389f1c83b1c8dd6/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#groupes-de-choke-communs-aux-samples-et-à-beat)
+
 ## 2026-11-29 — Bruit!Bruit! · Leaders communs et sidechains en cascade
 
 Flying Zulu précise que tout Sample ou toute piste Beat peut piloter un à six groupes. Une voix peut recevoir un sidechain et en commander un autre. La fiche donne les exemples du charley commun et du Sample qui atténue le kick pendant que le kick fait pomper une boucle. Le choix du signal avant ou après atténuation pour piloter le groupe suivant reste à valider à l’écoute sur Redmi. [Règle et essais](https://github.com/FlyingZulu/Atelier-zulu/blob/d63d611eb1dd0895fdffff606ac6c987851a886c/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#groupes-de-choke-communs-aux-samples-et-à-beat)
