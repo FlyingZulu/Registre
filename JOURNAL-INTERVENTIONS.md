@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Start et Length du pas MIDI
+
+Flying Zulu valide les deux réglages temporels du pas MIDI. Start décale le Note On par rapport au début du pas. Length fixe le temps entre ce Note On et son Note Off. L’essai au Garage sur Redmi est prévu après intégration. [Éditeur de Loop dans la Zone](https://github.com/FlyingZulu/Atelier-zulu/blob/12b41620ed292cea8aa99fde14e55ccd9b415d91/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#éditeur-de-loop-dans-la-zone)
+
 ## 2026-11-29 — Bruit!Bruit! · Probabilité et réglages par pas du looper
 
 Flying Zulu précise que chaque pas audio ou MIDI porte sa propre probabilité et partage les autres réglages du pas. Seuls le point de départ et la longueur de lecture diffèrent. Leur traitement côté MIDI reste à préciser. Correction de la spécification de l’éditeur, à essayer sur Redmi après intégration. [Fiche de fonctionnement](https://github.com/FlyingZulu/Atelier-zulu/blob/d344736bfc6118128a51b16fa3d2d2c5dce68759/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#éditeur-de-loop-dans-la-zone)
