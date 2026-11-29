@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Choke ou Sidechain au choix sur chacun des six groupes
+
+Flying Zulu étend le choix de mode aux six groupes communs à Beat et aux Samples. Chaque groupe Sidechain possède son leader et ses réglages Attack et Release. Pour le banc audio, la fiche retient le lissage de gain de PurestGain (Airwindows) comme référence à essayer. Écoute et mesure de charge avec les six groupes actifs restent à effectuer sur APK Redmi. [Décision à jour](https://github.com/FlyingZulu/Atelier-zulu/blob/78d9e3229df0c1c5d010534022af279820fc0b54/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#groupes-de-choke-communs-aux-samples-et-à-beat)
+
 ## 2026-11-29 — Bruit!Bruit! · Un groupe Sidechain dans Choke
 
 Flying Zulu demande un groupe partagé dont le leader fait pomper les autres membres pendant que leur lecture se poursuit. La fiche distingue la demande et la proposition de commande Pump, à valider avant la maquette du menu. Le réglage à l’oreille viendra sur APK. [Fiche dans l’Atelier](https://github.com/FlyingZulu/Atelier-zulu/blob/8406520fe917fec5899603a005e5bea7e0a81287/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#groupes-de-choke-communs-aux-samples-et-à-beat)
