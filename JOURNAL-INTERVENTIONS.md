@@ -1,5 +1,9 @@
 # Journal des interventions — ZuluTek Android
 
+## 2026-11-29 — Bruit!Bruit! · Kick leader et continuité de la boucle Sample
+
+Flying Zulu précise que le kick leader rend temporairement inaudible le Sample en boucle de son groupe. Le lecteur avance pendant chaque frappe. La boucle se réentend à sa position courante à la fin du son du kick. Essai à réaliser sur Redmi avec une boucle parlée, des frappes manuelles et séquencées et HOLD actif. [Règle et essai](https://github.com/FlyingZulu/Atelier-zulu/blob/ce4f7a18861ef3b01b75d33c24e731142f689a60/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#groupes-de-choke-communs-aux-samples-et-à-beat)
+
 ## 2026-11-29 — Bruit!Bruit! · Groupes de choke partagés entre Samples et Beat
 
 Flying Zulu demande que S1–S8 et B1–B4 puissent s’étouffer dans un même groupe selon les règles des Drums ZuluTek. Le réglage est prévu dans l’éditeur du Sample et le menu de piste Beat. Le menu de Beat 02 révision 35 a été vérifié et ne propose pas encore Choke. Le scénario à essayer couvre la frappe manuelle, les pas séquencés, HOLD, le mode Leader et Off. Décision de fonctionnement consignée, essai sur APK à venir. [Fiche Bruit!Bruit!](https://github.com/FlyingZulu/Atelier-zulu/blob/84e192e8afe2b19445cc55f8e9c2dbc5c9df646e/projets/bruit-bruit/decisions-fonctionnement-2026-11-29.md#groupes-de-choke-communs-aux-samples-et-à-beat)
