@@ -1,5 +1,21 @@
 # Journal des interventions — ZuluTek Android
 
+## Bruit!Bruit! · Du scratch au balayage granulaire
+
+**29 novembre 2026 · Redmi Note 8 Pro · Vinyle 1.8-test (8).** Sur « how to unlock.wav » à 48 kHz, Flying Zulu entend une nette amélioration en mouvement rapide. Les va-et-vient à vitesse intermédiaire restent audibles par blocs. C’est la plage prioritaire en jeu. Le toucher lent de la 1.7 reste la référence d’écoute, avec un léger grain résiduel.
+
+**Deux phénomènes à isoler.** Au début de la trace 1.8, les commandes 3 à 7 arrivent ensemble à 2 093,33 ms. La tête est encore immobile, puis atteint −6,99× au relevé suivant. Le dernier intervalle du doigt correspond à environ −1,88×. Plus loin, pendant le geste continu, les ordres 144 à 146 arrivent séparément et la vitesse évolue encore par paliers. Les 513 remplacements concernent des segments en cours. Le compteur de segments en attente remplacés vaut zéro. Ces mesures décrivent la trajectoire ; seule une comparaison audio synchronisée peut relier chaque défaut au son entendu. La trace s’arrête au tampon de sortie.
+
+**Acquis de recherche.** Les relevés gestuels de Skipproof inspirent le rejeu à geste identique. Les travaux sur les lecteurs SC1000 et Mixxx donnent deux axes d’essai distincts, la continuité du déplacement et le rééchantillonnage à vitesse élevée. Au banc historique à 48 kHz, un sinus de 4 kHz lu à ±8× a produit un parasite à 16 kHz. Un sinus de 2 kHz lu à 8× produit aussi un 16 kHz, cette fois attendu. Ce couple de signaux permet de tester un filtrage avant lecture accélérée sans confondre aigu utile et repliement. [Carnet de recherche et mesures](https://chatgpt.com/library?file_id=libfile_fde3_f-87779ce983b88191bbb93af237f56f8c_49eb179c2df08191992effac39907316&account_id=personal)
+
+| Piste pour Grain | Essai proposé au Garage | Critère |
+| --- | --- | --- |
+| Position des prochains grains | Rejouer les mêmes points horodatés sur une consonne. Comparer le balayage de référence à un essai qui raccorde la position et la vitesse à chaque arrivée. Garder taille, densité, hauteur et éventuel tirage aléatoire identiques. | Demi-tour continu, même attaque retrouvée, retard mesuré au changement de sens. |
+| Micro-zone au lâcher et à la reprise | Laisser finir l’enveloppe des grains déjà lancés et placer les nouveaux autour du repère repris. Comparer au geste identique doigt posé puis levé. Le WAV décodé permet d’essayer cette lecture locale avant d’ajouter une copie PCM. | Reprise sans clic, sans double attaque ni consonne étalée. |
+| Lecture accélérée à l’intérieur du grain | Fixer le centre de lecture et faire varier la hauteur du grain. Puis fixer la hauteur et déplacer le centre rapidement. | Identifier si le défaut suit la transposition ou le balayage. Évaluer le filtrage selon la vitesse de lecture interne et mesurer le coût sur Redmi à densité égale. |
+
+**État.** Hypothèses à éprouver sur Grain. La course du doigt peut déplacer le centre où naissent les grains indépendamment de leur hauteur. Un balayage fluide doit aussi permettre de garder une texture volontairement granuleuse. Pour chaque futur essai, consigner version, WAV et repère, geste, réglages, résultat du banc et écoute Redmi dans la [grille du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/grille-gestes-garage.md).
+
 ## Vinyle 01.8 · APK 1.8-test (8)
 
 Sur Redmi en 01.7, toucher lent jugé presque parfait, chuintement et impression de retard sur les gestes rapides. En 01.8, réception tactile brute si disponible, durée des segments stabilisée en cas de livraisons rapprochées, rattrapage final borné et enveloppe de niveau légèrement adoucie sous 0,1×. Rejeu du même frottement à 48 kHz sur une syllabe de synthèse. À 5 293,33 ms, vitesse de 0,044× en 01.7 et de 1,625× en 01.8. Signature vérifiée pour API 29. À essayer sur Redmi avec le WAV original, en frottement rapide puis au lâcher et en retour lent.
