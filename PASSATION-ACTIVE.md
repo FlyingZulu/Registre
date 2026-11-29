@@ -1,0 +1,32 @@
+# Passation active — 30 novembre 2026
+
+Statut : consolidation documentaire autorisée, aucun changement de code ni nouvelle APK. Cette fiche indexe les décisions existantes ; elle ne remplace pas une validation de Flying Zulu. Relire les nouvelles entrées du journal avant toute reprise.
+
+## Références et priorités
+- [Méthodes Zulu](https://github.com/FlyingZulu/Atelier-zulu/blob/main/methodes/README.md) : débrief, feu vert, contrôle des gestes, canevas Android.
+- [Carte Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/carte-circuit-garage.md) : moteur immuable lors des retouches UI, frise issue du circuit réel, raccord par ports.
+- [Grille Redmi](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/grille-gestes-garage.md) : noter geste, résultat et version ; rejouer les gestes affectés.
+- [Journal](JOURNAL-INTERVENTIONS.md) : preuves de livraison et historique. Une ancienne entrée n'est pas une consigne active si une décision explicite ultérieure la remplace. En cas de doute, demander avant d'agir. Aucun effacement historique.
+
+## Bruit!Bruit!
+Dernière livraison retrouvée : [1.13-test (13)](JOURNAL-INTERVENTIONS.md#bribri-0113), commit de livraison déclaré 39cf84f6886a9bcff1ddcd1619495e97a3a2af18, SHA-256 déclaré 9d522b7e7ee3114fb5a7354606217fa122a1b951f4790d41dac9040aeeabddf8. [Page APK Brave](https://bruit-bruit-banc-vinyle-01.confidentfield16.chatgpt.site/android.html) (accessibilité et binaire non vérifiés ici). Scratch classique/granulaire validé sur Redmi en 1.11 ; scratch et Cut jugés bons dans les échanges ultérieurs, version exacte non confirmée. 1.13 : contrôles banc documentés, écoute/toucher Redmi en attente.
+- Platine : conserver scratch, CUT, cues, SHIFT, spin, reverse et patine. Dernière demande UI : déplacer Reverse vers la gauche de la zone Wow/Flutter, décaler ces deux commandes vers la droite, aérer les quatre CUE. Canevas éditable : lever la contrainte de déplacement signalée ; ne pas modifier le DSP. Position finale à valider.
+- Beat : vue étendue noir/blanc validée ; quatre faders verticaux. Fader sélectionnable dédié aux FX de stutter/BPM looper/transitions, y compris combinés, et non au pitch. Pitch Beat affecte aussi PCM ; tous les FX affectent PCM. Tap voix joue, Shift+voix mute ; menu bref change de page, long ouvre options ; Shift+tap knob step entre/sort des P-locks, Set sélectionne le step. Vérifier implémentation réelle avant modification.
+- Patch bay : Brain, vue générale et vues par module, inspiration AUM, couleurs existantes des modules (câbles à affiner). Modules Turing Machine, Turbo PCM, Beat, FX ; Grain est un mode de lecture des samples, pas un module indépendant. 1.13 : mix et routage des slots vers Direct/six FX documentés, câblage libre restant.
+- PCM : profils Studio transparent, Lo-Fi dégradé, Punch chaud avec mordant. Presets sauvegardables/rappelables par module via burger. FX réverb/delay type Supermassive : demande de conception, réalisation non vérifiée.
+- Turing : vérifier N.TU.1/N.TU.2 audio/MIDI ; Turbo PCM : portage des deux oscillateurs et mélangeur EAST à vérifier. Le journal signale le commit moteur 808b4f2fd298be4674dbfe629b46f815b2a9e7ef introuvable ; ne pas reconstruire arbitrairement.
+- Nomenclature : Bruit!Bruit! = APK ; Bruiiit! = module PCM/granulaire FM-1 (ancien Yada/Yadaa!). Les anciens noms sont historiques, sauf libellé d'une version à reproduire.
+
+## ZuluTek / Garage
+Références de livraison moteur retrouvées : EAST 0188, WEST 0029 (carte Garage et journal 1.13). EAST .153 est une validation historique, pas la dernière livraison. EAST 0186/WEST 0020 et témoins 0185/0019 restent des références de comparaison de la grille, pas une instruction de retour en arrière. Ne pas assimiler livraison à validation Redmi. Tests par étage, bloc seul/raccordé/seul. Vérifier identité des bibliothèques audio et correspondance commandes/ports avant toute retouche.
+Instantanés des commits récents retournés par GitHub (pas une preuve de compilation) :
+- Atelier-zulu : 14ff932a614b5a3d637ee4ced84aef17bdb8a12d
+- ZuluTek : 3c11132d847688190880b0c633436988723d68a2
+- East-Zulu : 7660a21bca28c0759d053e57095d01d121fe098e
+- West-Zulu : 50618d91387278df5eb6c886d07dedc23ff499ff
+- Registre avant consolidation : 2f924baf8f11e5915cb47234b42b5e8b52c230a5
+
+## Anti-contradictions et reprise
+Les décisions explicites récentes remplacent uniquement les anciennes décisions de même périmètre. Les propositions, hypothèses, livraisons et validations restent distinctes. Ne jamais modifier un moteur validé pour adapter le banc ou l'UI. Un raccord intervient entre ports ; modification interne soumise à accord. Les archives restent consultables mais ne priment pas sur une décision validée ultérieure. Pour une APK : 1 à 3 essais prioritaires si nécessaire ; recette complète distincte. Un OK de débrief ne vaut pas automatiquement validation d'un binaire.
+À la reprise : retrouver les sources et artefacts exacts, vérifier branches et versions, relire les dernières nouvelles, rejouer les gestes concernés, demander feu vert pour l'implémentation. Priorités proposées, non imposées : sauvegarder sources/APK/canevas Work, vérifier 1.13 sur Redmi, reprendre le canevas platine, puis les raccords.
+Limites : sessions Work et fichiers intermédiaires non accessibles directement ; recherche Notion a retrouvé des archives mais leur contenu n'a pas été audité exhaustivement. Bibliothèque, branches secondaires, intégrité des APK et totalité des anciennes consignes restent à contrôler. Aucune garantie de sauvegarde intégrale ni d'absence de contradiction résiduelle. Aucun test appareil effectué dans cette intervention.
