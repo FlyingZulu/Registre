@@ -1,5 +1,17 @@
 # Journal des interventions — ZuluTek Android
 
+<a id="vinyle-0112"></a>
+
+## Bruit!Bruit! · première intégration du vinyle en façade globale
+
+Flying Zulu valide sur Redmi le scratch de l’APK 1.11-test (11), en particulier le granulaire. Les lancers demandaient un dosage plus fin et le sens pouvait être ambigu sur une boucle. Le retour au travail sur la façade est autorisé.
+
+L’APK **1.12-test (12)** reprend la façade 02 et le lecteur validé dans un même écran. Le quart de disque pilote le lecteur, le centre garde SHIFT et le label donne accès à la lecture et aux options. Les quatre cues sont sur le bord extérieur. Le petit **Reverse** à côté de Wow et Flutter commande le sens du moteur du vinyle. Une bascule en lecture traverse zéro en 18 ms. Le sens du scratch manuel reste celui du doigt. Les petits lancers commencent sous une fraction de tour, les plus forts approchent deux tours sur un sample long. La course est bornée à 44 % d’une boucle courte dans chaque sens, par rapport au point de lâcher. Le compteur indique la position dans le sample.
+
+Le test tactile de la façade a vérifié les deux ordres de spin signés, la lecture arrière, l’enregistrement du cue, le menu et le mode granulaire. Les tests comparatifs sur le moteur de l’APK reproduisent les échantillons de la 01.11 pour les gestes de scratch classique et granulaire rejoués à 48 kHz. Signature vérifiée avec le certificat de la 01.11 pour Android API 29. Reste à écouter sur Redmi la jouabilité du quart de disque et le dosage de l’élan. Sources de la façade intégrée et du moteur dans `android-bench/facade/` et `android-bench/` du site du banc, commit `0bd1554ebe268cac5ab8746c8005a20b01d54289`.
+
+[APK pour Brave](https://bruit-bruit-banc-vinyle-01.confidentfield16.chatgpt.site/android.html) · [Grille des gestes du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/grille-gestes-garage.md#vinyle-0112)
+
 <a id="vinyle-0111"></a>
 
 ## Bruit!Bruit! · Vinyle 01.11 · essai Android autonome
