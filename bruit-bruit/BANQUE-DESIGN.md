@@ -43,4 +43,13 @@ Décision de conception validée par Flying Zulu le 30 novembre 2026. La premiè
 
 Direction validée par Flying Zulu le 30 novembre 2026. CANIF est une deuxième voix de synthé pour Bruit!Bruit!, jouable en parallèle de Turbo PCM. Le moteur vise une faible charge DSP et un son sec propre, avec assez de réglages pour jouer des basses, des motifs et des accompagnements. Sa sortie doit pouvoir être traitée par les pédales et resamplée.
 
-La sirène dub fait partie de l’identité de CANIF. Miaou, une ancienne sirène évoquée dans les échanges autour de Zulu FX, est une référence à retrouver. Son algorithme d’origine et ses réglages restent à confirmer. Les choix de synthèse, de polyphonie et de commandes restent à essayer.
+### Presets de départ
+
+Demande de Flying Zulu du 30 novembre 2026. CANIF donne accès directement à une courte liste de sons et à une courte liste de sirènes. Chaque preset charge des réglages que l’on peut modifier aussitôt pour personnaliser le son.
+
+Patches proposés pour le premier banc.
+
+- **Sons** — Basse ronde, Pluck sec, Accord doux, Lead clair.
+- **Sirènes** — Miaou, un miaulement synthétique avec une montée brève et une retombée plus longue à essayer. Balayage, une sirène dub à montée et descente répétées. Impulsion, un appel court pensé pour être repris par un delay.
+
+Proposition de moteur commune aux deux listes. Les sirènes utilisent la modulation de hauteur de CANIF. Le signal sec reste disponible pour le jeu et le resampling. Les répétitions viennent du delay du rack quand il est raccordé. Les contours, niveaux et gestes restent à essayer au banc, puis sur Redmi.
