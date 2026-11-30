@@ -60,14 +60,17 @@ Les deux listes utilisent le moteur de CANIF. Les sirènes utilisent sa modulati
 
 Direction exprimée par Flying Zulu le 30 novembre 2026. CANIF s’intègre comme un module à part entière de la Zone de Bruit!Bruit!, aux mêmes largeur et hauteur que Turing Machine et Turbo PCM. La disposition des commandes à l’intérieur de ce gabarit reste compacte, conserve les potards et s’inspire de la densité du Quokka de Koala Sampler. La façade a une identité propre à CANIF. Les presets Sons et Sirènes restent accessibles depuis cette vue en un tap.
 
-Proposition pour le canevas. Réunir les deux rangées de presets, un petit afficheur monochrome et trois potards sur la même façade. L’afficheur montre la forme de l’oscillateur pour les sons et la courbe de hauteur pour les sirènes. Les trois potards proposés règlent Forme, Cutoff et Résonance en jeu mélodique, puis Hauteur, Vitesse et Amplitude de modulation pour les sirènes. Les libellés suivent leurs fonctions. Deux onglets, JEU et RÉGLAGES, donnent accès aux deux pages. Prévoir des capuchons contrastés issus de la banque graphique et une plaque CANIF. Vérifier la lecture des libellés et la prise en main sur Redmi.
+Proposition pour le canevas. Réunir les deux rangées de presets, un petit afficheur monochrome et trois potards sur la même façade. L’afficheur montre la forme de l’oscillateur pour les sons et la courbe de hauteur pour les sirènes. Les trois potards proposés règlent Forme, Cutoff et Résonance en jeu mélodique, puis Hauteur, Vitesse et Amplitude de modulation pour les sirènes. Les libellés suivent leurs fonctions. Trois onglets donnent accès aux pages JEU, SYNTHÈSE et FX. Prévoir des capuchons contrastés issus de la banque graphique et une plaque CANIF. Vérifier la lecture des libellés et la prise en main sur Redmi.
 
-### Jeu et réglages sur deux pages
+### Trois pages de CANIF
 
-Demande de Flying Zulu du 30 novembre 2026. Tous les contrôles de CANIF doivent tenir sur deux pages maximum, dans le gabarit de la Zone.
+Demande de Flying Zulu du 30 novembre 2026. CANIF tient sur trois pages, chacune dans le gabarit de la Zone.
 
 - **JEU**. Les deux rangées de presets se chargent en un tap. Le petit afficheur et les trois potards sont visibles ensemble. Pour un son, les potards donnent accès à Forme, Cutoff et Résonance. Pour une sirène, ils donnent accès à Hauteur, Vitesse et Amplitude.
-- **RÉGLAGES**. Les quatre réglages d’enveloppe sont réunis sur une rangée. Le mode Mono/Poly et le Glide sont groupés. Pour une sirène, les réglages de timbre Forme, Cutoff et Résonance restent accessibles ici. La sélection d’un onglet conserve le preset et les réglages en cours.
+- **SYNTHÈSE**. Les quatre réglages d’enveloppe sont réunis sur une rangée. Le mode Mono/Poly et le Glide sont groupés. Pour une sirène, les réglages de timbre Forme, Cutoff et Résonance restent accessibles ici.
+- **FX**. Les commandes Delay et Réverb dosent les effets internes.
+
+La sélection d’un onglet conserve le preset et les réglages en cours.
 
 Cette répartition est une proposition de canevas. Vérifier sur Redmi que les presets, les potards et les onglets sont lisibles et faciles à toucher, et que le retour à JEU conserve les ajustements du son.
 
@@ -75,4 +78,4 @@ Cette répartition est une proposition de canevas. Vérifier sur Redmi que les p
 
 Direction précisée par Flying Zulu le 30 novembre 2026. CANIF a son propre LFO pour être jouable dès le chargement d’un preset. Les réglages de vitesse et de profondeur des sirènes pilotent ce LFO, tandis que Hauteur règle la note de référence. Les LFO communs restent disponibles pour les effets et les autres usages. Le contour à déclenchement unique de Miaou est à essayer.
 
-Proposition à mesurer au banc. Un delay simple et une petite réverbération sont intégrés à la sortie de CANIF. Ils traitent le signal après la sommation des voix. Les presets peuvent doser ces effets et le son sec reste accessible. Sur la page RÉGLAGES, deux commandes Delay et Réverb dosent leur présence. À zéro, un effet est contourné. La limite de deux pages s’applique. Mesurer la charge avec les deux effets actifs, plusieurs notes et le reste de Bruit!Bruit! en lecture sur Redmi.
+Proposition à mesurer au banc. Un delay simple et une petite réverbération sont intégrés à la sortie de CANIF. Ils traitent le signal après la sommation des voix. Les presets peuvent doser ces effets et le son sec reste accessible. À zéro, un effet est contourné. Mesurer la charge avec les deux effets actifs, plusieurs notes et le reste de Bruit!Bruit! en lecture sur Redmi.
