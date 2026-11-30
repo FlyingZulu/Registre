@@ -60,4 +60,13 @@ Proposition de moteur commune aux deux listes. Les sirènes utilisent la modulat
 
 Direction exprimée par Flying Zulu le 30 novembre 2026. CANIF s’intègre comme un module à part entière de la Zone de Bruit!Bruit!, aux mêmes largeur et hauteur que Turing Machine et Turbo PCM. La disposition des commandes à l’intérieur de ce gabarit reste compacte, conserve les potards et s’inspire de la densité du Quokka de Koala Sampler. La façade a une identité propre à CANIF. Les presets Sons et Sirènes restent accessibles depuis cette vue en un tap.
 
-Proposition pour le canevas. Réunir les deux rangées de presets, un petit afficheur monochrome et trois potards sur la même façade. L’afficheur montre la forme de l’oscillateur pour les sons et la courbe de hauteur pour les sirènes. Les trois potards proposés règlent Forme, Cutoff et Résonance en jeu mélodique, puis Hauteur, Vitesse et Amplitude de modulation pour les sirènes. Les libellés suivent leurs fonctions. Un bouton ENV donne accès aux réglages d’enveloppe. Prévoir des capuchons contrastés issus de la banque graphique et une plaque CANIF. Vérifier la lecture des libellés et la prise en main sur Redmi.
+Proposition pour le canevas. Réunir les deux rangées de presets, un petit afficheur monochrome et trois potards sur la même façade. L’afficheur montre la forme de l’oscillateur pour les sons et la courbe de hauteur pour les sirènes. Les trois potards proposés règlent Forme, Cutoff et Résonance en jeu mélodique, puis Hauteur, Vitesse et Amplitude de modulation pour les sirènes. Les libellés suivent leurs fonctions. Deux onglets, JEU et RÉGLAGES, donnent accès aux deux pages. Prévoir des capuchons contrastés issus de la banque graphique et une plaque CANIF. Vérifier la lecture des libellés et la prise en main sur Redmi.
+
+### Jeu et réglages sur deux pages
+
+Demande de Flying Zulu du 30 novembre 2026. Tous les contrôles de CANIF doivent tenir sur deux pages maximum, dans le gabarit de la Zone.
+
+- **JEU**. Les deux rangées de presets se chargent en un tap. Le petit afficheur et les trois potards sont visibles ensemble. Pour un son, les potards donnent accès à Forme, Cutoff et Résonance. Pour une sirène, ils donnent accès à Hauteur, Vitesse et Amplitude.
+- **RÉGLAGES**. Les quatre réglages d’enveloppe sont réunis sur une rangée. Le mode Mono/Poly et le Glide sont groupés. Pour une sirène, les réglages de timbre Forme, Cutoff et Résonance restent accessibles ici. La sélection d’un onglet conserve le preset et les réglages en cours.
+
+Cette répartition est une proposition de canevas. Vérifier sur Redmi que les presets, les potards et les onglets sont lisibles et faciles à toucher, et que le retour à JEU conserve les ajustements du son.
