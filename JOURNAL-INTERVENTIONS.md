@@ -1,5 +1,15 @@
 # Journal des interventions — ZuluTek Android
 
+<a id="bribri-brain-canevas-valide"></a>
+
+## 2026-11-30 — Bruit!Bruit! · Brain · référence d’interface validée
+
+**Décision de Flying Zulu.** La dernière version validée de l’interface Brain est le canevas web publié au commit `9c97e75880adf7ac571d5cfdb0ddbd3688e5d48f`. La validation porte sur le layout, la position des boutons et la présence d’Undo et Redo sur la rangée de navigation. La version comprend les libellés Cutoff et POW!, les quatre vues du mixeur et le Master. [Ouvrir le canevas Brain](https://bruit-bruit-brain-jacks.confidentfield16.chatgpt.site/mix.html).
+
+**Contrôle du canevas.** Le contrôle exécuté sur les sources du commit confirme que les liaisons par défaut et la chaîne des boards vont de sorties vers des entrées de même famille. Une liaison notes/gate vers l’entrée audio POW! est refusée, comme les retours directs Looper, POW! et Board 1 vers eux-mêmes. Le départ simulé Beat vers POW! apparaît dans la liste des routes FX. Undo le retire et Redo le rétablit. Le routage, la chaîne et les affectations XY des vues reposent sur le même état du canevas. Aucun moteur audio ni APK n’a été modifié lors de ce contrôle.
+
+**Avant raccordement natif.** Le contrat complet Zulu reste à vérifier. Le canevas utilise des identifiants de ports et des familles de signal, avec plusieurs adresses de simulation. Il faut relever les identités d’instance et les repères moteur réels, la visibilité, les profils et les limites de signal, les règles de sommation, les transitions au débranchement et le stockage du patch au format versionné. Le prototype accepte un départ du mix Board 2 vers l’entrée Board 1 alors que Board 1 mène déjà vers Board 2. Avant activation sur le moteur, refuser ce retour si la topologie réelle ferme une boucle sans traitement déclaré. La frise de l’intégration devra être dérivée du circuit réel. Rejouer chaque raccord seul, raccordé, puis seul, et vérifier le trajet sur Redmi. Le test du canevas valide les gestes et l’état simulé. La qualification native et audio reste ouverte. [Contrat de ports Zulu](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/contrat-ports-patch-zulu.md) · [Carte du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/carte-circuit-garage.md).
+
 <a id="bribri-0113"></a>
 
 ## Bruit!Bruit! · façade globale et Garage · APK 1.13-test (13)
