@@ -17,18 +17,18 @@ Les quatre photos du 29 novembre montrent les capuchons, leviers et glissières 
 
 ## BIM! · Séquenceur et P-locks
 
-- Longueur indépendante de 1 à 64 pas par piste, quatre banques de 16. Un swipe à gauche avance, un swipe à droite recule, un tap passe à la banque suivante.
-- Le badge rond rouge indique la banque éditée. Au début de chaque bloc joué, son numéro apparaît en blanc pendant une seconde. La lecture ne déplace ni le pas ni la banque éditée.
+- Longueur indépendante de 1 à 64 pas par piste, jusqu’à quatre banques de 16. Un swipe à gauche avance, un swipe à droite recule. En P-locks, maintenir le badge et tourner le sélecteur de pas fait aussi sauter de 16 en 16, en gardant la position relative dans la banque. Un tap passe à la banque suivante.
+- En P-locks, le badge rond rouge indique la banque éditée. Au début de chaque banque jouée, son numéro s’affiche en blanc pendant une seconde, puis le rouge revient sur la banque éditée. À la sortie des P-locks, le badge devient blanc et suit la banque jouée. Une pulsation marque le premier temps de chaque mesure, même si le numéro reste identique. Le pas et la banque d’édition restent mémorisés.
 - Les P-locks restent ouverts pendant la navigation. Case blanche pour la valeur de piste, croix pour une valeur locale. Le maintien de B1–B4 puis le glissement sur une autre piste ouvre trois portées de copie : P-locks, Son + P-locks ou Piste entière.
-- Vérifiés en simulation tactile : 1–64, swipes aller-retour, verrous aux pas 32 et 64 et retour du flash blanc au rouge sur la banque éditée. Le transport du canevas joue des sons témoins. Le raccord au moteur de production reste à faire.
+- Vérifiés en simulation tactile sur le canevas v8 à trois largeurs. Swipe aller-retour, maintien du badge avec rotation du sélecteur, retour au pas mémorisé et pulsation sur une boucle de 16 pas. Le transport du canevas joue des sons témoins. Le raccord au moteur de production reste à faire.
 
 ## Reprendre les façades
 
 - Turbo PCM : façade validée en échange, Source s’ouvre et se referme dans le pad. Env contient Release / Drone. Son EAST et Drone restent à vérifier côté moteur.
 - Turing Machine : façade monochrome validée en échange. RUN et remaniement tactile vérifiés dans le canevas. Le raccord moteur Turing reste à vérifier.
 - Brain : canevas archivé comme référence de travail distincte. L’intégration dans la Zone reste à vérifier.
-- Sur Redmi : essayer le swipe sur le badge pendant la lecture et vérifier le retour au chiffre rouge sans perdre le pas sélectionné.
+- Sur Redmi, parcourir les banques avec les deux gestes, puis quitter les P-locks pendant la lecture et vérifier le blanc et la pulsation au début de chaque mesure.
 
-L’archive privée comprend les photos d’origine, les études de façade, les canevas et les pièces WebP indexées par un inventaire CSV et une liste SHA-256. Elle est rangée dans le dossier Bruit!Bruit! sous le nom Bruit-Bruit-Archive-Design.zip.
+L’archive privée comprend les photos d’origine, les études de façade, les canevas et les pièces WebP indexées par un inventaire CSV et une liste SHA-256. Ce lot contient le canevas BIM! v7. Il est rangé dans le dossier Bruit!Bruit! sous le nom Bruit-Bruit-Archive-Design.zip.
 
 [Passation active du Registre](https://github.com/FlyingZulu/Registre/blob/main/PASSATION-ACTIVE.md) · [Carte du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/carte-circuit-garage.md)
