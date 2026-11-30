@@ -4,6 +4,8 @@ Statut : consolidation documentaire autorisée, aucun changement de code ni nouv
 
 ## Bruit!Bruit! · reprise de la façade
 
+**Référence graphique FX et LFO, v47.** Flying Zulu a validé cette page le 30 novembre comme l’une des plus abouties de Bruit!Bruit!. Reprendre ses choix de matière, de contraste, de hiérarchie des commandes et d’ergonomie tactile pour les prochaines pages. [Note de référence graphique et gestes validés](bruit-bruit/pedalboard-lfo/2026-11-30-reference-graphique-fx-v47.md)
+
 **Décision de Flying Zulu du 30 novembre 2026. Tous les essais de refonte présentés sont écartés. Aucune modification de cette série n’est validée.** Repartir du dernier layout validé. Le clavier approuvé du canevas C05 reste un repère. Le correctif de REVERSE du sample en C05.1 dispose d’un contrôle au banc, sans validation supplémentaire sur Redmi. [Canevas du Garage dans Brave](https://bruit-bruit-banc-vinyle-01.confidentfield16.chatgpt.site/canevas/index.html)
 
 - **Régressions constatées.** Le menu burger a disparu, la disposition de l’écran a changé et des informations attendues ont manqué. Sur la platine, les quatre cues et le REV du vinyle doivent tous se retrouver. REV entre Wow et Flutter commande le sens du plateau. REVERSE du sample est une commande distincte.
