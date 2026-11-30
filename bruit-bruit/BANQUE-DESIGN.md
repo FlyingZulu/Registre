@@ -45,7 +45,9 @@ Direction validée par Flying Zulu le 30 novembre 2026. CANIF est une deuxième 
 
 ### Presets de départ
 
-Demande de Flying Zulu du 30 novembre 2026. CANIF donne accès directement à une courte liste de sons et à une courte liste de sirènes. Chaque preset charge des réglages que l’on peut modifier aussitôt pour personnaliser le son.
+Demande de Flying Zulu du 30 novembre 2026. Les presets se choisissent directement sur la page principale de CANIF, en un tap. Chaque preset charge des réglages que l’on peut modifier aussitôt pour personnaliser le son.
+
+Disposition proposée pour le premier banc. Deux rangées de boutons, **Sons** et **Sirènes**, restent visibles au-dessus des réglages principaux. Le bouton du preset chargé est repéré. Après un ajustement des réglages, un nouveau tap sur ce bouton rappelle le son de départ. L’emplacement et la lisibilité des boutons sont à vérifier sur Redmi.
 
 Patches proposés pour le premier banc.
 
