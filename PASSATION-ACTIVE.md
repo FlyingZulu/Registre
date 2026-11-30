@@ -2,6 +2,15 @@
 
 Statut : consolidation documentaire autorisée, aucun changement de code ni nouvelle APK. Cette fiche indexe les décisions existantes ; elle ne remplace pas une validation de Flying Zulu. Relire les nouvelles entrées du journal avant toute reprise.
 
+## Bruit!Bruit! · CANIF · passation
+
+**Point de reprise du 30 novembre 2026.** Flying Zulu retient le **canevas 03** et écarte le skin 04. L’état de référence se trouve dans `dist/canevas/v3.html`, commit source du site `1138a1594e971f3649a5d4689aa86779c97e2960`. La reprise graphique est confiée à la prochaine session. [Canevas 03 dans Brave](https://canif-banc-android.confidentfield16.chatgpt.site/canevas/v3.html) · [Fiche CANIF et historique](bruit-bruit/BANQUE-DESIGN.md#canif--canevas-03)
+
+- **Façade et gestes.** Gabarit de la Zone en négatif. Écran tactile pour Forme et Morph, quatre potards sous l’écran et colonne fixe Cutoff, Drive, Mix. Bandeau dans l’ordre dé Probi, PRESET, JEU, LFO, FX, Options. Options s’ouvre au premier appui et se ferme au suivant. L’appui bref ouvre le contexte du dernier potard touché. L’appui long ouvre les réglages généraux.
+- **Presets.** Vingt sons et six sirènes. « Enregistrer preset » est le libellé de sauvegarde. Le nom automatique reste éditable. Miaou répète le miaulement tant que la note est tenue.
+- **Moteur du canevas.** Enveloppe WEST avec Release / Drone. Plusieurs destinations LFO internes simultanées. Delay vers Réverb, avec Mix commun. La sortie LFO vers Brain est prévue au contrat de raccordement.
+- **Vérifications.** Gestes Options, banque et sauvegarde des presets contrôlés en navigateur. Routage Delay vers Réverb contrôlé par rendu Web Audio hors ligne. Vérifier sur Redmi la prise en main des quatre potards et les clics signalés entre notes. Vérifier la parité des algorithmes DSP d’origine au portage. La prochaine APK intervient après validation du canevas.
+
 ## Bruit!Bruit! · reprise de la façade
 
 **Référence graphique FX et LFO, v47.** Flying Zulu a validé cette page le 30 novembre comme l’une des plus abouties de Bruit!Bruit!. Reprendre ses choix de matière, de contraste, de hiérarchie des commandes et d’ergonomie tactile pour les prochaines pages. [Note de référence graphique et gestes validés](bruit-bruit/pedalboard-lfo/2026-11-30-reference-graphique-fx-v47.md)
