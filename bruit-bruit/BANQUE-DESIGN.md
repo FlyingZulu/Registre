@@ -54,7 +54,7 @@ Patches proposés pour le premier banc.
 - **Sons** — Basse ronde, Pluck sec, Accord doux, Lead clair.
 - **Sirènes** — Miaou, un miaulement synthétique avec une montée brève et une retombée plus longue à essayer. Balayage, une sirène dub à montée et descente répétées. Impulsion, un appel court pensé pour être repris par un delay.
 
-Proposition de moteur commune aux deux listes. Les sirènes utilisent la modulation de hauteur de CANIF. Le signal sec reste disponible pour le jeu et le resampling. Les répétitions viennent du delay du rack quand il est raccordé. Les contours, niveaux et gestes restent à essayer au banc, puis sur Redmi.
+Les deux listes utilisent le moteur de CANIF. Les sirènes utilisent sa modulation de hauteur interne. Le signal sec et le signal traité doivent être jouables et resamplables. Les contours, niveaux et gestes restent à essayer au banc, puis sur Redmi.
 
 ### Façade compacte de CANIF
 
@@ -70,3 +70,9 @@ Demande de Flying Zulu du 30 novembre 2026. Tous les contrôles de CANIF doivent
 - **RÉGLAGES**. Les quatre réglages d’enveloppe sont réunis sur une rangée. Le mode Mono/Poly et le Glide sont groupés. Pour une sirène, les réglages de timbre Forme, Cutoff et Résonance restent accessibles ici. La sélection d’un onglet conserve le preset et les réglages en cours.
 
 Cette répartition est une proposition de canevas. Vérifier sur Redmi que les presets, les potards et les onglets sont lisibles et faciles à toucher, et que le retour à JEU conserve les ajustements du son.
+
+### Modulation et effets internes
+
+Direction précisée par Flying Zulu le 30 novembre 2026. CANIF a son propre LFO pour être jouable dès le chargement d’un preset. Les réglages de vitesse et de profondeur des sirènes pilotent ce LFO, tandis que Hauteur règle la note de référence. Les LFO communs restent disponibles pour les effets et les autres usages. Le contour à déclenchement unique de Miaou est à essayer.
+
+Proposition à mesurer au banc. Un delay simple et une petite réverbération sont intégrés à la sortie de CANIF. Ils traitent le signal après la sommation des voix. Les presets peuvent doser ces effets et le son sec reste accessible. Sur la page RÉGLAGES, deux commandes Delay et Réverb dosent leur présence. À zéro, un effet est contourné. La limite de deux pages s’applique. Mesurer la charge avec les deux effets actifs, plusieurs notes et le reste de Bruit!Bruit! en lecture sur Redmi.
