@@ -107,3 +107,11 @@ CANIF est un BLOK. Pour chaque capsule ou Lego réutilisé et chaque brique, rel
 Le flux audio passe du Delay à la Réverb en fin de chaîne. Le Mix commun dose les deux effets selon leurs niveaux individuels. Un Mix Delay à zéro laisse la Réverb disponible seule. Testé en rendu Web Audio hors ligne avec une impulsion, en comparant sec, Delay seul, Réverb seule et les deux effets. Les répétitions du Delay alimentent la Réverb. Le confort des gestes, les clics signalés sur 1.1-test et l’écoute des nouveaux presets restent à vérifier sur Redmi.
 
 [Canevas 02 dans Brave](https://canif-banc-android.confidentfield16.chatgpt.site/canevas/v2.html) · [Nomenclature du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/nomenclature-garage.md) · [Contrat de ports](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/contrat-ports-patch-zulu.md)
+
+### CANIF · canevas 03
+
+Façade en négatif inspirée de l’épure du Buchla Music Easel et des commandes monochromes de Turbo PCM et de la gamme FX. L’écran cède de la hauteur aux quatre potards du dessous. Le menu PRESET affiche « Enregistrer preset ». Un second appui sur Options ferme le panneau et rend la page en cours.
+
+Vérifié en navigateur. Appui bref et appui long ouvrent leurs menus respectifs, le second appui ferme le panneau sur la page en cours. Les contrôles de la banque, de la sauvegarde, de Miaou et du routage Delay vers Réverb passent toujours. Le confort des nouveaux potards reste à essayer sur Redmi.
+
+[Canevas 03 dans Brave](https://canif-banc-android.confidentfield16.chatgpt.site/canevas/v3.html) · [Canevas 02 dans Brave](https://canif-banc-android.confidentfield16.chatgpt.site/canevas/v2.html)
