@@ -43,6 +43,8 @@ Décision de conception validée par Flying Zulu le 30 novembre 2026. La premiè
 
 Direction validée par Flying Zulu le 30 novembre 2026. CANIF est une deuxième voix de synthé pour Bruit!Bruit!, jouable en parallèle de Turbo PCM. Le moteur vise une faible charge DSP et un son sec propre, avec assez de réglages pour jouer des basses, des motifs et des accompagnements. Sa sortie doit pouvoir être traitée par les pédales et resamplée.
 
+Les choix à jour pour la façade et les raccords figurent dans [CANIF · canevas 02](#canif--canevas-02). Les notes sur le banc 01 ci-dessous documentent l’itération précédente.
+
 ### Presets de départ
 
 Demande de Flying Zulu du 30 novembre 2026. Les presets se choisissent directement sur la page principale de CANIF, en un tap. Chaque preset charge des réglages que l’on peut modifier aussitôt pour personnaliser le son.
@@ -85,3 +87,23 @@ Proposition à mesurer au banc. Un delay simple et une petite réverbération so
 Direction de façade du 30 novembre. Boîtier monochrome inspiré des micro-ondes des années 1990, vitre sombre, sliders tactiles et trois potards en colonne sur le bord droit. Les trois pages partagent le gabarit carré de Turbo PCM. Le titre et les boutons de page occupent le bas à droite. Oct− et Oct+ chevauchent le bord inférieur gauche.
 
 [Banc sonore HTML autonome](https://chatgpt.com/library?file_id=libfile_fde3_f-2ea80b9b0db48191a2c33fee577fd60e_49eb179c2df08191992effac39907316&account_id=personal). Prototype Web Audio avec sept presets et quatre notes en mode polyphonique. Écoute, prise en main et charge sur Redmi à vérifier.
+
+### CANIF · canevas 02
+
+La Zone garde son gabarit carré. Forme et Morph se règlent directement sur l’onde. À droite, Cutoff, Drive et Mix restent à la même place sur les trois pages. Le swipe vertical des potards permet de concentrer les réglages sur une petite surface de jeu.
+
+| Page | Quatre potards sous l’écran |
+| --- | --- |
+| JEU | Résonance, Attack, Decay, Release / Drone |
+| LFO | Tune, Rate, Depth, Amount |
+| FX | Temps du Delay, Feedback, Mix du Delay, Temps de réverbération |
+
+La même ligne basse contient le dé à jouer, PRESET, JEU, LFO, FX et les réglages avancés. Le dé déclenche un tirage simultané inspiré de Probi. PRESET contient 20 sons, dont quatre percussions, et six sirènes. La sauvegarde propose un nom automatique éditable. Miaou répète son miaulement tant que la note est tenue.
+
+Un appui bref sur les réglages avancés ouvre le menu du dernier potard touché. Un appui long affiche les options générales dont Mono/Poly et Glide. Le menu Cutoff propose Ladder et Paléo, vérifiés dans le Garage, avec LP, HP et BP. Le menu Drive donne accès aux réglages fins et aux types Overdrive, RAT, Fuzz, MOJO, Decimator et Bitcrusher. Le menu LFO expose les destinations simultanées, le mode libre/sync et le redéclenchement. La sélection des types et le comportement de la façade s’essaient sur le canevas. La reprise des algorithmes DSP d’origine reste à vérifier lors du portage.
+
+CANIF est un BLOK. Pour chaque capsule ou Lego réutilisé et chaque brique, relever la source et sa version, ses commandes, l’état de son instance et ses ports. Le Lego Enveloppe reprend WEST `bdcdda8`. Attack et Decay utilisent sa loi cubique. Release va jusqu’à six secondes sur les deux premiers tiers, puis le dernier tiers ouvre le Drone. Les identifiants de ports et les points mesurables suivent la nomenclature du Garage et le contrat de ports. La sortie de modulation du LFO pourra être exposée dans Brain pour raccorder d’autres BLOK. Le contrat proposé est une sortie de modulation bipolaire pouvant alimenter plusieurs destinations compatibles. Le raccord inter-BLOK reste à éprouver seul, raccordé, puis seul. Ce principe de conception s’applique aux BLOK Zulu.
+
+Le flux audio passe du Delay à la Réverb en fin de chaîne. Le Mix commun dose les deux effets selon leurs niveaux individuels. Un Mix Delay à zéro laisse la Réverb disponible seule. Testé en rendu Web Audio hors ligne avec une impulsion, en comparant sec, Delay seul, Réverb seule et les deux effets. Les répétitions du Delay alimentent la Réverb. Le confort des gestes, les clics signalés sur 1.1-test et l’écoute des nouveaux presets restent à vérifier sur Redmi.
+
+[Canevas 02 dans Brave](https://canif-banc-android.confidentfield16.chatgpt.site/canevas/v2.html) · [Nomenclature du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/nomenclature-garage.md) · [Contrat de ports](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/contrat-ports-patch-zulu.md)
