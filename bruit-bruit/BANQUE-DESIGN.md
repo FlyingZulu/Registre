@@ -55,3 +55,9 @@ Patches proposés pour le premier banc.
 - **Sirènes** — Miaou, un miaulement synthétique avec une montée brève et une retombée plus longue à essayer. Balayage, une sirène dub à montée et descente répétées. Impulsion, un appel court pensé pour être repris par un delay.
 
 Proposition de moteur commune aux deux listes. Les sirènes utilisent la modulation de hauteur de CANIF. Le signal sec reste disponible pour le jeu et le resampling. Les répétitions viennent du delay du rack quand il est raccordé. Les contours, niveaux et gestes restent à essayer au banc, puis sur Redmi.
+
+### Façade compacte de CANIF
+
+Direction exprimée par Flying Zulu le 30 novembre 2026. La vue principale est compacte, conserve les potards et s’inspire de la densité du Quokka de Koala Sampler. La façade a une identité propre à CANIF. Les presets Sons et Sirènes restent accessibles depuis cette vue en un tap.
+
+Proposition pour le canevas. Réunir les deux rangées de presets, un petit afficheur monochrome et trois potards sur la même façade. L’afficheur montre la forme de l’oscillateur pour les sons et la courbe de hauteur pour les sirènes. Les trois potards proposés règlent Forme, Cutoff et Résonance en jeu mélodique, puis Hauteur, Vitesse et Amplitude de modulation pour les sirènes. Les libellés suivent leurs fonctions. Un bouton ENV donne accès aux réglages d’enveloppe. Prévoir des capuchons contrastés issus de la banque graphique et une plaque CANIF. Vérifier la lecture des libellés et la prise en main sur Redmi.
