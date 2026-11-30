@@ -110,13 +110,22 @@ Le flux audio passe du Delay à la Réverb en fin de chaîne. Le Mix commun dose
 
 ### CANIF · canevas 03
 
+**Référence retenue par Flying Zulu le 30 novembre 2026.** Repartir de cette version pour toute reprise de CANIF. Source du site `1138a1594e971f3649a5d4689aa86779c97e2960`, fichier `dist/canevas/v3.html`, SHA-256 `67ca017941dedd7ff04248dddfffba422e0deb0855b1e9c7d34e62aa8a0fe3c0`. La reprise graphique est confiée à une autre session.
+
+- **Façade.** Gabarit de la Zone en négatif. Écran légèrement réduit, quatre potards agrandis en dessous et colonne fixe Cutoff, Drive, Mix. Forme et Morph se règlent directement sur l’onde. Les pages et affectations du canevas 02 sont reprises.
+- **Bandeau.** Dé à jouer Probi, PRESET, JEU, LFO, FX, Options, dans cet ordre. Appui bref sur Options pour le dernier potard touché, appui long pour les options générales. Un nouvel appui ferme le panneau et rend la page en cours.
+- **Presets.** Vingt sons et six sirènes, avec Miaou en boucle tant que la note est tenue. Le libellé exact est « Enregistrer preset ». Le nom automatique de la sauvegarde reste éditable.
+- **Audio.** Enveloppe WEST avec Release / Drone. Plusieurs destinations LFO internes simultanées. Delay vers Réverb, avec Mix commun. Sortie LFO vers Brain prévue dans la fiche de raccordement. Équivalence des algorithmes DSP d’origine et clics entre notes à vérifier séparément.
+
 Façade en négatif inspirée de l’épure du Buchla Music Easel et des commandes monochromes de Turbo PCM et de la gamme FX. L’écran cède de la hauteur aux quatre potards du dessous. Le menu PRESET affiche « Enregistrer preset ». Un second appui sur Options ferme le panneau et rend la page en cours.
 
 Vérifié en navigateur. Appui bref et appui long ouvrent leurs menus respectifs, le second appui ferme le panneau sur la page en cours. Les contrôles de la banque, de la sauvegarde, de Miaou et du routage Delay vers Réverb passent toujours. Le confort des nouveaux potards reste à essayer sur Redmi.
 
 [Canevas 03 dans Brave](https://canif-banc-android.confidentfield16.chatgpt.site/canevas/v3.html) · [Canevas 02 dans Brave](https://canif-banc-android.confidentfield16.chatgpt.site/canevas/v2.html)
 
-### CANIF · canevas 04
+### CANIF · canevas 04 · essai graphique écarté
+
+Flying Zulu écarte cette proposition et retient le canevas 03 comme point de reprise. Le lien 04 est conservé dans l’historique.
 
 Skin dérivé de la finition des Labos Laure et Lula. Émail noir, blancs francs, motif de carrelage en rosace près du nom CANIF. Les quatre potards sous l’écran reprennent la forme ronde Nature. Les trois potards à droite reprennent la forme octogonale Machine. Les repères contrastés indiquent la position réelle.
 
