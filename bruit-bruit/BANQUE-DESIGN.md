@@ -38,3 +38,9 @@ L’archive privée comprend les photos d’origine, les études de façade, les
 ## Brain · MIX Live
 
 Décision de conception validée par Flying Zulu le 30 novembre 2026. La première page du mixeur présente, de gauche à droite, **Beat · Turbo PCM · Samples · Loops**. La platine entre dans le mix et reste disponible comme source de resampling. Son volume se règle en façade, son routage et ses effets depuis la platine. Elle reste hors des banques de tranches de Brain.
+
+## CANIF · deuxième synthé
+
+Direction validée par Flying Zulu le 30 novembre 2026. CANIF est une deuxième voix de synthé pour Bruit!Bruit!, jouable en parallèle de Turbo PCM. Le moteur vise une faible charge DSP et un son sec propre, avec assez de réglages pour jouer des basses, des motifs et des accompagnements. Sa sortie doit pouvoir être traitée par les pédales et resamplée.
+
+La sirène dub fait partie de l’identité de CANIF. Miaou, une ancienne sirène évoquée dans les échanges autour de Zulu FX, est une référence à retrouver. Son algorithme d’origine et ses réglages restent à confirmer. Les choix de synthèse, de polyphonie et de commandes restent à essayer.
