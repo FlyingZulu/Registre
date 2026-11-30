@@ -115,3 +115,11 @@ Façade en négatif inspirée de l’épure du Buchla Music Easel et des command
 Vérifié en navigateur. Appui bref et appui long ouvrent leurs menus respectifs, le second appui ferme le panneau sur la page en cours. Les contrôles de la banque, de la sauvegarde, de Miaou et du routage Delay vers Réverb passent toujours. Le confort des nouveaux potards reste à essayer sur Redmi.
 
 [Canevas 03 dans Brave](https://canif-banc-android.confidentfield16.chatgpt.site/canevas/v3.html) · [Canevas 02 dans Brave](https://canif-banc-android.confidentfield16.chatgpt.site/canevas/v2.html)
+
+### CANIF · canevas 04
+
+Skin dérivé de la finition des Labos Laure et Lula. Émail noir, blancs francs, motif de carrelage en rosace près du nom CANIF. Les quatre potards sous l’écran reprennent la forme ronde Nature. Les trois potards à droite reprennent la forme octogonale Machine. Les repères contrastés indiquent la position réelle.
+
+Contrôles rejoués dans le navigateur. Les menus, la sauvegarde, les 26 presets, Miaou et le routage Delay vers Réverb répondent au banc. La lisibilité et la prise en main de la façade restent à apprécier sur Redmi.
+
+[Canevas 04 dans Brave](https://canif-banc-android.confidentfield16.chatgpt.site/canevas/v4.html) · [Canevas 03 dans Brave](https://canif-banc-android.confidentfield16.chatgpt.site/canevas/v3.html)
