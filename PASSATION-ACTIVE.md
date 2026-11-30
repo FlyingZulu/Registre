@@ -39,6 +39,12 @@ Chantier en pause. Aucun essai Redmi demandé pour cette note.
 - [Journal](JOURNAL-INTERVENTIONS.md) : preuves de livraison et historique. Une ancienne entrée n'est pas une consigne active si une décision explicite ultérieure la remplace. En cas de doute, demander avant d'agir. Aucun effacement historique.
 
 ## Bruit!Bruit!
+
+### Brain · dernière interface validée
+
+- **Canevas web `9c97e75`**. Flying Zulu confirme le layout, la position des commandes et Undo/Redo sur la rangée de navigation. [Ouvrir Brain](https://bruit-bruit-brain-jacks.confidentfield16.chatgpt.site/mix.html).
+- Le contrôle BLOK porte sur le routage simulé. Le raccordement au moteur, le format versionné du patch et les essais natifs sur Redmi restent à qualifier. [Décision et résultats](https://github.com/FlyingZulu/Registre/blob/main/JOURNAL-INTERVENTIONS.md#bribri-brain-canevas-valide).
+
 Dernière livraison retrouvée : [1.13-test (13)](JOURNAL-INTERVENTIONS.md#bribri-0113), commit de livraison déclaré 39cf84f6886a9bcff1ddcd1619495e97a3a2af18, SHA-256 déclaré 9d522b7e7ee3114fb5a7354606217fa122a1b951f4790d41dac9040aeeabddf8. [Page APK Brave](https://bruit-bruit-banc-vinyle-01.confidentfield16.chatgpt.site/android.html) (accessibilité et binaire non vérifiés ici). Scratch classique/granulaire validé sur Redmi en 1.11 ; scratch et Cut jugés bons dans les échanges ultérieurs, version exacte non confirmée. 1.13 : contrôles banc documentés, écoute/toucher Redmi en attente.
 - Platine : conserver scratch, CUT, cues, SHIFT, spin, reverse et patine. Dernière demande UI : déplacer Reverse vers la gauche de la zone Wow/Flutter, décaler ces deux commandes vers la droite, aérer les quatre CUE. Canevas éditable : lever la contrainte de déplacement signalée ; ne pas modifier le DSP. Position finale à valider.
 - Beat : vue étendue noir/blanc validée ; quatre faders verticaux. Fader sélectionnable dédié aux FX de stutter/BPM looper/transitions, y compris combinés, et non au pitch. Pitch Beat affecte aussi PCM ; tous les FX affectent PCM. Tap voix joue, Shift+voix mute ; menu bref change de page, long ouvre options ; Shift+tap knob step entre/sort des P-locks, Set sélectionne le step. Vérifier implémentation réelle avant modification.
