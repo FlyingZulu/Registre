@@ -79,3 +79,9 @@ Cette répartition est une proposition de canevas. Vérifier sur Redmi que les p
 Direction précisée par Flying Zulu le 30 novembre 2026. CANIF a son propre LFO pour être jouable dès le chargement d’un preset. Les réglages de vitesse et de profondeur des sirènes pilotent ce LFO, tandis que Hauteur règle la note de référence. Les LFO communs restent disponibles pour les effets et les autres usages. Le contour à déclenchement unique de Miaou est à essayer.
 
 Proposition à mesurer au banc. Un delay simple et une petite réverbération sont intégrés à la sortie de CANIF. Ils traitent le signal après la sommation des voix. Les presets peuvent doser ces effets et le son sec reste accessible. À zéro, un effet est contourné. Mesurer la charge avec les deux effets actifs, plusieurs notes et le reste de Bruit!Bruit! en lecture sur Redmi.
+
+### CANIF · banc sonore 01
+
+Direction de façade du 30 novembre. Boîtier monochrome inspiré des micro-ondes des années 1990, vitre sombre, sliders tactiles et trois potards en colonne sur le bord droit. Les trois pages partagent le gabarit carré de Turbo PCM. Le titre et les boutons de page occupent le bas à droite. Oct− et Oct+ chevauchent le bord inférieur gauche.
+
+[Banc sonore HTML autonome](https://chatgpt.com/library?file_id=libfile_fde3_f-2ea80b9b0db48191a2c33fee577fd60e_49eb179c2df08191992effac39907316&account_id=personal). Prototype Web Audio avec sept presets et quatre notes en mode polyphonique. Écoute, prise en main et charge sur Redmi à vérifier.
