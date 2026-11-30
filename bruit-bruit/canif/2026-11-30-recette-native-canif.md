@@ -15,6 +15,20 @@
 
 Le [journal EAST 0188 et WEST 0029](https://github.com/FlyingZulu/Registre/commit/a88e385667cf32a726ec5e20e253ab3998fae155) donne le commit commun `808b4f2fd298be4674dbfe629b46f815b2a9e7ef`. Les dépôts FZuluTek, FZulu-Control, ZuluTek, Atelier-zulu, East-Zulu et West-Zulu n’ont pas renvoyé ce commit. Les recherches d’archives nommées 0188/0029 n’ont pas fourni les sources. [Bundle historique WEST 0021](https://github.com/FlyingZulu/Atelier-zulu/blob/f636d24baf0677d605d6c16f5e055aca1388edf9/bancs-sources/WestBlOk-0021-sources.bundle).
 
+## Vérification des branches dédiées
+
+| Projet | Branche et commit | Pièce retrouvée |
+| --- | --- | --- |
+| EAST | [reprise/east-0183](https://github.com/FlyingZulu/East-Zulu/tree/c4bd0612c26aec34a94f9ddabfa37d51e9d21bdf) | `app/src/main/cpp/east/atek_voice.c`, entrée `at_filter_block`. |
+| WEST | [bench/0004-envelope-midi](https://github.com/FlyingZulu/West-Zulu/tree/557748d16e5a74eb6eb67189c9af6eebcb1b9530) | Même entrée native. La branche 0003 contient déjà ce fichier au même blob. |
+| FZuluFx | [Moteur Android natif](https://github.com/FlyingZulu/FZuluFx/blob/afe8fa5a5ff21af1e8cda8230ccf3ea3223dfd26/app/src/main/cpp/audio_engine.cpp) | Quantification fixe et maintien d’échantillon dans le moteur, à isoler derrière un port si retenus. Le réglage du taux sans réduction de résolution fournit une voie de décimation. |
+
+**Parité des donneurs retrouvés.** Les sources d’EAST 0183, de WEST 0004 et du bundle WEST 0021 ont été compilées séparément sans modification. Avec des signaux à 317 et 927 Hz, des blocs de 128, les quatre réponses LP/HP/BP/Notch, les modèles Paléo et Ladder 4 pôles et deux cadences, les trois appels `at_filter_block` rendent exactement les mêmes 65 536 échantillons. SHA-256 commun du flux float32 `a7c0bc61e29782f702fe4a92e881ef3410c31411a026bec18e269b797c84a160`. Le parcours comprend les transitions de filtre. Le Ladder 2 pôles de WEST 0021 est hors de ce périmètre.
+
+**MOJO commun.** Les branches EAST 0183 et WEST 0004 contiennent le même `fx.c` (blob `12103b72e97f65c01e26154a0d95d05d83c52bb0`) et le même `fx.h` (blob `fcf3b19b1a45e90759e44741020459df8d2b2756`). Les réglages Bits et Hold sont présents dans MOJO. Un Bitcrusher dynamique natif reste à identifier. Le moteur ZuluFx est une piste pour Fixe et l’échantillon maintenu. Aucune parité avec les réglages de CANIF n’a été mesurée pour ces deux modes.
+
+Les branches dédiées établissent un donneur natif commun pour le raccord. Leur contenu ne donne pas les sources du build EAST 0188/WEST 0029 référencé dans le journal. Ce contrôle sur hôte ne valide pas un binaire Android CANIF.
+
 ## Essai du donneur natif sur hôte
 
 Sources WEST 0021 au commit `bdcdda80c76409e88b4e7ea0bba4d4166d82813a`, compilées sans modification avec GCC 14. `atek_voice.c` SHA-256 `bb004e9181468cfd7bab30f04036f8dc3c82583cf615a13266eea3fbc7316c49`. `fx.c` SHA-256 `9469b0445e5c06b655bdefeeb562fb1ddd86ae5c5b935761b97479093d7b3c91`.
