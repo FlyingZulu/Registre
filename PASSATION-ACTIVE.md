@@ -2,6 +2,16 @@
 
 Statut : consolidation documentaire autorisée, aucun changement de code ni nouvelle APK. Cette fiche indexe les décisions existantes ; elle ne remplace pas une validation de Flying Zulu. Relire les nouvelles entrées du journal avant toute reprise.
 
+## Bruit!Bruit! · reprise de la façade
+
+**Décision de Flying Zulu du 30 novembre 2026. Tous les essais de refonte présentés sont écartés. Aucune modification de cette série n’est validée.** Repartir du dernier layout validé. Le clavier approuvé du canevas C05 reste un repère. Le correctif de REVERSE du sample en C05.1 dispose d’un contrôle au banc, sans validation supplémentaire sur Redmi. [Canevas du Garage dans Brave](https://bruit-bruit-banc-vinyle-01.confidentfield16.chatgpt.site/canevas/index.html)
+
+- **Régressions constatées.** Le menu burger a disparu, la disposition de l’écran a changé et des informations attendues ont manqué. Sur la platine, les quatre cues et le REV du vinyle doivent tous se retrouver. REV entre Wow et Flutter commande le sens du plateau. REVERSE du sample est une commande distincte.
+- **Motifs du rejet graphique.** Des éléments plaqués sur la façade donnaient un rendu différent du panneau témoin. Plusieurs labels manquaient ou semblaient appartenir au fond. Un « S » isolé à gauche du pitch parasitait la lecture. Les touches du bas avaient moins de détail que les potards. L’accord donné au panneau témoin portait sur la direction estampe uniquement.
+- **Pour une éventuelle reprise.** Relever sur la référence les coordonnées, libellés, états affichés, gestes et branchements dans les vues normale et étendue verticale. Comparer les vues côte à côte, menu et écran compris. Appliquer la même finesse de dessin aux plaques peintes, aux potards dépareillés et aux touches de clavier ancien. Rattacher chaque label à sa commande. Conserver le toucher du vinyle et du cutter. Les références Grandmother, Buchla, contrôleurs bricolés et cutter Numark guident la finition.
+
+Chantier en pause. Aucun essai Redmi demandé pour cette note.
+
 ## Références et priorités
 - [Méthodes Zulu](https://github.com/FlyingZulu/Atelier-zulu/blob/main/methodes/README.md) : débrief, feu vert, contrôle des gestes, canevas Android.
 - [Carte Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/carte-circuit-garage.md) : moteur immuable lors des retouches UI, frise issue du circuit réel, raccord par ports.
