@@ -34,3 +34,7 @@ Les règles du tempo maître et les gestes de réglage figurent dans la fiche Br
 L’archive privée comprend les photos d’origine, les études de façade, les canevas et les pièces WebP indexées par un inventaire CSV et une liste SHA-256. Ce lot contient le canevas BIM! v7. Il est rangé dans le dossier Bruit!Bruit! sous le nom Bruit-Bruit-Archive-Design.zip.
 
 [Passation active du Registre](https://github.com/FlyingZulu/Registre/blob/main/PASSATION-ACTIVE.md) · [Carte du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/carte-circuit-garage.md)
+
+## Brain · MIX Live
+
+Décision de conception validée par Flying Zulu le 30 novembre 2026. La première page du mixeur présente, de gauche à droite, **Beat · Turbo PCM · Samples · Loops**. La platine entre dans le mix et reste disponible comme source de resampling. Son volume se règle en façade, son routage et ses effets depuis la platine. Elle reste hors des banques de tranches de Brain.
