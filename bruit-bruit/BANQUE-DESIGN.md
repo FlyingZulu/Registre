@@ -58,6 +58,6 @@ Proposition de moteur commune aux deux listes. Les sirènes utilisent la modulat
 
 ### Façade compacte de CANIF
 
-Direction exprimée par Flying Zulu le 30 novembre 2026. La vue principale est compacte, conserve les potards et s’inspire de la densité du Quokka de Koala Sampler. La façade a une identité propre à CANIF. Les presets Sons et Sirènes restent accessibles depuis cette vue en un tap.
+Direction exprimée par Flying Zulu le 30 novembre 2026. CANIF s’intègre comme un module à part entière de la Zone de Bruit!Bruit!, aux mêmes largeur et hauteur que Turing Machine et Turbo PCM. La disposition des commandes à l’intérieur de ce gabarit reste compacte, conserve les potards et s’inspire de la densité du Quokka de Koala Sampler. La façade a une identité propre à CANIF. Les presets Sons et Sirènes restent accessibles depuis cette vue en un tap.
 
 Proposition pour le canevas. Réunir les deux rangées de presets, un petit afficheur monochrome et trois potards sur la même façade. L’afficheur montre la forme de l’oscillateur pour les sons et la courbe de hauteur pour les sirènes. Les trois potards proposés règlent Forme, Cutoff et Résonance en jeu mélodique, puis Hauteur, Vitesse et Amplitude de modulation pour les sirènes. Les libellés suivent leurs fonctions. Un bouton ENV donne accès aux réglages d’enveloppe. Prévoir des capuchons contrastés issus de la banque graphique et une plaque CANIF. Vérifier la lecture des libellés et la prise en main sur Redmi.
