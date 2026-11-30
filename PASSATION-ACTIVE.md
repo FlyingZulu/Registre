@@ -4,7 +4,12 @@ Statut : consolidation documentaire autorisée, aucun changement de code ni nouv
 
 ## Bruit!Bruit! · CANIF · passation
 
-**Point de reprise du 30 novembre 2026.** Flying Zulu retient le **canevas 03** et écarte le skin 04. L’état de référence se trouve dans `dist/canevas/v3.html`, commit source du site `1138a1594e971f3649a5d4689aa86779c97e2960`. La reprise graphique est confiée à la prochaine session. [Canevas 03 dans Brave](https://canif-banc-android.confidentfield16.chatgpt.site/canevas/v3.html) · [Fiche CANIF et historique](bruit-bruit/BANQUE-DESIGN.md#canif--canevas-03)
+**Décision la plus récente, 30 novembre 2026.** La [façade CANIF 11](https://canif-banc-android.confidentfield16.chatgpt.site/canevas/v11.html) est validée graphiquement avec la vis basse droite retirée. Le 03 reste la référence historique du layout. La cible de recette audio est l’APK. Le moteur Web et ses mesures relèvent de l’historique.
+
+**Reprise Android.** Raccorder les capsules Paléo et Ladder éprouvées dans EAST et WEST, préserver leur état et limiter le banc à leurs raccords dans CANIF. Le donneur historique WEST 0021 est disponible, tandis que le commit de référence EAST 0188/WEST 0029 reste à retrouver. L’essai C sur hôte repère un saut à la bascule MOJO → Overdrive. Les deux parcours Android et les mesures sont dans la [fiche de recette native CANIF](bruit-bruit/canif/2026-11-30-recette-native-canif.md). Le raccordement au reste de Bruit!Bruit! attend la recette Android.
+
+
+**Référence historique du 30 novembre 2026.** Flying Zulu retient le **canevas 03** et écarte le skin 04. L’état de référence se trouve dans `dist/canevas/v3.html`, commit source du site `1138a1594e971f3649a5d4689aa86779c97e2960`. [Canevas 03 dans Brave](https://canif-banc-android.confidentfield16.chatgpt.site/canevas/v3.html) · [Fiche CANIF et historique](bruit-bruit/BANQUE-DESIGN.md#canif--canevas-03)
 
 - **Façade et gestes.** Gabarit de la Zone en négatif. Écran tactile pour Forme et Morph, quatre potards sous l’écran et colonne fixe Cutoff, Drive, Mix. Bandeau dans l’ordre dé Probi, PRESET, JEU, LFO, FX, Options. Options s’ouvre au premier appui et se ferme au suivant. L’appui bref ouvre le contexte du dernier potard touché. L’appui long ouvre les réglages généraux.
 - **Presets.** Vingt sons et six sirènes. « Enregistrer preset » est le libellé de sauvegarde. Le nom automatique reste éditable. Miaou répète le miaulement tant que la note est tenue.
