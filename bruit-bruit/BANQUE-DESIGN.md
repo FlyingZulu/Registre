@@ -15,6 +15,10 @@
 
 Les quatre photos du 29 novembre montrent les capuchons, leviers et glissières à conserver comme références. Elles sont conservées en couleur avec les fichiers de travail. Les recadrages sont des références visuelles sur leur fond d’origine. Le joystick et l’orgue en pixels appartiennent aux études précédentes. Turing utilise désormais les colonnes de son écran monochrome et Turbo PCM utilise le pad XY.
 
+## FX · Pédales, LFO et Labos
+
+La v62 du banc Web est la référence graphique validée le 1er décembre 2026 pour les trois pages FX. Elle fixe le blanc cassé neutre, les motifs géométriques simples des LFO, leurs touches en relief, leurs capuchons distincts et les marges entre les modules. La fiche précise les gestes à reproduire et les contrôles à rejouer avant portage. [Référence graphique FX v62](pedalboard-lfo/2026-12-01-reference-graphique-fx-v62.md)
+
 ## BIM! · Séquenceur et P-locks
 
 - Longueur indépendante de 1 à 64 pas par piste, jusqu’à quatre banques de 16. Un swipe à gauche avance, un swipe à droite recule. En P-locks, maintenir le badge et tourner le sélecteur de pas fait aussi sauter de 16 en 16, en gardant la position relative dans la banque. Un tap passe à la banque suivante.
