@@ -27,6 +27,7 @@ On peut envoyer un sample de **Bruit!Bruit!** vers la capsule de **Bruiiit!** su
 
 ## Reprise des chantiers
 
+- [Bruit!Bruit! · dépôt du projet](https://github.com/FlyingZulu/Bruit-Bruit-)
 - [Passation active — état, décisions et points à vérifier](PASSATION-ACTIVE.md)
 
 Consulter cette fiche et les dernières entrées du journal avant toute reprise. Les références historiques ne remplacent pas les décisions explicites plus récentes ; toute contradiction non résolue doit être soumise à Flying Zulu avant intervention.
