@@ -35,6 +35,17 @@ flowchart LR
 
 Après écoute, étendre la même sortie aux autres filtres de base. Le mélange de plusieurs rejets et l’inversion de polarité restent des pistes à essayer. Pour un **deuxième Labo**, essayer **Le Creux** sur le même patch. BIM! fournit une empreinte spectrale par frappe. Le Labo en extrait une portion du synthé et rend cette portion sur une sortie séparée.
 
+## Façades proposées · Labos Machine
+
+Deux boîtes monochromes au même gabarit, avec une vitre carrée. La vitre montre l’action du module pendant le jeu.
+
+| Labo | Façade et retour visuel | Commandes |
+| --- | --- | --- |
+| **Labo de rejet · Deux traces** | Boîte noire. Deux tracés synchronisés sous la vitre. En haut, le signal filtré qui continue vers la piste. En bas, le rejet disponible au Labo. Un cartouche indique la source, par exemple `TURBO · LADDER`. En jouant le cutoff sur la source, on voit le rejet changer. | Gabarit à quatre coins. Pour le premier essai, deux potards en haut, **Source** et **Niveau de sortie**. La vitre sert d’écran. |
+| **Le Creux · Une empreinte** | Une bande claire porte une entaille noire, du grave à gauche à l’aigu à droite. À chaque frappe, l’entaille montre où le signal est creusé. La forme apparaît en blanc en dessous pour montrer la partie retirée, disponible sur sa propre sortie. | Vitre **XY**. X règle la largeur de l’empreinte autour des fréquences détectées. Y règle la profondeur du creux. Deux potards aux coins règlent le **Retour** et le **Niveau de la sortie Retiré**. |
+
+Premier dessin à explorer avec **Deux traces**, puis **Une empreinte** sur un accord tenu et un charley. Propositions issues de l’échange entre Flying Zulu et l’agent. Façades à dessiner et à essayer en jeu.
+
 ## Autres pistes
 
 | Idée | Premier essai |
