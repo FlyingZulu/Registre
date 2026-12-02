@@ -42,11 +42,13 @@ Deux boîtes monochromes au même gabarit, avec une vitre carrée. La vitre mont
 | Labo | Façade et retour visuel | Commandes |
 | --- | --- | --- |
 | **Labo de rejet · Deux traces** | Boîte noire. Deux tracés synchronisés sous la vitre. En haut, le signal filtré qui continue vers la piste. En bas, le rejet disponible au Labo. Un cartouche indique la source, par exemple `TURBO · LADDER`. En jouant le cutoff sur la source, on voit le rejet changer. | Gabarit à quatre coins. Pour le premier essai, deux potards en haut, **Source** et **Niveau de sortie**. La vitre sert d’écran. |
-| **Le Creux · Une empreinte** | Une bande claire porte une entaille noire, du grave à gauche à l’aigu à droite. À chaque frappe, l’entaille montre où le signal est creusé. La forme apparaît en blanc en dessous pour montrer la partie retirée, disponible sur sa propre sortie. | Vitre **XY**. X règle la largeur de l’empreinte autour des fréquences détectées. Y règle la profondeur du creux. Deux potards aux coins peuvent piloter les modules raccordés. Retour et Niveau restent des réglages locaux à placer si l’essai en confirme le besoin. |
+| **Le Creux · Une empreinte** | Une bande claire porte une entaille noire, du grave à gauche à l’aigu à droite. À chaque frappe, l’entaille montre où le signal est creusé. La forme apparaît en blanc en dessous pour montrer la partie retirée, disponible sur sa propre sortie. | Vitre **XY**. X règle la largeur de l’empreinte autour des fréquences détectées. Y règle la profondeur du creux. Jusqu’à quatre potards aux coins peuvent piloter les modules raccordés. Retour et Niveau restent des réglages locaux à placer si l’essai en confirme le besoin. |
 
 Premier dessin à explorer avec **Deux traces**, puis **Une empreinte** sur un accord tenu et un charley. Propositions issues de l’échange entre Flying Zulu et l’agent. Façades à dessiner et à essayer en jeu.
 
 ### Potards assignables aux modules raccordés
+
+Deux potards pour le premier essai, jusqu’à quatre selon le Labo et le patch. Chaque potard peut être assigné indépendamment à un paramètre en amont ou en aval.
 
 - **Amont** — Depuis Le Creux, régler un paramètre du module qui l’alimente. Premier exemple à essayer avec le decay du charley BIM! qui fournit l’empreinte.
 - **Aval** — Depuis la même page, régler un paramètre du module qui reçoit l’une des sorties. Premier exemple à essayer avec le drive de la disto qui reçoit la sortie Retiré.
