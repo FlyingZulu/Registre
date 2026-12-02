@@ -32,6 +32,13 @@ On peut envoyer un sample de **Bruit!Bruit!** vers la capsule de **Bruiiit!** su
 
 Consulter cette fiche et les dernières entrées du journal avant toute reprise. Les références historiques ne remplacent pas les décisions explicites plus récentes ; toute contradiction non résolue doit être soumise à Flying Zulu avant intervention.
 
+## Note de relais — Projets Zulu
+
+- **Avant de reprendre** — Lire les règles du projet et les dernières entrées du Registre.
+- **En cours de route** — Garder l’objectif en tête pendant les digressions. Intégrer les corrections et poursuivre. Si une idée change la direction, dire où elle s’insère. Si son statut reste ambigu et que cela change le résultat, demander.
+- **Pendant les essais** — Signaler les choix importants assez tôt pour que Flying Zulu puisse intervenir. Préserver les décisions validées et explorer là où le choix reste ouvert.
+- **Au passage de relais** — Noter la date et l’heure, la version, le geste testé, les conditions, le résultat observé et où reprendre. Distinguer une lecture du code d’un essai réalisé. Garder les échecs qui éclairent la suite.
+
 ## Journal
 
 - [Journal des interventions](JOURNAL-INTERVENTIONS.md)
