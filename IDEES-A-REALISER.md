@@ -41,6 +41,8 @@ Après écoute, étendre la même sortie aux autres filtres de base. Le mélange
 
 **Format commun.** Boîte carrée, un potard à chaque angle et un écran tactile XY au centre. L’écran renvoie un retour visuel lié à l’interaction. Les axes et les potards prennent leur rôle selon le Labo. Un potard peut rester libre ou piloter un module raccordé.
 
+**Geste XY.** Le doigt entre en contact avec la matière représentée sous la vitre. Le retour visuel suit le geste là où on touche l’écran et aide à entendre ce qu’on est en train de déplacer ou de sculpter. Dans Le Creux, essayer de saisir l’entaille elle-même, de l’élargir horizontalement et de la creuser verticalement. Dans le Labo de rejet, garder les axes ouverts jusqu’à ce qu’on trouve un geste qui donne cette sensation.
+
 Pour ces deux propositions Machine, la façade est monochrome et l’écran prend la forme d’une vitre carrée.
 
 | Labo | Façade et retour visuel | Commandes |
