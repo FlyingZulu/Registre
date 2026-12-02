@@ -39,6 +39,8 @@ Après écoute, étendre la même sortie aux autres filtres de base. Le mélange
 
 **Principe des Labos.** L’agent IA propose le comportement du module. Flying Zulu guide et affine l’idée avec lui. La boîte garde une part de mystère, et son écran réagit au son ou au geste pour donner une prise pendant le jeu.
 
+**Façon de jouer.** Le Labo évolue avec les signaux et les événements du patch, même quand on lâche les commandes. On écoute, on regarde, puis on intervient par touches avec un potard ou le XY. On peut accompagner ce qu’il fait ou se laisser accompagner par lui. Le retour visuel permet de suivre ses réactions pendant que les mains jouent ailleurs.
+
 **Format commun.** Boîte carrée, un potard à chaque angle et un écran tactile XY au centre. L’écran renvoie un retour visuel lié à l’interaction. Les axes et les potards prennent leur rôle selon le Labo. Un potard peut rester libre ou piloter un module raccordé.
 
 **Geste XY.** Selon le Labo, l’écran peut servir à jouer un effet directement ou à perturber un peu ce qui se passe sous la vitre. Le retour visuel accompagne le geste. Dans Le Creux, élargir ou approfondir l’entaille reste une piste. Dans le Labo de rejet, une petite variation au toucher peut suffire.
