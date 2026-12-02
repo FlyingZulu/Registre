@@ -39,6 +39,10 @@ Consulter cette fiche et les dernières entrées du journal avant toute reprise.
 - **Pendant les essais** — Signaler les choix importants assez tôt pour que Flying Zulu puisse intervenir. Préserver les décisions validées et explorer là où le choix reste ouvert.
 - **Au passage de relais** — Noter la date et l’heure, la version, le geste testé, les conditions, le résultat observé et où reprendre. Distinguer une lecture du code d’un essai réalisé. Garder les échecs qui éclairent la suite.
 
+## Idées à réaliser
+
+- [Pistes sonores et plan du Labo de rejet](IDEES-A-REALISER.md)
+
 ## Journal
 
 - [Journal des interventions](JOURNAL-INTERVENTIONS.md)
