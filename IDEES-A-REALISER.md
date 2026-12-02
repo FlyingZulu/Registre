@@ -1,0 +1,48 @@
+# Idées à réaliser — Projets Zulu
+
+2 décembre 2026 · Pistes de conception. Premier chantier proposé pour Bruit!Bruit! et son Brain.
+
+## Priorité · Labo de rejet des filtres
+
+**But.** Donner une deuxième sortie audio aux filtres de base. Le Ladder et le Paléo gardent leur sortie filtrée vers la piste. Le Labo donne accès par défaut à tous les rejets disponibles. On sélectionne la source à écouter ou à envoyer vers un effet. Une source disponible ne devient audible que si on ouvre son écoute ou qu’on la raccorde.
+
+### Circuit proposé
+
+```mermaid
+flowchart LR
+    I["Entrée du filtre"] --> F["Ladder ou Paléo"]
+    I --> A["Alignement si nécessaire"]
+    F --> P["Piste · sortie filtrée"]
+    A --> S["Soustraction"]
+    F -->|signe moins| S
+    S --> L["Labo · choix de la source"]
+    L --> D["Disto ou autre destination"]
+```
+
+- Prendre l’entrée et la sortie immédiates du même filtre, avant les faders et les effets suivants. Calculer par canal **rejet = entrée alignée − sortie filtrée**. Compenser le retard de traitement fixe s’il existe. La phase du filtre fait partie du résultat. La résonance et le drive peuvent aussi s’entendre dans le rejet.
+- Réutiliser la sortie calculée par le filtre à chaque bloc. Le coût DSP à mesurer comprend la soustraction, les éventuels buffers et le transport du signal. Prévoir un casque d’écoute ou une préécoute au niveau bas, du headroom et une transition courte entre deux sources pour éviter les clics.
+- Publier une sortie audio distincte par instance et résoudre le sélecteur par identité stable dans Brain. Le Labo peut lister ces sources sans câbles manuels. Câbler sa sortie vers les destinations autorisées, avec les règles de compatibilité et de boucle du [contrat des ports Zulu](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/contrat-ports-patch-zulu.md).
+- Si les deux signaux sont déjà accessibles au même étage, la modification tient au raccord et à la soustraction. Si un des deux manque, identifier le point de prélèvement avant toute retouche du moteur. Reprendre les noms et ports réels du [Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/carte-circuit-garage.md).
+
+### Plan d’attaque
+
+| Ordre | Travail | Vérification |
+| --- | --- | --- |
+| 1 | Repérer les ports réels et les formats audio sur le banc Bruit!Bruit! de référence. Brancher d’abord Turbo PCM et son Ladder. | La voie normale sonne comme avant, avec le Labo au repos. |
+| 2 | Exposer le rejet et ajouter une écoute isolée dans le Labo. | À gains unitaires et avant effets, filtré + rejet retrouve l’entrée alignée, à l’arrondi près. Tester cutoff fixe et en mouvement. En bypass transparent, le rejet est nul. |
+| 3 | Ajouter Paléo et tester le sélecteur de source sur deux instances de filtres disponibles. | Chaque source suit son propre cutoff. Le changement de source se fait sans clic et le patch rappelle l’instance choisie. |
+| 4 | Essayer rejet → disto et piste filtrée → slicer. Écouter en jouant le cutoff puis tester le patch sur Redmi. | Le geste répartit la matière entre les deux chaînes. Relever les crêtes et la charge audio en jeu. |
+
+Après écoute, étendre la même sortie aux autres filtres de base. Le mélange de plusieurs rejets et l’inversion de polarité restent des pistes à essayer. Pour un **deuxième Labo**, essayer **Le Creux** sur le même patch. BIM! fournit une empreinte spectrale par frappe. Le Labo en extrait une portion du synthé et rend cette portion sur une sortie séparée.
+
+## Autres pistes
+
+| Idée | Premier essai |
+| --- | --- |
+| **Garde ça** | Récupérer les deux dernières secondes après FX et lire le fragment dans la section sample ou Grain. |
+| **L’Écart** | Aligner deux frappes successives du même sample, écouter leur différence, puis changer le decay d’un seul pas. |
+| **La Réplique** | Une frappe BIM! prélève un fragment sur une autre piste. Déplacer le pas pour attraper un autre bout du BBD. |
+| **Le Creux** | Un charley découpe un accord selon son empreinte spectrale. Écouter l’accord creusé et envoyer la partie retirée dans Grain. |
+| **Le Souffleur** | Rejouer la fin d’une phrase dans le silence qui suit, puis couper la réponse à la reprise du jeu. |
+| **BIM! → Labo → synthé** | Router la frappe ou la vélocité de caisse claire vers une modulation du filtre. Vérifier le raccord par les ports existants. |
+| **BBD joué par les notes** | Faire bouger légèrement le temps du délai selon la hauteur et écouter comment les répétitions déjà présentes se déforment. |
