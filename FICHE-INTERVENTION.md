@@ -15,5 +15,10 @@ Ouvrir une entrée dès le démarrage, la compléter à chaque action significat
 - [ ] Journal du projet renseigné et référencé dans le Registre
 - [ ] Carnet de santé actualisé
 - [ ] Recettes et échecs indexés
-- [ ] Références GitHub et miroir Notion vérifiées ou écart signalé
+- [ ] Référence documentaire vérifiée ; contrôle du miroir délégué à la synchronisation, écart ou attente signalé
 GitHub reste la référence versionnée. Préserver l'historique et les notes propres à Notion. Ne pas déclarer une validation non exécutée. En cas de contradiction, demander clarification.
+
+
+## Consultation optimisée et redondance documentaire
+
+Décision du 3 décembre 2026 : une seule lecture pour travailler, deux emplacements pour conserver. GitHub est la référence versionnée et le point d'entrée technique par défaut ; Notion est le miroir documentaire et le point d'entrée de consultation humaine. Un agent consulte une seule plateforme pour les documents identiques ; consulter l'autre uniquement en cas d'indisponibilité, information manquante, divergence, doute sur la fraîcheur ou besoin de preuve technique. Vérifier la date et le commit de référence disponibles. L'agent de synchronisation seul compare systématiquement les deux, privilégie les changements depuis le dernier contrôle et conserve les notes spécifiques, sans écrasement ni suppression. Signaler les écarts non résolus. La vérification de clôture GitHub/Notion peut être déléguée à cet agent ; noter synchronisation en attente si non confirmée. Un miroir documentaire ne remplace pas une sauvegarde indépendante du code, branches et artefacts.
