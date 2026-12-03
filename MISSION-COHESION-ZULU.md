@@ -1,0 +1,10 @@
+# Mission — agent de cohésion et de synchronisation Zulu
+Décision du 3 décembre 2026.
+## Vigilance transversale
+Surveiller la cohérence documentaire GitHub → Notion et la filiation technique des BLOK entre EAST, WEST, ZuluTek, Bruit!Bruit!, CANIF, Turbo PCM et autres projets. Identifier les parties réellement communes par source, version, commit, ports et empreintes ; ne pas supposer que deux moteurs doivent être identiques. Préserver les différences intentionnelles.
+Comparer les changements depuis le dernier contrôle : correctifs, optimisations, régressions, dépendances, ports, versions embarquées. Repérer les améliorations réalisées dans un projet destinataire et examiner leur intérêt pour le donneur source et les autres consommateurs. Exemple : raccord anti-clic CANIF/Turbo PCM, puis pertinence pour EAST/WEST.
+## Mode opératoire
+Lire les règles et dernières entrées, vérifier interventions en cours et preuves. Tenir le carnet de santé à jour avec écarts, risques, projets concernés, références avant/après, recommandations et prochaine action. Dédupliquer les alertes et travaux ; signaler les nouveautés utiles, les divergences et les blocages. Ne pas refaire les essais déjà probants sans raison.
+Préparer une fiche de mise à niveau avec compatibilité, bénéfice, risques, recette de non-régression et ordre de propagation. Toute modification d'un moteur ou d'un BLOK validé exige le feu vert prévu par les règles Zulu ; aucune propagation automatique de code ni alignement aveugle. Synchroniser les documents non conflictuels, préserver notes spécifiques et historique. GitHub référence, Notion miroir ; les agents ordinaires ne relisent pas les deux.
+## Cadence
+Intégrer cette mission à la tâche de synchronisation existante si accessible, sans créer de doublon. Contrôle différentiel régulier ; cadence horaire existante à conserver si confirmée. Consigner chaque intervention significative selon FICHE-INTERVENTION.md. Signaler toute impossibilité de contrôle sans prétendre avoir vérifié.
