@@ -48,3 +48,10 @@ Consulter cette fiche et les dernières entrées du journal avant toute reprise.
 - [Journal des interventions](JOURNAL-INTERVENTIONS.md)
 
 Chaque entrée doit distinguer les changements effectivement commités, les analyses, les validations réalisées et les points restant à vérifier. Ne jamais présenter une hypothèse comme un correctif validé.
+
+## Carnet de santé de l’écosystème Zulu
+
+- [Carnet de santé](CARNET-DE-SANTE.md) · [Miroir Notion](https://app.notion.com/p/42bb14594f0381fda6fcf8a2087d842f?pvs=204)
+- [Reprise anti-clic CANIF et Turbo PCM](https://github.com/FlyingZulu/Bruit-Bruit-/blob/main/bruit-bruit/canif/2026-12-03-reprise-anticlic-drive.md)
+
+Avant intervention, consulter la vue santé en complément du journal et des passations. Réutiliser les BLOK existants, remonter les découvertes à la source et propager les améliorations validées après contrôle de compatibilité. Mettre à jour la vue santé après chaque intervention, sans effacer l’historique.
