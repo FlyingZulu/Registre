@@ -55,3 +55,8 @@ Chaque entrée doit distinguer les changements effectivement commités, les anal
 - [Reprise anti-clic CANIF et Turbo PCM](https://github.com/FlyingZulu/Bruit-Bruit-/blob/main/bruit-bruit/canif/2026-12-03-reprise-anticlic-drive.md)
 
 Avant intervention, consulter la vue santé en complément du journal et des passations. Réutiliser les BLOK existants, remonter les découvertes à la source et propager les améliorations validées après contrôle de compatibilité. Mettre à jour la vue santé après chaque intervention, sans effacer l’historique.
+
+
+## Journal horodaté obligatoire — tous les agents
+
+Appliquer la [fiche d’intervention obligatoire](FICHE-INTERVENTION.md) dès le début, pendant les actions significatives et à la clôture. Identifier agent, dépôt, branche, commits et heures avec fuseau ; vérifier les travaux en cours pour éviter les doublons. Conserver les erreurs et recettes, ajouter les corrections sans effacer l’historique.
