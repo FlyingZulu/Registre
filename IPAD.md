@@ -33,7 +33,7 @@ Flying Zulu souhaite récupérer des smartphones et tablettes de générations e
 | Surface tactile, capteurs ou écran d’appoint | Faire remonter un geste ou un capteur, ou afficher un état envoyé par une autre machine. |
 | Appareil dédié avec démarrage dans l’app | Relancer après arrêt complet et vérifier l’accès direct à la fonction retenue. |
 
-Pour chaque appareil récupéré, relever le modèle exact, le système présent, les connecteurs et ce qui fonctionne déjà. Garder la référence de départ pour comparer ensuite un portage natif, une ROM ou un autre système. Un **hub USB alimenté**, ou un **câble en Y compatible**, fait partie du montage normal du banc quand il faut alimenter l’appareil et raccorder un périphérique. Noter le montage utilisé avec le résultat de l’essai.
+Pour chaque appareil récupéré, relever le modèle exact, le système présent, les connecteurs et ce qui fonctionne déjà. Garder la référence de départ pour comparer ensuite un portage natif, une ROM ou un autre système. Un **hub USB alimenté**, ou un **câble en Y compatible**, fait partie du montage normal du banc quand il faut alimenter l’appareil et raccorder un périphérique. Noter le montage utilisé avec le résultat de l’essai. Pour les appareils dont la batterie a perdu une grande partie de son autonomie, prévoir l’alimentation continue dès la conception du poste. Tester une session complète sur secteur avec les périphériques branchés et, pour un poste dédié, vérifier la reprise après une coupure d’alimentation.
 
 ## Appareils
 
