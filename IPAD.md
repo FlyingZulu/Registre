@@ -83,6 +83,8 @@ Android prévoit le **mode Lock Task** pour une app dédiée. Dès Android 5.0, 
 
 **MobMuPlat** embarque Pure Data sur Android et iOS avec des interfaces utilisateur dédiées. **libpd** rend le moteur Pure Data intégrable à une autre app. L’exemple montre comment découpler le moteur audio, la façade tactile et les transports propres à l’appareil. Pour Zulu, l’intérêt est architectural. Le premier essai peut reprendre un moteur Zulu existant au lieu de changer de moteur. [MobMuPlat](https://github.com/monkeyswarm/MobMuPlat) · [libpd](https://github.com/libpd/libpd)
 
+Le guide donne un mécanisme précis à étudier. La façade et le patch se chargent séparément. Chaque commande porte une adresse de style OSC. Les gestes arrivent au patch via `fromGUI` et le patch renvoie l’état à la façade via `toGUI`. Une mise à jour `set` change l’affichage sans réémettre le geste. Le fichier `PdWrapper.pd` simule cet échange sur ordinateur. Pour Zulu, comparer ce mécanisme aux ports et aux retours d’état existants. Un exemple à suivre est le rappel d’un kit ou un réglage depuis le FM‑1 qui met à jour le potard de Zulu Contrôle sans lui renvoyer la même commande. [Guide MobMuPlat](https://danieliglesia.com/mobmuplat/doc/index.htm)
+
 ### Ce que cela apporte au parc Zulu
 
 | Appareil | Information vérifiée et implication |
