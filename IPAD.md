@@ -22,6 +22,19 @@ La piste Android existe déjà dans la documentation Zulu avec le [Xperia Z envi
 
 Un **système Zulu personnalisé** peut donc être un véritable système dédié, avec un démarrage directement dans l’instrument, même s’il réutilise un noyau Linux. Écrire son propre noyau est une autre ambition. Avec Orchard, distinguer trois étapes : démarrer une image de test, installer durablement un système, puis vérifier s’il se lance seul après un redémarrage à froid. Le démarrage temporaire documenté sur le mini 2 Wi‑Fi passe par un ordinateur. L’installation sur le stockage et le démarrage autonome doivent être qualifiés séparément avant de retenir un flux d’usage.
 
+## Parc d’essai ouvert
+
+Flying Zulu souhaite récupérer des smartphones et tablettes de générations et marques variées. Le Xperia Z, le Redmi Note 8 Pro, un ancien Wiko dont le modèle reste à identifier et les anciens iPad donnent les premiers exemples. Les pistes restent ouvertes. Le choix du système, du portage et du rôle vient ensuite, en fonction du modèle exact et des possibilités observées.
+
+| Rôle à explorer | Premier essai commun |
+| --- | --- |
+| Module sonore autonome | Jouer un motif local, tester la sortie audio et relever le comportement en session. |
+| Console ou contrôleur pour le FM‑1 | Envoyer une note ou un réglage et vérifier le retour d’état. |
+| Surface tactile, capteurs ou écran d’appoint | Faire remonter un geste ou un capteur, ou afficher un état envoyé par une autre machine. |
+| Appareil dédié avec démarrage dans l’app | Relancer après arrêt complet et vérifier l’accès direct à la fonction retenue. |
+
+Pour chaque appareil récupéré, relever le modèle exact, le système présent, les connecteurs et ce qui fonctionne déjà. Garder la référence de départ pour comparer ensuite un portage natif, une ROM ou un autre système. Un **hub USB alimenté**, ou un **câble en Y compatible**, fait partie du montage normal du banc quand il faut alimenter l’appareil et raccorder un périphérique. Noter le montage utilisé avec le résultat de l’essai.
+
 ## Appareils
 
 | Appareil | Usage ou compatibilité à retenir |
@@ -64,7 +77,7 @@ LDSP permet de compiler un programme audio C++ ou Pure Data autonome, avec accè
 
 Android prévoit le **mode Lock Task** pour une app dédiée. Dès Android 5.0, une app peut être autorisée à fonctionner en kiosque sur un appareil entièrement géré. Il faut configurer la gestion de l’appareil et vérifier séparément le démarrage dans l’app ainsi que la récupération des connexions après redémarrage. Cette piste permet d’évaluer la prise en main d’un appareil Zulu avant d’envisager une ROM ou une image Linux. [Documentation Android](https://developer.android.com/work/dpc/dedicated-devices/lock-task-mode)
 
-**Octo4a** réemploie le téléphone Android comme serveur d’impression 3D. Une difficulté signalée par le projet est directement transposable à Zulu Contrôle : certains téléphones ne peuvent pas charger tout en pilotant un périphérique USB en mode hôte. Sur les appareils Zulu, tester l’alimentation et le FM‑1 ou l’interface audio ensemble, avec l’adaptateur réellement prévu. [Projet Octo4a](https://github.com/feelfreelinux/octo4a)
+**Octo4a** réemploie le téléphone Android comme serveur d’impression 3D. C’est un exemple d’appareil dédié qui conserve Android et exploite ses périphériques. [Projet Octo4a](https://github.com/feelfreelinux/octo4a)
 
 ### Réutiliser un moteur et adapter son enveloppe
 
@@ -75,10 +88,10 @@ Android prévoit le **mode Lock Task** pour une app dédiée. Dès Android 5.0, 
 | Appareil | Information vérifiée et implication |
 | --- | --- |
 | Xperia Z `yuga` | La piste ZuluDrums sur Android 5.1 en 32 bits existe. LineageOS 14.1 (Android 7.1) a bien été proposé pour le Xperia Z, aujourd’hui retiré du support officiel. Sur Android 5.1, l’API système `android.media.midi` n’est pas disponible, car elle arrive à l’API 23. Le MIDI USB, le MIDI réseau via ZuluLink et l’audio USB doivent être évalués séparément. [Dossier YUGA](https://github.com/FlyingZulu/FZulu-Control/blob/vibe/yuga-doc-480905/docs/YUGA.md) · [LineageOS](https://lineageos.github.io/lineage_wiki/devices/yuga/) · [API MIDI Android](https://developer.android.com/reference/android/media/midi/package-summary) |
-| Redmi Note 8 Pro `begonia` | UBports répertorie un port Ubuntu Touch pour ce modèle. Son existence ouvre une piste de réemploi sous Linux. L’audio temps réel, la reconnaissance du FM‑1 en mode USB hôte et la charge simultanée restent à vérifier. Le Redmi sert déjà de référence Android pour Bribri. [Fiche UBports](https://devices.ubuntu-touch.io/device/begonia/) |
+| Redmi Note 8 Pro `begonia` | UBports répertorie un port Ubuntu Touch pour ce modèle. Son existence ouvre une piste de réemploi sous Linux. L’audio temps réel et la reconnaissance du FM‑1 avec le montage USB alimenté restent à vérifier. Le Redmi sert déjà de référence Android pour Bribri. [Fiche UBports](https://devices.ubuntu-touch.io/device/begonia/) |
 | iPad mini 2 Wi‑Fi | Avec Orchard, le tactile et une sortie sur les haut-parleurs internes ont été démontrés. Le port du moteur Zulu, la latence et la connexion de jeu avec le FM‑1 restent à essayer. [Fiche Orchard](https://orchardlinux.org/devices/ipad-mini-2-wi-fi/) |
 
-Le premier comparatif proposé partirait du **Xperia Z avec ZuluDrums dans son environnement Android existant**, et du même motif et même DSP pour toute comparaison ultérieure. Relever les décrochages en audio, la réponse entre geste et son, et la tenue d’une session. Pour une console FM‑1, ajouter le démarrage à froid et un essai d’USB hôte pendant la charge. L’étude LDSP mesure surtout la marge du moteur, tandis que ces essais évalueraient l’appareil en situation de jeu. [Mesures de latence et décrochages sous Android](https://developer.android.com/games/sdk/oboe/low-latency-audio)
+Le premier comparatif proposé partirait du **Xperia Z avec ZuluDrums dans son environnement Android existant**, et du même motif et même DSP pour toute comparaison ultérieure. Relever les décrochages en audio, la réponse entre geste et son, et la tenue d’une session. Pour une console FM‑1, ajouter le démarrage à froid et un essai de liaison avec le montage USB alimenté. L’étude LDSP mesure surtout la marge du moteur, tandis que ces essais évalueraient l’appareil en situation de jeu. [Mesures de latence et décrochages sous Android](https://developer.android.com/games/sdk/oboe/low-latency-audio)
 
 ## Références
 
