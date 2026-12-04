@@ -52,6 +52,34 @@ La matrice évolue. Un son émis par les haut-parleurs n’établit ni la latenc
 - **Bruit!Bruit! sur iPadOS.** Partir de la version Android sur laquelle Flying Zulu œuvre. Vérifier l’audio et le multitouch sur le plus ancien appareil visé. La façade Web peut servir à la revue ergonomique. L’APK Android reste la référence technique du projet.
 - **Zulu Contrôle sous Linux.** Sur un mini 2 Wi‑Fi identifié, démarrer d’abord en RAM. Vérifier le tactile, une sortie audio et la reconnaissance du FM‑1 en USB. Mesurer ensuite la latence et la stabilité en jeu, avant d’envisager une image Zulu persistante et son lancement direct.
 
+## Précédents et briques à étudier
+
+### Un téléphone comme carte audio embarquée
+
+**LDSP** est le précédent le plus proche de la vision Zulu. Victor Zappi et Carla Sophie Tapparo ont comparé le même banc d’oscillateurs C++ sous LDSP et dans une app Android avec Oboe, sur six téléphones de 2014 à 2018. Certaines configurations ont dépassé le double d’oscillateurs. La capture, les capteurs et les entrées de contrôle étaient désactivés pour la comparaison. Le résultat mesure la capacité de synthèse avec les conditions de l’étude. La latence au doigt, le comportement USB et la stabilité d’un instrument complet restent à mesurer.
+
+LDSP permet de compiler un programme audio C++ ou Pure Data autonome, avec accès au tactile et à d’autres capteurs. Le projet requiert un Android rooté et une configuration propre à l’appareil. La compatibilité des Xperia Z et Redmi Zulu reste à établir. Pour Zulu, la méthode de comparaison est réutilisable dès maintenant : garder le même DSP et changer la couche qui le relie au matériel. [Étude DAFx 2023](https://www.dafx.de/paper-archive/2023/DAFx23_paper_44.pdf) · [Sources LDSP](https://github.com/victorzappi/LDSP)
+
+### Un appareil dédié avec le système d’origine
+
+Android prévoit le **mode Lock Task** pour une app dédiée. Dès Android 5.0, une app peut être autorisée à fonctionner en kiosque sur un appareil entièrement géré. Il faut configurer la gestion de l’appareil et vérifier séparément le démarrage dans l’app ainsi que la récupération des connexions après redémarrage. Cette piste permet d’évaluer la prise en main d’un appareil Zulu avant d’envisager une ROM ou une image Linux. [Documentation Android](https://developer.android.com/work/dpc/dedicated-devices/lock-task-mode)
+
+**Octo4a** réemploie le téléphone Android comme serveur d’impression 3D. Une difficulté signalée par le projet est directement transposable à Zulu Contrôle : certains téléphones ne peuvent pas charger tout en pilotant un périphérique USB en mode hôte. Sur les appareils Zulu, tester l’alimentation et le FM‑1 ou l’interface audio ensemble, avec l’adaptateur réellement prévu. [Projet Octo4a](https://github.com/feelfreelinux/octo4a)
+
+### Réutiliser un moteur et adapter son enveloppe
+
+**MobMuPlat** embarque Pure Data sur Android et iOS avec des interfaces utilisateur dédiées. **libpd** rend le moteur Pure Data intégrable à une autre app. L’exemple montre comment découpler le moteur audio, la façade tactile et les transports propres à l’appareil. Pour Zulu, l’intérêt est architectural. Le premier essai peut reprendre un moteur Zulu existant au lieu de changer de moteur. [MobMuPlat](https://github.com/monkeyswarm/MobMuPlat) · [libpd](https://github.com/libpd/libpd)
+
+### Ce que cela apporte au parc Zulu
+
+| Appareil | Information vérifiée et implication |
+| --- | --- |
+| Xperia Z `yuga` | La piste ZuluDrums sur Android 5.1 en 32 bits existe. LineageOS 14.1 (Android 7.1) a bien été proposé pour le Xperia Z, aujourd’hui retiré du support officiel. Sur Android 5.1, l’API système `android.media.midi` n’est pas disponible, car elle arrive à l’API 23. Le MIDI USB, le MIDI réseau via ZuluLink et l’audio USB doivent être évalués séparément. [Dossier YUGA](https://github.com/FlyingZulu/FZulu-Control/blob/vibe/yuga-doc-480905/docs/YUGA.md) · [LineageOS](https://lineageos.github.io/lineage_wiki/devices/yuga/) · [API MIDI Android](https://developer.android.com/reference/android/media/midi/package-summary) |
+| Redmi Note 8 Pro `begonia` | UBports répertorie un port Ubuntu Touch pour ce modèle. Son existence ouvre une piste de réemploi sous Linux. L’audio temps réel, la reconnaissance du FM‑1 en mode USB hôte et la charge simultanée restent à vérifier. Le Redmi sert déjà de référence Android pour Bribri. [Fiche UBports](https://devices.ubuntu-touch.io/device/begonia/) |
+| iPad mini 2 Wi‑Fi | Avec Orchard, le tactile et une sortie sur les haut-parleurs internes ont été démontrés. Le port du moteur Zulu, la latence et la connexion de jeu avec le FM‑1 restent à essayer. [Fiche Orchard](https://orchardlinux.org/devices/ipad-mini-2-wi-fi/) |
+
+Le premier comparatif proposé partirait du **Xperia Z avec ZuluDrums dans son environnement Android existant**, et du même motif et même DSP pour toute comparaison ultérieure. Relever les décrochages en audio, la réponse entre geste et son, et la tenue d’une session. Pour une console FM‑1, ajouter le démarrage à froid et un essai d’USB hôte pendant la charge. L’étude LDSP mesure surtout la marge du moteur, tandis que ces essais évalueraient l’appareil en situation de jeu. [Mesures de latence et décrochages sous Android](https://developer.android.com/games/sdk/oboe/low-latency-audio)
+
 ## Références
 
 - [Zulu Contrôle · dossier de la console](https://app.notion.com/p/41fb14594f0381998187d9b0ace2f18c?pvs=204) · [Sources Android](https://github.com/FlyingZulu/FZulu-Control/tree/vibe/yuga-doc-480905/zkontrol)
