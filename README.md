@@ -32,6 +32,10 @@ On peut envoyer un sample de **Bruit!Bruit!** vers la capsule de **Bruiiit!** su
 
 Consulter cette fiche et les dernières entrées du journal avant toute reprise. Les références historiques ne remplacent pas les décisions explicites plus récentes ; toute contradiction non résolue doit être soumise à Flying Zulu avant intervention.
 
+## iPad
+
+[Consulter les pistes iPad pour les projets Zulu](IPAD.md) · portage iPadOS, anciens modèles, Linux et système Zulu sur mesure.
+
 ## Note de relais — Projets Zulu
 
 - **Avant de reprendre** — Lire les règles du projet et les dernières entrées du Registre.
