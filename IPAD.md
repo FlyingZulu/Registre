@@ -2,6 +2,14 @@
 
 **État au 4 décembre 2026.** Étude de faisabilité. Les résultats matériels cités sont ceux de leurs auteurs. Les ports Zulu et la liaison avec le FM‑1 restent à essayer sur les appareils de Flying Zulu.
 
+## Vision Zulu · donner une seconde vie aux appareils
+
+À terme, Flying Zulu veut réemployer des smartphones et des tablettes Android ou Apple pour en faire des appareils dédiés à une fonction. Un ancien téléphone peut devenir un module sonore, une tablette une surface de jeu ou une console pour le FM‑1. La téléphonie et les usages généralistes cessent de définir le rôle de l’appareil.
+
+Le projet part du matériel disponible, par exemple l’écran tactile, les capteurs, l’audio et les ports, puis réutilise les briques logicielles qui servent la fonction choisie : pilotes, moteurs, protocoles, interfaces ou outils d’installation. Selon l’appareil et ce que Zulu veut en faire, cela peut aller d’une app dédiée sur le système d’origine à une refonte complète de l’environnement, avec démarrage dans l’instrument ou remplacement du système.
+
+La piste Android existe déjà dans la documentation Zulu avec le [Xperia Z envisagé comme module sonore](https://github.com/FlyingZulu/FZulu-Control/blob/vibe/yuga-doc-480905/docs/YUGA.md). La piste iPad inclut [Zulu Contrôle comme console du FM‑1](https://app.notion.com/p/41fb14594f0381998187d9b0ace2f18c?pvs=204). Ce sont des terrains d’exploration pour voir, appareil par appareil, quelles fonctions tiennent réellement en jeu.
+
 ## Ce qu’on peut construire
 
 | Piste | Ce que ça donne | Cible proposée |
