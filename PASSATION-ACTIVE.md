@@ -6,6 +6,14 @@ Statut : consolidation documentaire autorisée, aucun changement de code ni nouv
 
 [Passation du projet](https://github.com/FlyingZulu/Bruit-Bruit-/blob/main/PASSATION-ACTIVE.md) · [Journal du projet](https://github.com/FlyingZulu/Bruit-Bruit-/blob/main/JOURNAL-INTERVENTIONS.md) · [Grille des gestes](https://github.com/FlyingZulu/Bruit-Bruit-/blob/main/GRILLE-GESTES-GARAGE.md).
 
+## 4 décembre 2026 · priorité Bruit!Bruit! et liaison audio EAST/WEST
+
+Flying Zulu souhaite d’abord terminer **Bruit!Bruit! sur Android**, puis terminer **EAST et WEST** en préparant leur liaison avec Bribri. Bruit!Bruit! doit prendre en charge une partie du sampling et du looper audio pour les autres applications Zulu et, selon les liaisons disponibles, les firmwares du FM‑1. EAST et WEST utilisent les sons reçus dans leurs propres traitements, notamment leurs moteurs granulaires. La répartition exacte des fonctions locales et déléguées reste à définir.
+
+La piste **Zulu Fusion** documente déjà la capture du FM‑1 dans Bruit!Bruit! et l’envoi d’un sample traité vers la capsule de **Bruiiit!** sur le FM‑1. Ces liaisons sont des repères de conception. Leur existence dans la documentation ne valide pas un raccord opérationnel avec les versions courantes d’EAST et WEST. [Platine, capture et Zulu Fusion](https://github.com/FlyingZulu/Bruit-Bruit-/blob/main/projets/bruit-bruit/platine-et-capture.md) · [Contrat de ports Zulu](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/contrat-ports-patch-zulu.md)
+
+**Premier essai proposé.** Depuis un slot de la version Android actuelle de Bruit!Bruit!, envoyer un sample préparé vers un moteur granulaire destinataire. Vérifier la réception, le chargement à la destination voulue et la lecture granulaire audible. Rejouer le même geste sur l’autre moteur, puis étudier l’envoi d’une boucle issue du looper. Cartographier les ports disponibles et préciser ensuite le transport, le format, la cible APK ou firmware et les besoins éventuels de lecture synchronisée ou de flux audio continu. Ces choix restent ouverts.
+
 ## Références et priorités
 - [Méthodes Zulu](https://github.com/FlyingZulu/Atelier-zulu/blob/main/methodes/README.md) : débrief, feu vert, contrôle des gestes, canevas Android.
 - [Carte Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/carte-circuit-garage.md) : moteur immuable lors des retouches UI, frise issue du circuit réel, raccord par ports.
