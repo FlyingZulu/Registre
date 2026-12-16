@@ -108,3 +108,7 @@ Fonds de référence graphiquement validés par Flying Zulu : motifs photographi
 
 ## 2026-12-16 · EAST/WEST — Pedalboard
 Charte commune 1/2/3 pédales adaptatives, motifs sombres cohérents miniature/étendue, jauges et animations couleur effet, source de modulation couleur indépendante. Catalogue d'étude 24 identités du banc Web Bribri sauvegardé ; nouvelles propositions à valider. Aucun nouveau raccord DSP, paramètres MOJO/PLATE à vérifier (MIX/LEVEL et SIZE/PRE), animation illustrée seulement ; vérifier rendu 240×240 et disponibilité effective des 24 effets avant portage. [Journal](JOURNAL-INTERVENTIONS.md). Miroir Notion en attente.
+
+
+## 2026-12-16T06:57:22+01:00 — EAST/WEST · brique UI potentiomètre commune
+Décision visuelle pour Tools, Pedalboard et tous les contrôles du même type : liseré fin clair, secteurs de base de la couleur stable du module/paramètre, jauge élastique et identifiant dans la couleur indépendante de la source. [Charte et recette 240×240](https://github.com/FlyingZulu/FZuluTek/blob/5b0cc672b6796e1d247c7cabfb358a66ceb6e6fa/garage/east-west-emu/ui-review-01/README.md#référence-graphique-commune-des-potentiomètres--décision-du-16-décembre-2026). Le renderer hôte actuel ne dispose pas encore du secteur de base ; intégration et recette de non-régression à faire, moteur inchangé. Catalogue 24 pédales accepté provisoirement ; styles Tools validés en revue graphique. Aucun nouveau statut de validation technique ; miroir Notion à contrôler.
