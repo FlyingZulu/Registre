@@ -170,3 +170,7 @@ Décision visuelle pour Tools, Pedalboard et tous les contrôles du même type :
 
 ## 2026-12-16T14:16:59+01:00 — EAST/WEST · Mixer revue 11
 [Correction graphique](https://github.com/FlyingZulu/FZuluTek/blob/f6fac1cb2e058b760d365a4c9c6c99fb63464066/garage/east-west-emu/ui-review-01/CHARTE-RECETTE-02.md) : fin contour noir des valeurs colorées uniquement sur le blanc ; maquette statique inspectée, vue horizontale identique. Recette native et autres tranches à faire. Synchronisation Notion en attente.
+
+
+## 2026-12-16T14:33:41+01:00 — EAST/WEST · TOOLS exclusifs (conception)
+[Recette candidate](https://github.com/FlyingZulu/FZuluTek/blob/2afbdfc4aa96d1b02bb9565579c64eee35023e3b/garage/east-west-emu/TOOLS-SIGNATURE-EAST-WEST.md) : huit modules, quatre knobs, socle préservé ; distinction modulation/événement/audio, anti-doublons (ENV, SLEW, ATT, AUX, D Probi, EQ), contrôles catalogue/états, tests croisés et budget FM-1 à mesurer. Aucun changement moteur/code, aucune preuve nouvelle de test DSP/matériel. Sources 0195/0036 et ports exacts à évaluer, paramètres candidats à faire valider. Miroir Notion en attente.
