@@ -96,3 +96,7 @@ Partager les BLOK réellement similaires uniquement lorsque leur fonction, inter
 
 ## 2026-12-16T02:11:57+01:00 — EAST/WEST LCD : banc UI REVIEW 01
 Deux builds et exécutions du simulateur hôte officiel fm1-base réussis, **66 assertions / 56 captures LCD**, [code et recette](https://github.com/FlyingZulu/FZuluTek/tree/garage/east-west-emu-20261216/garage/east-west-emu/ui-review-01), FZuluTek a11ac70acafcfb0e6414affaa3ae9a934aef894b. Brique C graphique commune ; moteurs audio non modifiés. Ce sont deux bancs UI silencieux, pas deux firmwares musicaux ni un essai du CPU FM-1. Les entrées moteur réelles, unités, raccourcis non validés, D Probi, assignations Deck, sample/looper/BIM audio et essai réel restent ouverts. Source exacte 0195/0036 manquante. Miroir Notion en attente de vérification.
+
+
+## 2026-12-16 · PCM commun EAST/WEST – banc C historique
+[Intervention et preuves](interventions/2026-12-16-pcm-raccord-east-west.md) · [Garage](https://github.com/FlyingZulu/FZuluTek/tree/02f69eaa80242272dd0e7df2c1a109cd613b41df/garage/east-west-emu/pcm-integration). Raccord aux ports audio EAST 0186 et WEST 0021 de comparaison ; 58 sons × 8 chemins, 464 signaux non nuls distincts, ASan/UBSan PASS, témoins sans banque identiques. Glock très faible en cycle : écoute nécessaire. Source 0195/0036 et exécution CPU fm1-emu non récupérées, aucun .fwsc ni validation matérielle. Branche Garage isolée, pas de fusion. Miroir Notion en attente du contrôle de synchronisation.
