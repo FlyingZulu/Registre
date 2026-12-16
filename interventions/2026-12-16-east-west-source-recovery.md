@@ -19,3 +19,9 @@ Les bancs [TOOLS signature](https://github.com/FlyingZulu/FZuluTek/tree/621454a8
 
 ## Reprise
 Récupérer l'ancien checkout .git, bundle, ZIP complet ou environnement Codex ayant produit la référence du 26/11 ; vérifier arbre, historique et hash, identifier la base FM-1 et la correspondance des moteurs. Aucun remplacement à partir d'une archive antérieure sans accord. Conserver les moteurs à l'identique, greffer uniquement catalogue, états, contrôle et routages TOOLS via interfaces publiques ; établir les témoins pré/post et les tests de non-régression avant publication Garage. 
+
+## Clôture 14:50 Europe/Paris
+- Bancs .fwsc SHA256 EAST 4769dc4fb4e8157f824b686868dfc4ce79c78af727a88e1a3f14ea3a218b6769 ; WEST 459069a271dba23a035ccc56e0c7cb6a8f3e148758d2a401a88a26dadcf988d8.
+- 5000 ms, touches PLAY 1800–2000 et n7 2300–4000 : limite temps hôte 120 s, code 124, deux LCD RUNNING (CPU affiché 2/13 %, XRUN 0 dans les captures), pas de WAV ; premières captures planifiées échouées faute de dossier work, corrigé pendant essai.
+- 900 ms, touches PLAY 200–350 et n7 400–800, dossier work créé, fin code 0 chacun, 216 M instructions, LCD 65 frames, 34304 frames audio stéréo 44,1 kHz PCM16 par banc. LCD STOPPED, les deux WAV sont intégralement silencieux. Cause non établie (PLAY probablement trop tôt au démarrage). 26 accès MMIO inconnus par exécution. Boot CPU prouvé, état RUNNING observé dans l'essai long ; pas de validation audio CPU ni mesure de charge matérielle.
+- [Preuves captures, WAV et logs](https://chatgpt.com/library?file_id=libfile_fde3_f-73667e43a92081918c85f2514f97cb61_49eb179c2df08191992effac39907316&account_id=personal). Les tests hôte précédents restent valables sur leur seul périmètre. Aucun changement de code ni des moteurs ; intégration des firmware complets bloquée par référence source manquante. Notion : miroir via synchronisation existante, à contrôler.
