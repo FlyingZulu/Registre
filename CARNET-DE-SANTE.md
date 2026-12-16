@@ -142,3 +142,7 @@ Décision visuelle pour Tools, Pedalboard et tous les contrôles du même type :
 
 ## 2026-12-16T13:37:08+01:00 — EAST/WEST · Typographie MIX, revue 03
 [Charte et renderer](https://github.com/FlyingZulu/FZuluTek/blob/562002fb21526df3f7389384a492ac35ea71c7cf/garage/east-west-emu/ui-review-01/CHARTE-RECETTE-02.md) : distinction explicite manuscrite des intitulés et LCD Casio pour les valeurs alphanumériques de toutes les cellules ; maquette statique corrigée et inspectée, pas de test FM1 ni de nouvelle validation du moteur. Continuer la recette de l'atlas commun. Miroir Notion en attente.
+
+
+## 2026-12-16T13:42:45+01:00 — EAST/WEST · Mixer, études graphiques 04/05
+[Charte](https://github.com/FlyingZulu/FZuluTek/blob/6fc902d48fef8a70ad07d871164b01d31e1ad752/garage/east-west-emu/ui-review-01/CHARTE-RECETTE-02.md) : SEND réduit de 10 %, reste du rendu v04 identique. Nouvelle proposition manuscrite v03 isolée : courbes, i pointé, lettres élancées issues de l'observation des photos utilisateur, sans changement des valeurs LCD. Vérifications de rendu statique effectuées ; atlas pas encore approuvé, pas de test moteur/firmware/FM1. Miroir Notion en attente.
