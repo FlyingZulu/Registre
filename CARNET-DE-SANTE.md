@@ -104,3 +104,7 @@ Deux builds et exécutions du simulateur hôte officiel fm1-base réussis, **66 
 
 ## 2026-12-16 · EAST/WEST — fonds et typographie LCD
 Fonds de référence graphiquement validés par Flying Zulu : motifs photographiques d'origine réduits/répétés, violet EAST, orange cuivré WEST. Ressources graphiques existantes pour les fonds optionnels. Règle commune : identifiants alphanumériques (L1 etc.) et valeurs avec unités intégralement en typo numérique LCD cohérente, labels indépendants en manuscrite bâton. Écart L/1 observé dans la maquette ; correction et contrôle natif 240×240 lors de l'intégration encore ouverts. Aucun changement de code ni test moteur/matériel ; [journal](JOURNAL-INTERVENTIONS.md). Synchronisation Notion à contrôler.
+
+
+## 2026-12-16 · EAST/WEST — Pedalboard
+Charte commune 1/2/3 pédales adaptatives, motifs sombres cohérents miniature/étendue, jauges et animations couleur effet, source de modulation couleur indépendante. Catalogue d'étude 24 identités du banc Web Bribri sauvegardé ; nouvelles propositions à valider. Aucun nouveau raccord DSP, paramètres MOJO/PLATE à vérifier (MIX/LEVEL et SIZE/PRE), animation illustrée seulement ; vérifier rendu 240×240 et disponibilité effective des 24 effets avant portage. [Journal](JOURNAL-INTERVENTIONS.md). Miroir Notion en attente.
