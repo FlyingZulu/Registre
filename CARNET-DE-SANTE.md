@@ -146,3 +146,7 @@ Décision visuelle pour Tools, Pedalboard et tous les contrôles du même type :
 
 ## 2026-12-16T13:42:45+01:00 — EAST/WEST · Mixer, études graphiques 04/05
 [Charte](https://github.com/FlyingZulu/FZuluTek/blob/6fc902d48fef8a70ad07d871164b01d31e1ad752/garage/east-west-emu/ui-review-01/CHARTE-RECETTE-02.md) : SEND réduit de 10 %, reste du rendu v04 identique. Nouvelle proposition manuscrite v03 isolée : courbes, i pointé, lettres élancées issues de l'observation des photos utilisateur, sans changement des valeurs LCD. Vérifications de rendu statique effectuées ; atlas pas encore approuvé, pas de test moteur/firmware/FM1. Miroir Notion en attente.
+
+
+## 2026-12-16T13:48:55+01:00 — EAST/WEST · Typographie manuscrite revue 06
+[Charte et atlas candidat v04](https://github.com/FlyingZulu/FZuluTek/blob/56d650bc10eb5736743a5b546494d4de955b0351/garage/east-west-emu/ui-review-01/CHARTE-RECETTE-02.md) : variantes de forme, irrégularités stables et traits repassés, sans toucher aux cellules LCD (vérification pixel à pixel). Maquettes de conception uniquement, recette écran natif et choix définitif encore à faire. Synchronisation Notion en attente.
