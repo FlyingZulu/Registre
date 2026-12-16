@@ -162,3 +162,7 @@ Décision visuelle pour Tools, Pedalboard et tous les contrôles du même type :
 
 ## 2026-12-16T14:11:24+01:00 — EAST/WEST · Mixer revue 09, comparaison graphique
 [Essai jauge noire et texte couleur](https://github.com/FlyingZulu/FZuluTek/blob/aa9df08f3a0e8d62b9a31f9ce0a11793e0a0812f/garage/east-west-emu/ui-review-01/CHARTE-RECETTE-02.md) : vue horizontale vérifiée identique à revue 08 ; tranche verticale WEST seule modifiée. Contraste du cyan sur blanc aux faibles valeurs à vérifier, essai non validé, pas de changement moteur/firmware. Miroir Notion en attente.
+
+
+## 2026-12-16T14:14:42+01:00 — EAST/WEST · Mixer revue 10
+[Correction graphique](https://github.com/FlyingZulu/FZuluTek/blob/df3b190c62c76bd857c9e8ecd5202e4735e743ce/garage/east-west-emu/ui-review-01/CHARTE-RECETTE-02.md) : toutes valeurs de la colonne sélectionnée en couleur vive de tranche, jauges noires. Vue horizontale identique, états discrets uniformisés. Rendu statique seulement, contraste natif et autres couleurs à recetter. Synchronisation Notion en attente.
