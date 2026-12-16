@@ -112,3 +112,7 @@ Charte commune 1/2/3 pédales adaptatives, motifs sombres cohérents miniature/�
 
 ## 2026-12-16T06:57:22+01:00 — EAST/WEST · brique UI potentiomètre commune
 Décision visuelle pour Tools, Pedalboard et tous les contrôles du même type : liseré fin clair, secteurs de base de la couleur stable du module/paramètre, jauge élastique et identifiant dans la couleur indépendante de la source. [Charte et recette 240×240](https://github.com/FlyingZulu/FZuluTek/blob/5b0cc672b6796e1d247c7cabfb358a66ceb6e6fa/garage/east-west-emu/ui-review-01/README.md#référence-graphique-commune-des-potentiomètres--décision-du-16-décembre-2026). Le renderer hôte actuel ne dispose pas encore du secteur de base ; intégration et recette de non-régression à faire, moteur inchangé. Catalogue 24 pédales accepté provisoirement ; styles Tools validés en revue graphique. Aucun nouveau statut de validation technique ; miroir Notion à contrôler.
+
+
+## 2026-12-16T08:19:42+01:00 — EAST/WEST · modes de jeu et LOOP
+[Référence de conception](https://github.com/FlyingZulu/FZuluTek/blob/d963612e0524736ec3f3733fae5c884ad8112860/garage/east-west-emu/ui-review-01/README.md) : Deck 6×5, Pow! 10 boutons, BIM! 4 voix/20 variations, HOME quatre espaces. LOOP = 8 boucles × 16 tranches, fonctions LOOP et GATED LOOP distinctes ; ancienne maquette 16 slots rejetée par Flying Zulu. Donneur exact à identifier ; gestes/recettes à qualifier avant intégration. Test physique du layout BIM! par le pilote uniquement pour l'ergonomie ; pas de validation moteur, émulateur ni firmware. Miroir Notion en attente.
