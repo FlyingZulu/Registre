@@ -150,3 +150,7 @@ Décision visuelle pour Tools, Pedalboard et tous les contrôles du même type :
 
 ## 2026-12-16T13:48:55+01:00 — EAST/WEST · Typographie manuscrite revue 06
 [Charte et atlas candidat v04](https://github.com/FlyingZulu/FZuluTek/blob/56d650bc10eb5736743a5b546494d4de955b0351/garage/east-west-emu/ui-review-01/CHARTE-RECETTE-02.md) : variantes de forme, irrégularités stables et traits repassés, sans toucher aux cellules LCD (vérification pixel à pixel). Maquettes de conception uniquement, recette écran natif et choix définitif encore à faire. Synchronisation Notion en attente.
+
+
+## 2026-12-16T13:52:14+01:00 — EAST/WEST · Alphabet manuscrit revue 07
+[Charte et atlas candidat v05](https://github.com/FlyingZulu/FZuluTek/blob/f4b16269cb52b03258d2608866b5fcc5ea091981/garage/east-west-emu/ui-review-01/CHARTE-RECETTE-02.md) : 78 allographes, 3 par lettre de A à Z, planche de contrôle et mixer statique inspectés ; valeurs Casio identiques à revue 06. Z extrapolé, pas de propagation ou test matériel. Choix définitif de police en attente. Synchronisation Notion en attente.
