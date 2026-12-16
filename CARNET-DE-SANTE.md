@@ -100,3 +100,7 @@ Deux builds et exécutions du simulateur hôte officiel fm1-base réussis, **66 
 
 ## 2026-12-16 · PCM commun EAST/WEST – banc C historique
 [Intervention et preuves](interventions/2026-12-16-pcm-raccord-east-west.md) · [Garage](https://github.com/FlyingZulu/FZuluTek/tree/02f69eaa80242272dd0e7df2c1a109cd613b41df/garage/east-west-emu/pcm-integration). Raccord aux ports audio EAST 0186 et WEST 0021 de comparaison ; 58 sons × 8 chemins, 464 signaux non nuls distincts, ASan/UBSan PASS, témoins sans banque identiques. Glock très faible en cycle : écoute nécessaire. Source 0195/0036 et exécution CPU fm1-emu non récupérées, aucun .fwsc ni validation matérielle. Branche Garage isolée, pas de fusion. Miroir Notion en attente du contrôle de synchronisation.
+
+
+## 2026-12-16 · EAST/WEST — fonds et typographie LCD
+Fonds de référence graphiquement validés par Flying Zulu : motifs photographiques d'origine réduits/répétés, violet EAST, orange cuivré WEST. Ressources graphiques existantes pour les fonds optionnels. Règle commune : identifiants alphanumériques (L1 etc.) et valeurs avec unités intégralement en typo numérique LCD cohérente, labels indépendants en manuscrite bâton. Écart L/1 observé dans la maquette ; correction et contrôle natif 240×240 lors de l'intégration encore ouverts. Aucun changement de code ni test moteur/matériel ; [journal](JOURNAL-INTERVENTIONS.md). Synchronisation Notion à contrôler.
