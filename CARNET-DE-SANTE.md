@@ -158,3 +158,7 @@ Décision visuelle pour Tools, Pedalboard et tous les contrôles du même type :
 
 ## 2026-12-16T14:06:33+01:00 — EAST/WEST · Typographie manuscrite revue 08
 [Charte et candidat v06](https://github.com/FlyingZulu/FZuluTek/blob/309b3ddb7dcdf665ea3f561059aab9fed12d46d9/garage/east-west-emu/ui-review-01/CHARTE-RECETTE-02.md) : 94 allographes inspirés des photos du pilote, nouvelles constructions sélectives. Grille des valeurs inchangée pixel à pixel. Planche et mixer statiques inspectés, pas de validation du firmware. P triangulaire à vérifier en petit ; candidat à valider. Synchronisation Notion en attente.
+
+
+## 2026-12-16T14:11:24+01:00 — EAST/WEST · Mixer revue 09, comparaison graphique
+[Essai jauge noire et texte couleur](https://github.com/FlyingZulu/FZuluTek/blob/aa9df08f3a0e8d62b9a31f9ce0a11793e0a0812f/garage/east-west-emu/ui-review-01/CHARTE-RECETTE-02.md) : vue horizontale vérifiée identique à revue 08 ; tranche verticale WEST seule modifiée. Contraste du cyan sur blanc aux faibles valeurs à vérifier, essai non validé, pas de changement moteur/firmware. Miroir Notion en attente.
