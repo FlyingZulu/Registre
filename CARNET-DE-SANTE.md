@@ -166,3 +166,7 @@ Décision visuelle pour Tools, Pedalboard et tous les contrôles du même type :
 
 ## 2026-12-16T14:14:42+01:00 — EAST/WEST · Mixer revue 10
 [Correction graphique](https://github.com/FlyingZulu/FZuluTek/blob/df3b190c62c76bd857c9e8ecd5202e4735e743ce/garage/east-west-emu/ui-review-01/CHARTE-RECETTE-02.md) : toutes valeurs de la colonne sélectionnée en couleur vive de tranche, jauges noires. Vue horizontale identique, états discrets uniformisés. Rendu statique seulement, contraste natif et autres couleurs à recetter. Synchronisation Notion en attente.
+
+
+## 2026-12-16T14:16:59+01:00 — EAST/WEST · Mixer revue 11
+[Correction graphique](https://github.com/FlyingZulu/FZuluTek/blob/f6fac1cb2e058b760d365a4c9c6c99fb63464066/garage/east-west-emu/ui-review-01/CHARTE-RECETTE-02.md) : fin contour noir des valeurs colorées uniquement sur le blanc ; maquette statique inspectée, vue horizontale identique. Recette native et autres tranches à faire. Synchronisation Notion en attente.
