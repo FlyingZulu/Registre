@@ -120,3 +120,7 @@ Décision visuelle pour Tools, Pedalboard et tous les contrôles du même type :
 
 ## 2026-12-16T09:12:46+01:00 — GATED LOOP EAST/WEST : arrangement
 [Décisions documentées](https://github.com/FlyingZulu/FZuluTek/blob/694a1d1769211cbe8fcd1c9b33eebaa3ea839349/garage/east-west-emu/ui-review-01/README.md) : 8 blocs redimensionnables 1–16, jump, masques, chaîne avec répétitions, Undo local via MONO/POLY/Shift. Ne pas modifier le découpage LOOP classique en 16 tranches. Donneur Bribri Fold Web testé historiquement, portage natif et arbitrage des gestes/phase/restauration à éprouver. Aucun nouveau résultat d'essai matériel/audio. Miroir Notion en attente.
+
+
+## 2026-12-16T09:56:27+01:00 — EAST/WEST · P-locks et Snapshots/FLY
+[Revue de conception](https://github.com/FlyingZulu/FZuluTek/blob/57900105f0a9a5521349ff42f118e89f686cce68/garage/east-west-emu/ui-review-01/README.md) : logo chantier validé en conversation, raccourcis symétriques P-lock, respiration lumineuse, gestion Snapshots ZU/LU 8+8 avec confirmation. REC+OCT−/+ seuls accès, priorité Snapshot sur Deck, volumes directs et FLY double action. Ancien seuil 75 % remplacé par dernier tiers, tampon Android 375 Kio incompatible avec portage naïf FM1 ; estimation 21,5 Kio mono /43,1 Kio stéréo à 250 ms PCM16 et objectif CPU <3 % non mesuré. Vérifier ports, contexte par instance, arbitrage boutons/LED, buffers, phase, anti-clic, préservation des moteurs et comportement en charge. Portée collective à confirmer ; aucun nouveau résultat de test logiciel/matériel. Synchronisation Notion en attente.
