@@ -116,3 +116,7 @@ Décision visuelle pour Tools, Pedalboard et tous les contrôles du même type :
 
 ## 2026-12-16T08:19:42+01:00 — EAST/WEST · modes de jeu et LOOP
 [Référence de conception](https://github.com/FlyingZulu/FZuluTek/blob/d963612e0524736ec3f3733fae5c884ad8112860/garage/east-west-emu/ui-review-01/README.md) : Deck 6×5, Pow! 10 boutons, BIM! 4 voix/20 variations, HOME quatre espaces. LOOP = 8 boucles × 16 tranches, fonctions LOOP et GATED LOOP distinctes ; ancienne maquette 16 slots rejetée par Flying Zulu. Donneur exact à identifier ; gestes/recettes à qualifier avant intégration. Test physique du layout BIM! par le pilote uniquement pour l'ergonomie ; pas de validation moteur, émulateur ni firmware. Miroir Notion en attente.
+
+
+## 2026-12-16T09:12:46+01:00 — GATED LOOP EAST/WEST : arrangement
+[Décisions documentées](https://github.com/FlyingZulu/FZuluTek/blob/694a1d1769211cbe8fcd1c9b33eebaa3ea839349/garage/east-west-emu/ui-review-01/README.md) : 8 blocs redimensionnables 1–16, jump, masques, chaîne avec répétitions, Undo local via MONO/POLY/Shift. Ne pas modifier le découpage LOOP classique en 16 tranches. Donneur Bribri Fold Web testé historiquement, portage natif et arbitrage des gestes/phase/restauration à éprouver. Aucun nouveau résultat d'essai matériel/audio. Miroir Notion en attente.
