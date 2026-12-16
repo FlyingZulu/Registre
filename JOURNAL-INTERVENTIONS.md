@@ -913,3 +913,7 @@ Le travail global continue : écran LCD blanc, audio qui ne produit qu'un clic, 
 ## 2026-12-16T00:54:54+01:00 — EAST / WEST : préparation fm1-emu et parité Bribri / D Probi
 
 Branche isolée du Garage sur audit FZuluTek 07ac397 ; contrat C hôte (3 groupes PASS sous UBSan et ASan sans LSan) et matrice des BLOK. Deck 4×4, REC+OCT ZU/LU, port de routage D Probi local/global/exclusion/bypass ; aucun raccord moteur. Probi source native à retrouver, n'est pas réimplémenté par le contrat. Source Garage EAST 0195/WEST 0036 non récupérée, aucun .fwsc ni test émulateur ou matériel. [Dossier Garage](https://github.com/FlyingZulu/FZuluTek/tree/garage/east-west-emu-20261216/garage/east-west-emu) · [Journal détaillé](https://github.com/FlyingZulu/Registre/blob/main/interventions/2026-12-16-east-west-emulation.md). Miroir Notion en attente de contrôle.
+
+
+## 2026-12-16T01:07:54+01:00 — WEST · port C témoin et parité audio
+Flying Zulu valide C pour les briques audio communes. Source archive WEST 0021 récupérée, moteur Java original intact. Port voix C99 isolé : 737280 échantillons en 12 scénarios exactement égaux au Java (0 LSB, ASan/UBSan hôte sans LSan PASS). [Banc et limites](https://github.com/FlyingZulu/FZuluTek/tree/garage/east-west-emu-20261216/garage/east-west-emu/west-c-parity). WEST 0036 non récupéré ; le témoin 0021 n'est pas une nouvelle version moteur. Variante optimisée float et 44,1 kHz, capture, FX externes, tests FM-1 restent ouverts. Chaîne JieLi épinglée recompilée sur ATEK303 référence, aucun nouveau .fwsc EAST/WEST.
