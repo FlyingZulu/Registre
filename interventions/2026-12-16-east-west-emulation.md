@@ -33,3 +33,6 @@ Flying Zulu valide C pour les briques communes et demande un portage sans change
 
 ### Précision Flying Zulu 2026-12-16T01:09:24+01:00
 EAST (East Coast) et WEST (additif inspiré Buchla / West Coast) ont des enveloppes légèrement différentes, à préserver. Correction de la proposition de mutualisation : C commun et éventuellement utilitaires/ports, jamais remplacement automatique des enveloppes ni égalisation de leurs courbes. Fiche du banc WEST C corrigée. Aucun DSP modifié.
+
+### Précision UI LCD 2026-12-16T01:17:23+01:00
+Flying Zulu précise barre haute globale (batterie/BPM/actifs/page), zone centrale page active, bas contextuel, effet loupe knob. Charte ZuluTek UI STYLE retrouvée : pop turquoise, valeur centrée prioritaire, cible navigation, durée 1,2 s ; rendu natif RGB565 240×240. Disposition détaillée dans [fiche LCD](https://github.com/FlyingZulu/FZuluTek/blob/garage/east-west-emu-20261216/garage/east-west-emu/LCD-CHARTE-EAST-WEST.md) commit 93a683949dc8edb63727ce89342062ebbc7cce4a. Cotes et option potard illustré proposées, non validées. Aucun code UI/DSP modifié.
