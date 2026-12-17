@@ -1041,3 +1041,7 @@ Agent ChatGPT. Retour pilote sur maquettes précédentes : ne pas gaspiller l'es
 
 ## 2026-12-17T10:35:52+01:00 — EAST/WEST · LOOP, occupation de la zone faders (clôture)
 Maquettes audio et MIDI présentées et inspectées : grille maintenue à sa hauteur précédente sur chaque vue ; pistes de faders visiblement épaissies, poignées agrandies, seconde rangée rapprochée du bas, labels et chiffres légèrement renforcés. Ligne PITCH maintenue et agrandie subtilement, pas 08 +3 rose. Rendus statiques illustratifs, pas une identité au pixel près ; à uniformiser en composant natif 240×240 après validation pilote. Aucun moteur, code, firmware, APK ni matériel modifié. Miroir Notion en attente du contrôle de synchronisation.
+
+
+## 2026-12-17T10:36:30+01:00 — EAST/WEST · LOOP, contraste LO-FI (en cours)
+Agent ChatGPT. Demande pilote : hachures plus foncées, plus épaisses et pixellisation plus contrastée afin de renforcer la lecture du LO-FI sur le petit LCD. Conserver les couleurs SEND, la géométrie des jauges LEVEL/LENGTH et le reste du design, y compris les faders épaissis et les valeurs PITCH. Références précédentes et règles Atelier consultées, maquettes statiques seulement.
