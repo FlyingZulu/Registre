@@ -207,3 +207,7 @@ Correction de Flying Zulu : supprimer les petites jauges indépendantes sous la 
 ## 2026-12-17T09:25:13.878Z — Banque de design Bruit!Bruit! · cohérence documentaire
 
 Écart du miroir hybride signalé par Vigie : complément GitHub → Notion effectué et relu, Brain MIX Live et CANIF désormais présents ainsi que la source transport ; 62/62 URL antérieures conservées. Sections spécifiques Notion intactes, pas de publication inverse. Pas de nouveau test ni évolution de stabilité des applications. Pièces binaires et EAST/WEST non compris dans cette clôture ; synchronisation habituelle à poursuivre. [Fiche ZULU-DESIGN-20261217-01](interventions/2026-12-17-banque-design-synchronisation.md).
+
+
+## 2026-12-17T10:32:01+01:00 — EAST/WEST · LOOP, revue graphique PITCH et faders (clôture)
+Deux maquettes statiques audio/MIDI présentées et inspectées : 16 pas conservés, PITCH signé en ligne noire inférieure, taille LCD des index, pas 08 +3 rose, valeurs neutres masquées, aiguille OFFSET orange visible, faders 2×2 épaissis et grille légèrement raccourcie. Exemples uniquement ; l'image générée n'est pas une reproduction au pixel près (variations de dessin locales). Décision de mise en page consignée ; validation de l'illustration et recette native 240×240 en attente. Aucun moteur, code, firmware, APK ni matériel modifié. Miroir Notion en attente du contrôle de synchronisation.
