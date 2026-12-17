@@ -10,3 +10,9 @@ Références : Registre main ac4298913d96e009a12e6ff9565c037263fd257f ; Bruit!Br
 - Relecture après écriture : 60/61 lignes longues source retrouvées après normalisation texte ; la ligne d’archive restante est couverte par le paragraphe archive et le lien BIM! v7 dans Fichiers de la session. 62/62 URL antérieures conservées. Contrôle documentaire, pas d'identité stricte des mises en forme ni vérification des octets des images.
 - Les familles graphiques propres à Notion (D Probi, burger, Turing, Turbo PCM, Brain, Loop, Sample et piment) sont préservées ; aucune publication inverse vers GitHub ni fusion avec EAST/WEST sans clarification. Règle GitHub → Notion, pas de nouveau miroir, aucune modification de cadence.
 - Reste : contrôle des liens/pièces binaires et éventuel périmètre EAST/WEST après précision du pilote. Aucun essai matériel ni modification technique. GitHub Bribri reste 8580a060804c2e28cae0c2400909827510c92cf2. Statut du rapprochement GitHub → Notion sur cette banque : terminé, contenu spécifique Notion conservé.
+
+## Clôture et traçabilité — 2026-12-17T09:25:25.185Z
+
+- Journal Bribri actualisé : 9fd546f548df00f573a0c57b358a1cb8f7fbc076 (seul document modifié à cette étape ; banque source inchangée).
+- Journal Registre : 5d098f9c5033b548c5cd441d23ad5784f95d45b7 ; carnet de santé : b8a409167630b752d42e9a9f7494748add442d49.
+- Contrôle du miroir de la banque réalisé directement ; miroirs des deux journaux et carnet de santé à reprendre par la synchronisation existante. Aucune modification de la tâche planifiée. Aucun essai requis ni exécuté.
