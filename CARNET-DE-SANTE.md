@@ -223,3 +223,7 @@ Maquettes audio et MIDI présentées et inspectées. Hachures épaisses foncées
 
 ## 2026-12-17T10:51:38+01:00 — EAST/WEST · LOOP, désintégration LO-FI (clôture maquettes)
 Deux maquettes présentées directement et inspectées. Motif unique noir, taille et densité variables, contour teinté continu, transparence waveform/notes, CC nets. Exemples de textures non calibrés numériquement et variantes de dessin locales ; recette de densité 25→75 % et bord intact sur LCD natif à faire. Retour pilote : ajouter un fin contour noir autour des notes MIDI translucides, à intégrer à la prochaine revue ; non réalisé sur les deux illustrations affichées. Faders roses par convention LOOP, non codage B1/B2 ; SEND seul varie rose→turquoise (rappel des décisions précédentes). Aucun logiciel, moteur, firmware ou matériel modifié. Miroir Notion en attente du contrôle de synchronisation.
+
+
+## 2026-12-17T10:52:19+01:00 — EAST/WEST · LOOP, couleur des faders (décision graphique)
+Flying Zulu choisit l'orange à la place du rose pour les faders standard du looper, afin d'alléger la dominance du rose à l'écran. Convention de couleur indépendante de B1/B2 et de ZU/LU. Conserver l'exception SEND déjà validée (rose→turquoise selon quantité), les contours des jauges et l'aiguille OFFSET orange. Teinte orange exacte à retenir après revue graphique. Correction demandée précédemment : contour noir fin sur les notes MIDI translucides. Aucun rendu nouveau ni changement logiciel dans cette décision. Miroir Notion en attente du contrôle de synchronisation.
