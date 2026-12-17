@@ -1045,3 +1045,7 @@ Maquettes audio et MIDI présentées et inspectées : grille maintenue à sa hau
 
 ## 2026-12-17T10:36:30+01:00 — EAST/WEST · LOOP, contraste LO-FI (en cours)
 Agent ChatGPT. Demande pilote : hachures plus foncées, plus épaisses et pixellisation plus contrastée afin de renforcer la lecture du LO-FI sur le petit LCD. Conserver les couleurs SEND, la géométrie des jauges LEVEL/LENGTH et le reste du design, y compris les faders épaissis et les valeurs PITCH. Références précédentes et règles Atelier consultées, maquettes statiques seulement.
+
+
+## 2026-12-17T10:38:06+01:00 — EAST/WEST · LOOP, transparence des contenus (complément de la revue LO-FI)
+Flying Zulu précise : rendre la waveform audio blanche et les blocs de notes MIDI légèrement transparents pour conserver la lecture des jauges et textures derrière. Ligne CC conservée nette. Opacités candidates d'illustration : audio ~62 %, notes ~75 %, à affiner sur LCD, non imposées au firmware. Les rendus intermédiaires LO-FI seuls sont interrompus au profit de la revue combinée. Aucun moteur, code ou firmware touché.
