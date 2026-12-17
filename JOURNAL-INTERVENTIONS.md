@@ -1121,3 +1121,7 @@ Recomposition déterministe (sans génération libre), à partir de la dernière
 
 ## 2026-12-17 — EAST/WEST · GATED LOOP : correction ciblée
 Le pilote rejette le rendu génératif du 17/12 à 11:33, qui ne doit pas servir de référence. Correction locale déterministe à partir de la dernière référence GATED : seuls le bandeau commun, le masque des gates actifs et les pixels de représentation waveform sont modifiés. Contrôle : 0 pixel changé hors des trois zones désignées. Maquette audio Zulu-GATED-Audio-correction.png en attente de confirmation visuelle ; pas de firmware modifié. Ne pas relancer une génération libre pour une correction locale. L'affichage mobile des fichiers originaux directement dans le fil reste non confirmé.
+
+
+## 2026-12-17T11:42:48+01:00 — EAST/WEST · retour d'expérience des retouches GATED (documentation)
+Flying Zulu demande explicitement une note de prévention après les dérives de style et les échecs de publication directe dans le fil mobile. [Fiche de non-régression UI](https://github.com/FlyingZulu/Atelier-zulu/blob/main/methodes/retouches-ui-non-regression.md), intégrée aux méthodes Atelier. Rendu génératif de 11:38 environ rejeté également ; exactitude de l'ancien PNG préservée, comparaison hors masque nulle (retouche déterministe audio). Préserver les sources, ne jamais regénérer pour afficher, assembler les briques, vérifier chaque consommateur après validation. Aucun firmware modifié ; affichage original dans le fil et validation de la maquette restent bloqués. Miroir Notion en attente du contrôle de synchronisation.
