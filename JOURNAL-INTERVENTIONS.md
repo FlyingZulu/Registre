@@ -1077,3 +1077,7 @@ Décision Flying Zulu : jauges LOOP blanches à SEND zéro ; coloration progress
 
 ## 2026-12-17T10:58:15+01:00 — EAST/WEST · LOOP MIDI, identité colorée des sources
 Flying Zulu confirme que la couleur des notes identifie l'instrument source et que chacune des quatre parties BIM! a une couleur propre. EAST turquoise, WEST ocre/doré, MODS violet (nouvelle décision ; remplace le vert de l'ancienne maquette MODS). Référence README Garage au commit a5f2ee45fccb59c7a2ceab8ad2c3c8486c8e39a5 : BIM! D1 ambre, D2 rose, D3 turquoise, D4 vert ; palette historique à distinguer d'EAST/WEST pour les boucles multicibles, arbitrage laissé au pilote. Couleurs des sources indépendantes des trois chaînes SEND ; teintes exactes à valider. Aucun code ni firmware modifié. Miroir Notion en attente du contrôle de synchronisation.
+
+
+## 2026-12-17T11:00:11+01:00 — EAST/WEST · palette sources, distinction WEST/BIM! D1
+Flying Zulu précise EAST turquoise et non bleu (exemple #00D5B4). WEST ocre doré (#E4B238), MODS violet (#A56AFF). Le pilote valide la distinction visuelle selon la planche : BIM! D1 orange vif vermillon (#FF641C) plutôt que l'ambre proche de WEST. Les quatre valeurs sont des références de revue graphique ; recette RGB565 à prévoir. D2 rose, D3 turquoise et D4 vert restent historiques ; doublon D3/EAST non encore arbitré. Aucune modification des autres couleurs, du code ou des moteurs. Miroir Notion en attente du contrôle de synchronisation.
