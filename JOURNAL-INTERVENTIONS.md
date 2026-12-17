@@ -1141,3 +1141,7 @@ Flying Zulu précise que le logo original POW! remplace FX dans sa case fixe qua
 
 ## 2026-12-17T17:38:49.667Z — EAST/WEST · idée no-input Pedalboard
 Flying Zulu demande un mode no-input avec limitation pour le **Pedalboard seulement** au départ. [Piste à développer](https://github.com/FlyingZulu/Registre/blob/1a8b27e02abed56b865324c50a856e10a06bc000/IDEES-A-REALISER.md#17-décembre-2026--eastwest--no-input-dans-le-pedalboard-piste-demandée) : retour audio volontaire et déclaré, protection interne de boucle et sortie Master, recette isolée avant essai. Les détails de protection, d'amorçage et de raccord restent à qualifier. Les autres boucles restent rejetées selon le contrat de ports. Aucun changement de code, moteur, firmware, APK ou essai appareil. Notion en attente du miroir existant.
+
+
+## 2026-12-17T17:39:41.016Z — EAST/WEST · no-input : protection automatique en sortie Pedalboard
+Clarification de Flying Zulu : limiteur automatiquement enclenché **en sortie du Pedalboard** (avant Mixer/Master) dès activation du no-input, sans slot ni action manuelle ; ce n'est pas seulement le limiteur Master. [Fiche de travail actualisée](https://github.com/FlyingZulu/Registre/blob/19ad56fd05188422209cd245fbb1578c4f65c709/IDEES-A-REALISER.md). Protection interne à qualifier séparément ; aucune implémentation ou recette exécutée, pas de nouveau changement hors documentation. Miroir Notion en attente.
