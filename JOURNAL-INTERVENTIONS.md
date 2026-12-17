@@ -1117,3 +1117,7 @@ Le pilote signale une régression des maquettes GATED : sac KIT trop petit, D Pr
 
 ## 2026-12-17T11:29:00+01:00 — EAST/WEST · GATED LOOP, maquettes de revue
 Recomposition déterministe (sans génération libre), à partir de la dernière référence GATED audio et de l'image canonique Master VU recadrée/redimensionnée. Les jauges, leur pixellisation et les exemples MIDI sont reconstruits ; pas ivoire, faders orange, aiguille orange restaurée, pictogramme MIDI repris du SVG source. Deux maquettes statiques enregistrées dans la bibliothèque : Zulu-GATED-Audio-revue.png et Zulu-GATED-MIDI-revue.png. Valeurs illustratives, pas de validation sur LCD ni implémentation firmware. En attente de validation du pilote avant vérification transversale de toutes les pages. Ne pas traiter ces maquettes comme références validées avant accord.
+
+
+## 2026-12-17 — EAST/WEST · GATED LOOP : correction ciblée
+Le pilote rejette le rendu génératif du 17/12 à 11:33, qui ne doit pas servir de référence. Correction locale déterministe à partir de la dernière référence GATED : seuls le bandeau commun, le masque des gates actifs et les pixels de représentation waveform sont modifiés. Contrôle : 0 pixel changé hors des trois zones désignées. Maquette audio Zulu-GATED-Audio-correction.png en attente de confirmation visuelle ; pas de firmware modifié. Ne pas relancer une génération libre pour une correction locale. L'affichage mobile des fichiers originaux directement dans le fil reste non confirmé.
