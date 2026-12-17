@@ -56,3 +56,7 @@ Les dernières décisions graphiques et gestuelles du pilote sont consolidées d
 
 ## 17 décembre 2026 — barre commune VU fluide + SET LCD validés (dernière référence)
 [Intervention](./interventions/2026-12-17-east-west-status-vu-fluide.md) · [Banc Garage](https://github.com/FlyingZulu/FZuluTek/tree/587b67ff251a54b9a8e37a53a1470bc5c0864ca3/garage/east-west-emu/ui-status-integration). Cette décision remplace le terme au doigt : quatre traces jusque sous la pile, dégradé orange/rouge à partir de la main, interpolation RGB565, titre SET 5×9 ivoire défilant si long. SDK hôte silencieux EAST/WEST : 66 assertions et 56 captures PASS, corps inchangés hors retrait scanlines. R05 et firmware intacts. Pas de raccord réel des ports, .fwsc, audio ou Redmi ; recette complète avant firmware. Le GIF approuvé et sa fiche Library v3 sont références graphiques, pas les corps historiques du banc.
+
+
+## 17 décembre 2026 — EAST/WEST · convergence graphique révisée
+[Intervention](./interventions/2026-12-17-east-west-ui-convergence.md) · [Garage commun](https://github.com/FlyingZulu/FZuluTek/tree/e85b5eaa85f32f25c5cd7db9fde3db57cb3edd45/garage/east-west-emu/ui-current). Alphabet Zulu Hand R05 validé, logo Tools R11 validé (net et lissé ; net banc C), Pedalboard/LFO/Labos et No Input conservés ; VU fluide/SET LCD global inchangé. Tests C O2/ASan/UBSan des composants PASS, seule tuile Tools remplacée. Pas de port complet page par page, ni moteur, firmware/APK ou Redmi ; continuer à partir de cette base isolée après vérification des versions. Notion non vérifié.
