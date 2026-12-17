@@ -294,3 +294,7 @@ Flying Zulu demande un mode no-input avec limitation pour le **Pedalboard seulem
 
 ## 2026-12-17T17:39:41.016Z — EAST/WEST · no-input : protection automatique en sortie Pedalboard
 Clarification de Flying Zulu : limiteur automatiquement enclenché **en sortie du Pedalboard** (avant Mixer/Master) dès activation du no-input, sans slot ni action manuelle ; ce n'est pas seulement le limiteur Master. [Fiche de travail actualisée](https://github.com/FlyingZulu/Registre/blob/19ad56fd05188422209cd245fbb1578c4f65c709/IDEES-A-REALISER.md). Protection interne à qualifier séparément ; aucune implémentation ou recette exécutée, pas de nouveau changement hors documentation. Miroir Notion en attente.
+
+
+## 2026-12-17T17:41:11.934Z — EAST/WEST · no-input : quatre familles et boucles croisées
+Flying Zulu étend le périmètre précédemment limité au Pedalboard : **Pedalboards, Tools, LFO et Labos uniquement**, boucles internes et croisées entre ces familles avec protections adaptées. Aucun retour global via Mixer/Master ni nœud de feedback Brain ; graphe et contrat de ports préservés. Limiteur automatique de sortie Pedalboard maintenu. [Fiche actualisée](https://github.com/FlyingZulu/Registre/blob/d7d3014c7a9c04cdcce6d28712fe34e337c62f08/IDEES-A-REALISER.md). Raccords, protections typées et recettes à qualifier ; aucun code, moteur, firmware, APK ou essai appareil. Notion en attente du miroir existant.
