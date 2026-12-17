@@ -1217,3 +1217,7 @@ Feu vert explicite de Flying Zulu pour tester dans le Garage avant firmware. Bra
 ## 2026-12-17 — EAST/WEST/FM-1 — validation définitive Tools R11
 
 [Rapport de validation](interventions/2026-12-17-east-west-ui-harmonisation-etape11-validation.md). Grand maître manches alignés + les deux miniatures pixels nets/lissée validés visuellement par le pilote. Index Ressources graphiques/EAST-WEST v4 actualisé, anciens Tools historiques. R11 @ 1536e69879bf70c092b2dbda9bacf04c77cde6c7 ; banc hôte C pixels nets PASS, lissée PNG seulement, choix matériel à vérifier sur FM-1/Redmi, aucun changement firmware ou APK. Conserver les deux variantes.
+
+
+## 17 décembre 2026 — EAST/WEST · convergence graphique révisée
+[Intervention](./interventions/2026-12-17-east-west-ui-convergence.md) · [Garage commun](https://github.com/FlyingZulu/FZuluTek/tree/e85b5eaa85f32f25c5cd7db9fde3db57cb3edd45/garage/east-west-emu/ui-current). Alphabet Zulu Hand R05 validé, logo Tools R11 validé (net et lissé ; net banc C), Pedalboard/LFO/Labos et No Input conservés ; VU fluide/SET LCD global inchangé. Tests C O2/ASan/UBSan des composants PASS, seule tuile Tools remplacée. Pas de port complet page par page, ni moteur, firmware/APK ou Redmi ; continuer à partir de cette base isolée après vérification des versions. Notion non vérifié.
