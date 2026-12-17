@@ -1053,3 +1053,7 @@ Flying Zulu précise : rendre la waveform audio blanche et les blocs de notes MI
 
 ## 2026-12-17T10:40:45+01:00 — EAST/WEST · LOOP, précision PITCH (débrief)
 Le pilote demande un PITCH réglable finement, sans crantage obligatoire en demi-tons. Proposition : résolution d'un cent, valeur précise près du fader sur pas sélectionné et affichage compact dans les colonnes ; résolution, geste et traitement MIDI externe à qualifier avant intégration. Rappel : lisse, hachures puis pixellisation croissante sont les degrés du même LO-FI, non deux paramètres ; hauteur LEVEL, largeur LENGTH, teinte SEND. Aucun code ni firmware modifié.
+
+
+## 2026-12-17T10:41:14+01:00 — EAST/WEST · LOOP, contraste LO-FI et transparence (clôture)
+Maquettes audio et MIDI présentées et inspectées. Hachures épaisses foncées, pixels plus contrastés. Waveform blanche translucide laisse voir les jauges ; notes colorées translucides, CC nets. Défaut du rendu MIDI génératif : présence de hachures sur certaines portions de notes sans jauge en dessous ; ne pas reproduire ce défaut. En natif, composer d'abord jauges/textures puis contenu audio/MIDI avec alpha, sans texture propre aux notes. Conserver les autres éléments. PITCH fin demandé, résolution 1 cent proposée, geste et MIDI externe à qualifier ; pas encore implémenté. Maquettes statiques non déterministes, validation pilote et recette LCD 240×240 en attente. Aucun moteur, code, firmware, APK ni matériel modifié. Miroir Notion en attente du contrôle de synchronisation.
