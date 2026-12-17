@@ -1025,3 +1025,7 @@ Correction de Flying Zulu : supprimer les petites jauges indépendantes sous la 
 ## 2026-12-17T09:25:02.515Z — Bruit!Bruit! · banque de design synchronisée (complément GitHub → Notion)
 
 [ZULU-DESIGN-20261217-01](interventions/2026-12-17-banque-design-synchronisation.md) ; [journal Bribri au commit 9fd546f548df00f573a0c57b358a1cb8f7fbc076](https://github.com/FlyingZulu/Bruit-Bruit-/blob/9fd546f548df00f573a0c57b358a1cb8f7fbc076/JOURNAL-INTERVENTIONS.md). Sections Brain MIX Live et CANIF et source transport ajoutées dans le miroir existant, historique et 62/62 URL antérieures conservés, 60/61 lignes longues source retrouvées (archive couverte par deux passages). Pas de publication Notion → GitHub, ni changement de cadence, code, APK, firmware ou validation graphique/matérielle. Périmètre EAST/WEST en attente de clarification ; pièces binaires non contrôlées.
+
+
+## 2026-12-17T10:30:27+01:00 — EAST/WEST · LOOP, révision graphique PITCH et faders (en cours)
+Agent ChatGPT. Demande pilote : orange pour l'aiguille OFFSET agrandie (triangle et trait épais sous numéros), PITCH par tranche en bas de colonne, chiffres même taille que numéros supérieurs, grille légèrement moins haute pour offrir davantage de lisibilité aux quatre faders. Zéro neutre sans valeur, autres valeurs en demi-tons signés. Sources : maquettes conversationnelles du 17/12 audio et MIDI, règles Atelier, journal et santé consultés. Cadre : illustration statique seulement, aucun moteur ni firmware, recette native à venir.
