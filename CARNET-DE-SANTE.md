@@ -263,3 +263,8 @@ Le pilote signale une régression des maquettes GATED : sac KIT trop petit, D Pr
 
 ## 2026-12-17T11:42:48+01:00 · FM-1 — cohérence graphique GATED
 Régression de méthode, pas une régression firmware démontrée : variantes génératives rejetées et publication directe du PNG exact non résolue sur mobile. Références conservées ; retouche locale testée avec zéro différence hors masque, contraste et LCD à valider. [Garde-fou UI](https://github.com/FlyingZulu/Atelier-zulu/blob/main/methodes/retouches-ui-non-regression.md). Audit du bandeau commun sur toutes les pages en attente de validation de la maquette ; synchronisation Notion non vérifiée.
+
+
+## 2026-12-17 · Vigie · VIGIE-20261217-01 — traçabilité FING/THUMB RND
+
+Le [banc candidat FING/THUMB RND](https://github.com/FlyingZulu/FZuluTek/tree/89e8e9f9e580cf3e879518ee81f005028cc6a61d/garage/east-west-emu/macro-rnd) rapporte 16 128 combinaisons hôte PASS, sans intégration musicale ni test FM-1. Écart de traçabilité constaté par lecture des fichiers et listing Contents au commit épinglé : README annonce header `fa71f5a64c0004973d2067923c465ab6959de64e` et test `68eaecb3af1e951a7b50edb33bd841ecc81d9b24`, tandis que les blobs retournés sont respectivement `94ad4c98a335a6e939aaf74d9a0c0bc4b37a16e6` et `d89adfea4f4cd0e020723573f55d6f257579ff88`. Cause non établie ; ne pas attribuer automatiquement les PASS aux nouveaux blobs. À l'agent technique de rapprocher source, logs et empreintes exactes, puis qualifier ports, prévisualisation séparée, Undo atomique, sauvegarde et mémoire ; ne pas assimiler RND à D Probi. Aucun audit ni essai reproduit par Vigie, aucune correction de code.
