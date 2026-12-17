@@ -1,0 +1,28 @@
+# EAST/WEST / FM-1 — harmonisation étape 01 : socle graphique commun
+17 décembre 2026, Europe/Paris · E/W-20261217-HARMONISATION-01 · agent ChatGPT.
+
+Flying Zulu demande de résoudre tous les points critiques de l'[audit transversal](2026-12-17-east-west-audit-coherence-design.md), avec consultation et validation aux étapes critiques. Accord explicite : Garage isolé puis validation écran par écran avant raccord. Aucun abandon des maîtres, gestes, emplacements ou sons validés.
+
+**Rectification importante du pilote : l'alphabet manuscrit est déjà défini, ne pas refaire une police.** Source retrouvée sur Garage review13 : Zulu-Hand-v06-candidate.json, blob Git 26820634113768d41a89631a204376878993b9eb ; 94 allographes des 26 lettres (97 formes avec les trois autres signes). Prendre ce fichier existant et ses tracés exacts, pas une nouvelle police. Variations contextuelles par page/libellé/occurrence, stables au rafraîchissement. Rendu natif réduit encore à valider visuellement. Le fichier porte historiquement un statut candidat ; ne pas effacer l'historique.
+
+## Livraison effectivement réalisée
+- Branche [garage/east-west-ui-harmonisation-20261217](https://github.com/FlyingZulu/FZuluTek/tree/garage/east-west-ui-harmonisation-20261217/garage/east-west-emu/ui-harmonisation-01), base 7d53e2da42758ad689639126f26d897480fdf1cc, commit dffaf13ae2753a97992862406282b4f8198130bf. 22 fichiers vérifiés par SHA dans l'arbre Git après publication. Aucun autre fichier de la base ni main modifié.
+- Brique C RGB565 autonome, sans allocation : quatre miniatures véritables 20×20, inversion, calque No Input orange indépendant (32×24 seulement dans le banc), cassette AUDIO seule 20×14 dérivée du maître (candidate de rasterisation), séparation état lecture/polarité/sélection, fonction sélection badge FX/POW! selon état réel passé par le consommateur. Pas de routage, DSP, limiteur, flash, ou intégration au renderer silencieux existant. Ne pas traiter la flèche comme preuve de sécurité.
+- Atlas v06 rasterisé en C à hauteurs 9/12/16 px et 2 poids, géométrie source non altérée. 45 010 octets de couverture (hors métadonnées), budget flash réel à qualifier. Les caractères non couverts ne sont pas inventés ; chiffres/unités/valeurs restent pour l'atlas Casio séparé. Aucune modification du lettrage des pages existantes.
+- Test C hôte en compilation stricte, ASan/UBSan : PASS 460563 assertions élémentaires (majoritairement vérifications de pixels et de limites, pas autant de scénarios). Détection de fuite désactivée car ptrace de l'environnement ; brique sans allocation. 8 masques PNG originaux exactement identiques à leur rendu RGB565 et 4 régions No Input sans altération du dessin. SHA des fichiers et blob atlas contrôlés. Aucun test émulateur officiel FM-1, appareil, APK, moteur ni geste physique.
+- Les sources complètes de certaines façades manquent : Brain, BIM!, Labos, LFO autonome, sample/Grain, autres pages de synthèse. Ne pas inventer ces pages. La barre Master VU est conservée comme référence, pas encore assemblée en brique native.
+
+## Planches de contrôle (ressources graphiques/EAST-WEST/03 - Essais et stickers)
+- [Zulu-EAST-WEST-01-socle-graphique-revue.png](https://chatgpt.com/library?file_id=libfile_fde3_f-edf996746f4c8191be51b0ce38044a77_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-EAST-WEST-02-LOOP-GATED-references.png](https://chatgpt.com/library?file_id=libfile_fde3_f-257cf3c996a48191a55d4a0b9f706aa3_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-EAST-WEST-03-synthese-mixer-modules.png](https://chatgpt.com/library?file_id=libfile_fde3_f-7c8c11e5bdf4819196bf5ef644c45203_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-EAST-WEST-04-macros-widgets.png](https://chatgpt.com/library?file_id=libfile_fde3_f-72ea12e03048819186673db3a804f576_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-EAST-WEST-05-notifications-sources.png](https://chatgpt.com/library?file_id=libfile_fde3_f-50aae2b6d9f48191a945a46b1458aa34_49eb179c2df08191992effac39907316&account_id=personal)
+
+Les cinq images sont des planches de reprise et de contrôle, pas des versions de page définitives. Les anciennes vues y sont intactes, légendées comme telles. L'inversion de No Input, la réduction cassette et les deux maîtres de notification KIT/POW! retrouvés doivent être confirmés avant propagation. Nouvelle question du pilote : variations de lettres — atlas retrouvé, pas de nouveau choix de police.
+
+## Arrêt de validation et suite
+1. Validation visuelle native des primitives avec Flying Zulu (fond normal/inversé, lettre fine, cassette, source vraie KIT/POW!, affichage à taille effective). Puis LOOP/GATED en premier, intégrer par masque et vérifier GL01–GL12 sur le socle à identifier ; préserver polarités, slots, blocs, faders, gestes.
+2. En-tête commun, Casio, ZU/LU, potentiomètres et bulle, puis Mixer, synthés, Macros/FING/THUMB/Deck, Pedalboard/Tools/LFO/Labos, BIM!/Brain, Sample/Grain, ARP/Turing/D Probi, SNAP/Piki/POW!. Montrer chaque écran critique au pilote. Les propositions de couleurs et de gestes non tranchées restent bloquées.
+3. No Input : qualification du graphe/ports typés et causalité, protection interne et limiteur automatique à la sortie du Pedalboard avant activation réelle. Pas d'extension Mixer/Brain.
+4. Retrouver provenance exacte des donneurs EAST 0195/WEST 0036 et fm1-base/emu ; qualification audio séparée, budgets SRAM et flash, pas de promesse embarquée déduite des bancs hôte. APK Redmi et FM-1 physique restent à essayer après montage et autorisation. Pas de nouvel APK, pas de flash, pas de modification des commandes ou des moteurs.
