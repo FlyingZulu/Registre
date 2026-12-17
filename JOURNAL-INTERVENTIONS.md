@@ -1101,3 +1101,7 @@ Maquettes corrigées présentées/inspectées : rangée slots remontée, cassett
 
 ## 2026-12-17T11:15:02+01:00 — EAST/WEST · GATED LOOP, ivoire et contraste waveform
 Flying Zulu valide ivoire pour pas GATE actifs (exemple #FFF1C8), gris sombre pour inactifs ; remplace cyan afin de séparer rythme et couleurs sources. Demande waveform : réaction au fond, foncée sur zones claires et claire sur fond sombre, légèrement plus translucide. Proposition : contraste adaptatif à la luminance du fond après composition jauge et LO-FI (proche du mode Différence mais palette claire orangée/noire contrôlée), opacité candidate ~55 % à recetter, contour noir fin conservé si lisible. Valeurs et seuil à valider sur LCD natif. Aucun code ni firmware modifié. Miroir Notion en attente du contrôle de synchronisation.
+
+
+## 2026-12-17T11:17:34+01:00 — EAST/WEST · GATED LOOP audio/MIDI, contraste local (en cours)
+Agent ChatGPT. Le pilote valide le contraste adaptatif et l'étend aux notes et CC MIDI ; préserver la teinte identitaire de l'instrument, adapter luminosité et bord local au fond après jauges/LO-FI. Demande : deux vues détaillées GATED audio/MIDI avec gates ivoire, cadres orange sur bloc en édition, pictogramme seul dans slot sélectionné, faders orange, waveform orange très pâle→noir selon fond et légèrement plus transparente, notes translucides et CC nets. Maquettes statiques seulement ; composition native, seuils et opacités à qualifier. Références précédentes et règles consultées. Aucun code ni firmware.
