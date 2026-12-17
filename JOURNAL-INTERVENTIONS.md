@@ -1029,3 +1029,7 @@ Correction de Flying Zulu : supprimer les petites jauges indépendantes sous la 
 
 ## 2026-12-17T10:30:27+01:00 — EAST/WEST · LOOP, révision graphique PITCH et faders (en cours)
 Agent ChatGPT. Demande pilote : orange pour l'aiguille OFFSET agrandie (triangle et trait épais sous numéros), PITCH par tranche en bas de colonne, chiffres même taille que numéros supérieurs, grille légèrement moins haute pour offrir davantage de lisibilité aux quatre faders. Zéro neutre sans valeur, autres valeurs en demi-tons signés. Sources : maquettes conversationnelles du 17/12 audio et MIDI, règles Atelier, journal et santé consultés. Cadre : illustration statique seulement, aucun moteur ni firmware, recette native à venir.
+
+
+## 2026-12-17T10:32:01+01:00 — EAST/WEST · LOOP, revue graphique PITCH et faders (clôture)
+Deux maquettes statiques audio/MIDI présentées et inspectées : 16 pas conservés, PITCH signé en ligne noire inférieure, taille LCD des index, pas 08 +3 rose, valeurs neutres masquées, aiguille OFFSET orange visible, faders 2×2 épaissis et grille légèrement raccourcie. Exemples uniquement ; l'image générée n'est pas une reproduction au pixel près (variations de dessin locales). Décision de mise en page consignée ; validation de l'illustration et recette native 240×240 en attente. Aucun moteur, code, firmware, APK ni matériel modifié. Miroir Notion en attente du contrôle de synchronisation.
