@@ -1049,3 +1049,7 @@ Agent ChatGPT. Demande pilote : hachures plus foncées, plus épaisses et pixell
 
 ## 2026-12-17T10:38:06+01:00 — EAST/WEST · LOOP, transparence des contenus (complément de la revue LO-FI)
 Flying Zulu précise : rendre la waveform audio blanche et les blocs de notes MIDI légèrement transparents pour conserver la lecture des jauges et textures derrière. Ligne CC conservée nette. Opacités candidates d'illustration : audio ~62 %, notes ~75 %, à affiner sur LCD, non imposées au firmware. Les rendus intermédiaires LO-FI seuls sont interrompus au profit de la revue combinée. Aucun moteur, code ou firmware touché.
+
+
+## 2026-12-17T10:40:45+01:00 — EAST/WEST · LOOP, précision PITCH (débrief)
+Le pilote demande un PITCH réglable finement, sans crantage obligatoire en demi-tons. Proposition : résolution d'un cent, valeur précise près du fader sur pas sélectionné et affichage compact dans les colonnes ; résolution, geste et traitement MIDI externe à qualifier avant intégration. Rappel : lisse, hachures puis pixellisation croissante sont les degrés du même LO-FI, non deux paramètres ; hauteur LEVEL, largeur LENGTH, teinte SEND. Aucun code ni firmware modifié.
