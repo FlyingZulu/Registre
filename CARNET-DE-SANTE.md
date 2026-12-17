@@ -202,3 +202,8 @@ Agent ChatGPT. Lecture Atelier méthodes, Registre README, journal et santé, ch
 
 ## 2026-12-16T21:41:01+01:00 — EAST/WEST · LOOP, colonne multifonction et marqueur OFFSET
 Correction de Flying Zulu : supprimer les petites jauges indépendantes sous la forme d'onde et les notes/CC. Toute la colonne derrière le contenu devient une jauge : hauteur depuis le bas = LEVEL, largeur locale = LENGTH (0–100 %, aucune modification du découpage fixe), teinte rose→turquoise = SEND ; texture du remplissage progressivement hachurée et pixellisée avec LO-FI. OFFSET = aiguille triangulaire blanche étroite mobile au-dessus de la grille, sans texte ORIG, repère de départ original. Audio = waveform ; MIDI = blocs et lignes CC, couleurs de source propres distinctes de la couleur du fond. Les deux maquettes conversationnelles actualisées sont illustratives, pas des échantillons de rendu déterministe ; formes exactes, placement sur frontière de tranche, contrastes RGB565 et relations numériques 0/50/100 à recetter. Aucun moteur, APK ni firmware modifié ; synchronisation Notion non vérifiée.
+
+
+## 2026-12-17T09:25:13.878Z — Banque de design Bruit!Bruit! · cohérence documentaire
+
+Écart du miroir hybride signalé par Vigie : complément GitHub → Notion effectué et relu, Brain MIX Live et CANIF désormais présents ainsi que la source transport ; 62/62 URL antérieures conservées. Sections spécifiques Notion intactes, pas de publication inverse. Pas de nouveau test ni évolution de stabilité des applications. Pièces binaires et EAST/WEST non compris dans cette clôture ; synchronisation habituelle à poursuivre. [Fiche ZULU-DESIGN-20261217-01](interventions/2026-12-17-banque-design-synchronisation.md).
