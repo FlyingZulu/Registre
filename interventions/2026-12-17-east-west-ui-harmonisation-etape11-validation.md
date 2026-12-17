@@ -1,0 +1,10 @@
+# EAST/WEST — validation définitive du logo Tools R11
+## Décision de Flying Zulu
+« Très bien, logo validé ! Les deux versions sont bien, c'est bon ». R11 est la référence graphique officielle : marteau de mécanicien, faucille, manches alignés à la même coordonnée Y, deux rainures de poignée. R09/R10 et anciens dessins deviennent historiques. Grand et miniatures 20×20 pixels nets et lissée, en deux polarités, approuvés visuellement ; aucun arbitrage matériel entre miniatures demandé.
+- [Planche validée R11](https://chatgpt.com/library?file_id=libfile_fde3_f-7719a80356cc8191855f5c6395e73d8b_49eb179c2df08191992effac39907316&account_id=personal)
+- [Index graphique mis à jour, version 4](https://chatgpt.com/library?file_id=libfile_fde3_f-f171329965b08191b8a53b8e0389d207_49eb179c2df08191992effac39907316&account_id=personal)
+- [SVG maître, miniatures, sources de test](https://github.com/FlyingZulu/FZuluTek/tree/1536e69879bf70c092b2dbda9bacf04c77cde6c7/garage/east-west-emu/ui-harmonisation-11)
+## Vérifications acquises
+Master R11 : même Y vectorielle 101,7632, dernière ligne de pixels identique au seuil 128 ; comparaison R09/R11 seule zone du manche faucille modifiée. Grand et miniatures inverses exactes. Banc R05 isolé C/O2 et ASan/UBSan : 8 001 531 assertions chacune PASS pour pixels nets, seules les quatre tuiles Tools changent, flèche No Input et autres familles intacts. Lissée (4 bits d'opacité) approuvée visuellement en PNG uniquement ; pas encore raccordée au banc C, ni LCD.
+## Consigne de raccord
+Conserver les deux variantes. Utiliser les pixels nets comme base de recette du Garage (déjà testés), comparer avec la variante lissée sur l'écran réel avant choix technique définitif. Mettre à jour uniquement l'asset Tools, ne pas modifier emplacements, gestes, autres logos, couleurs de l'indicateur No Input ou moteur audio. Raccorder aux vraies pages dans l'émulateur complet avant firmware. Pas d'APK/firmware, ni test Redmi/FM-1 réalisé à cette validation graphique. Miroir Notion non vérifié.

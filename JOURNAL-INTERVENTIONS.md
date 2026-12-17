@@ -1212,3 +1212,8 @@ Feu vert explicite de Flying Zulu pour tester dans le Garage avant firmware. Bra
 ## 2026-12-17 — EAST/WEST/FM-1 — grand Tools R09 validé et miniature R10
 
 [Rapport et ressources](interventions/2026-12-17-east-west-ui-harmonisation-etape10.md). Le pilote valide le grand Tools R09 et demande la miniature dérivée. R10 = réduction 20×20 et No Input 32×24, seuil 116 pour traits fins ; candidat à valider. Quatre états Tools seuls modifiés ; tests C O2/ASan/UBSan et pixels PASS. Garage @ 328d4ebbd9bec10b60b800cf93f157feaa2aa51e ; pas d'APK/firmware, ni essai Redmi/FM-1. Maître R09 figé.
+
+
+## 2026-12-17 — EAST/WEST/FM-1 — validation définitive Tools R11
+
+[Rapport de validation](interventions/2026-12-17-east-west-ui-harmonisation-etape11-validation.md). Grand maître manches alignés + les deux miniatures pixels nets/lissée validés visuellement par le pilote. Index Ressources graphiques/EAST-WEST v4 actualisé, anciens Tools historiques. R11 @ 1536e69879bf70c092b2dbda9bacf04c77cde6c7 ; banc hôte C pixels nets PASS, lissée PNG seulement, choix matériel à vérifier sur FM-1/Redmi, aucun changement firmware ou APK. Conserver les deux variantes.
