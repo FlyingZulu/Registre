@@ -211,3 +211,7 @@ Correction de Flying Zulu : supprimer les petites jauges indépendantes sous la 
 
 ## 2026-12-17T10:32:01+01:00 — EAST/WEST · LOOP, revue graphique PITCH et faders (clôture)
 Deux maquettes statiques audio/MIDI présentées et inspectées : 16 pas conservés, PITCH signé en ligne noire inférieure, taille LCD des index, pas 08 +3 rose, valeurs neutres masquées, aiguille OFFSET orange visible, faders 2×2 épaissis et grille légèrement raccourcie. Exemples uniquement ; l'image générée n'est pas une reproduction au pixel près (variations de dessin locales). Décision de mise en page consignée ; validation de l'illustration et recette native 240×240 en attente. Aucun moteur, code, firmware, APK ni matériel modifié. Miroir Notion en attente du contrôle de synchronisation.
+
+
+## 2026-12-17T10:35:52+01:00 — EAST/WEST · LOOP, occupation de la zone faders (clôture)
+Maquettes audio et MIDI présentées et inspectées : grille maintenue à sa hauteur précédente sur chaque vue ; pistes de faders visiblement épaissies, poignées agrandies, seconde rangée rapprochée du bas, labels et chiffres légèrement renforcés. Ligne PITCH maintenue et agrandie subtilement, pas 08 +3 rose. Rendus statiques illustratifs, pas une identité au pixel près ; à uniformiser en composant natif 240×240 après validation pilote. Aucun moteur, code, firmware, APK ni matériel modifié. Miroir Notion en attente du contrôle de synchronisation.
