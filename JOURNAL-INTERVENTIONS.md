@@ -1202,3 +1202,8 @@ Feu vert explicite de Flying Zulu pour tester dans le Garage avant firmware. Bra
 ## 17 décembre 2026 — EAST/WEST : VU fluide et SET LCD, recette hôte Garage
 
 [Intervention et preuves](interventions/2026-12-17-east-west-status-vu-fluide.md). Validation visuelle du pilote : quatre ondulations jusque sous la pile, transition vert/violet vers orange puis rouge dès la main, couverture fractionnaire RGB565, titre SET LCD 5×9 ivoire. Branche indépendante 587b67ff251a54b9a8e37a53a1470bc5c0864ca3 sur R05, builds SDK hôte EAST/WEST 66 assertions et 56 captures PASS, seuls pixels de scanlines supprimés en dehors du bandeau. Composant C/ASan/UBSan PASS. Banc silencieux historique : entrées simulées, ports réels et état complet à raccorder, émulation CPU .fwsc pas effectuée ; aucun APK/firmware, aucun geste nouveau validé, Redmi et FM-1 non testés. Fiche Atelier et Library révisées, passation actualisée ; Notion non vérifié.
+
+
+## 2026-12-17 — EAST/WEST/FM-1 — validation visuelle R05 et proposition Tools grand format R06
+
+[Rapport R06](interventions/2026-12-17-east-west-ui-harmonisation-etape06.md). Le pilote valide les retouches R05 A/R/D/W et Tools (visuel uniquement) et demande une variante grand format détaillée. R06 : silhouette et miniature 20 px R05 exactes, 16 966 pixels intérieurs gravés seulement, inversion vérifiée. Bibliothèque : essais et stickers, planche + deux PNG. Garage @ 800da63ea28a1ffd012ea1fe6e1d038d07abc1dc ; aucune intégration embarquée ni essai Redmi/FM-1. R06 candidat à valider.
