@@ -12,3 +12,7 @@ Flying Zulu valide explicitement le [GIF de référence final](https://chatgpt.c
 
 [Captures du banc natif](https://chatgpt.com/library?file_id=libfile_fde3_f-9b50a4e6bb7c81919ffa32380987fa9b_49eb179c2df08191992effac39907316&account_id=personal) · [Fiche Atelier](https://github.com/FlyingZulu/Atelier-zulu/blob/b7330e061d07518d6bfb39651fa665ea96786d0a/specs/FM1-BARRE-ETAT-MODULATIONS-20261217.md).
 Miroir Notion non vérifié. Pas de changement de priorité ni de production.
+
+
+## Validation finale — invisibilité des sources inactives
+Flying Zulu confirme explicitement : une source inactive n'est **pas matérialisée du tout**, ni par un trait droit, ni par un trait gris, ni par une trace résiduelle. L'état actif de chaque LFO/Labos commande individuellement la présence de sa trace ; la couleur grisée du Labos au-delà du niveau VU est réservée au Labos actif. Lorsque les quatre sources sont inactives, seul le VU Master normal est dessiné. La désactivation de toutes les sources ne supprime ni n'arrête le VU Master. Cette règle est validée graphiquement et fonctionnellement pour le futur raccord commun firmware/émulateur EAST/WEST ; recette à rejouer avec le masque d'activité réel et transitions actif→inactif, puis vérifier l'identité du framebuffer de la barre au Master seul. Aucun nouveau test matériel, APK ni intégration firmware dans cette intervention ; aucune autorisation de flash.
