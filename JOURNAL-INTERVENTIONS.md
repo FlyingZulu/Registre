@@ -1240,3 +1240,7 @@ Feu vert explicite de Flying Zulu pour tester dans le Garage avant firmware. Bra
 
 ## 18 décembre 2026 — Garage : préparation liaison FM1 R02 / AOO Android R03
 [Compte rendu](./interventions/2026-12-18-zululink-audio-r02-aoo.md) — 6 exécutions hôte C PASS sur deux références FM1 et build verrouillé ; AOO réel Linux, PCM mono/stéréo en UDP local, 1 099/1 099 blocs stables par profil et mode. Pont PCM expérimental, recette et journal privés. Cross-build Android préparé mais NDK absent. Aucun raccord matériel/firmware/APK, aucune modification ZuluLink, moteur ou USB R03. Notion en attente du circuit documentaire.
+
+
+## 2026-12-18T15:57:10+01:00 — Revue complémentaire Vigie
+[Compte rendu](./interventions/2026-12-18-revue-vigie-apres-midi.md) : récupération APK 1.13 confirmée par SHA local (pas de rebuild), nouvelles références Garage sonore R12 et UI R20 consultées, raccord moteur/commande à préparer et risques STOP/anti-clic/No Input à qualifier. Traçabilité RND, GL06, couverture Deck et DSP à clarifier ; MIDI duo/Link bancs hôte uniquement. Proposition de priorités, aucun correctif ni essai matériel. Miroir Notion en attente.
