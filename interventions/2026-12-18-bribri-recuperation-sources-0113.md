@@ -1,0 +1,3 @@
+# 18/12/2026 — Récupération du projet Android Bribri 1.13
+
+Le projet et l'APK de référence 1.13 ont été récupérés depuis l'historique du banc de publication. Vérification du commit de livraison et de l'empreinte APK conforme au Registre ; sauvegarde privée restaurable, rapport détaillé dans le dépôt privé Bruit!Bruit!. La compilation et le test sur Redmi restent à refaire ; aucun changement moteur, aucun nouveau build, aucune modification graphique. Les sources exactes récentes EAST/WEST restent à retrouver. Cette entrée corrige le statut de récupération Bribri des interventions liaison R02/R03.
