@@ -34,3 +34,18 @@ Décision du pilote : supprimer les barres horizontales blanches haut/bas et le 
 - [Zulu-GATED-Audio-Grille-Verticale-Autonome.png](https://chatgpt.com/library?file_id=libfile_fde3_f-63590342c1b88191ab647ced6a99fd6d_49eb179c2df08191992effac39907316&account_id=personal)
 - [Zulu-GATED-MIDI-Grille-Verticale-Autonome.png](https://chatgpt.com/library?file_id=libfile_fde3_f-fd2c5d9e9f888191b73880fded49c6f1_49eb179c2df08191992effac39907316&account_id=personal)
 - [Zulu-4-Vues-Grilles-Verticales-HD.png](https://chatgpt.com/library?file_id=libfile_fde3_f-a5a42d42440081919bc3a9a6def1f91b_49eb179c2df08191992effac39907316&account_id=personal)
+
+
+## 10. Hiérarchie de lecture Audio/MIDI (18 décembre 2026)
+Demande du pilote : alléger le centre des quatre vues. Audio LOOP/GATED : contour noir de waveform conservé, filet coloré dense à l'intérieur, remplissage progressivement translucide vers le cœur. Ne modifier ni fragments, ni enveloppes, ni barres SEND. MIDI LOOP/GATED : barres de paramètres en arrière-plan à contraste atténué, notes et CC au premier plan plus vifs et lumineux, sans modifier la géométrie, le nombre de notes superposées, les identités instrument/source, les CC ou les données. Les séparations verticales restent lisibles. Dans les maquettes, alpha de fond MIDI 60% (blanc SEND 0 visualisé gris atténué ; destination et quantité inchangées) ; dégradé d'alpha interne waveform adapté au fond (bord dense, centre 34 à 58%). Ces valeurs sont des réglages proposés de rendu, à ajuster après contrôle LCD natif et accord du pilote ; aucune modification DSP, APK, firmware ou test physique. Vérifications HD : masque waveform exact sur 94 611 pixels LOOP et 25 891 GATED, noir du contour inchangé ; couleurs de remplissage SEND seules atténuées côté MIDI, puis masques des notes/CC éclaircis, hors zones inchangé. Recette GL11, Redmi et FM-1 à effectuer.
+
+Références graphiques finales de ce lot (maquettes à valider) :
+- [Zulu-LOOP-Audio-Contraste-Couches-Miroir.png](https://chatgpt.com/library?file_id=libfile_fde3_f-dcf3ec7ba9b08191b86876834191f4ee_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-GATED-Audio-Contraste-Couches-Miroir.png](https://chatgpt.com/library?file_id=libfile_fde3_f-b67cf90365b48191a62662a76df2bc1d_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-LOOP-Audio-Contraste-Couches-Autonome.png](https://chatgpt.com/library?file_id=libfile_fde3_f-956f4c4ef8d08191a4ecd4a5a21e355a_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-GATED-Audio-Contraste-Couches-Autonome.png](https://chatgpt.com/library?file_id=libfile_fde3_f-649c69dbde2c8191b239e47d9a40ea41_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-LOOP-MIDI-Notes-CC-Vifs-Miroir.png](https://chatgpt.com/library?file_id=libfile_fde3_f-4fc356e3dc78819186a8a4b59fd34b1f_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-GATED-MIDI-Notes-CC-Vifs-Miroir.png](https://chatgpt.com/library?file_id=libfile_fde3_f-e05025e9fbf081919533291e0ce692de_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-LOOP-MIDI-Notes-CC-Vifs-Autonome.png](https://chatgpt.com/library?file_id=libfile_fde3_f-34af98bdf944819180a3ef898a9c1644_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-GATED-MIDI-Notes-CC-Vifs-Autonome.png](https://chatgpt.com/library?file_id=libfile_fde3_f-366b1cc00e74819196d42f82cad060cb_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-4-Vues-Contraste-Couches-Notes-Vives-HD.png](https://chatgpt.com/library?file_id=libfile_fde3_f-ed49f899afe48191950a2aeb1f12d91c_49eb179c2df08191992effac39907316&account_id=personal)
