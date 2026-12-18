@@ -336,3 +336,7 @@ Demande Flying Zulu : ranger les quatre logos retenus dans les ressources graphi
 
 ## 18 décembre 2026 — veille Link Audio / SonoBus / liaison interne
 [Étude et références](interventions/2026-12-18-veille-link-audio-sonobus.md) : Link 4.1.1 stable observé, 5 bêta ; port C tempo du FM1 existant GPL-3.0-only mais pas audio, stack UDP et USB audio documentés. AOO upstream BSD permissive (dépendances à vérifier) candidat pour audio réseau ; SonoBus GPLv3, ne pas importer le programme. Proposition liaison Zulu locale découplée (horloge/contrôle, flux, fichiers fiables), banc comparatif USB/UDP/AOO après feu vert. Recherche seulement, aucun test/app/firmware, aucune licence achetée ni changement de priorité. Notion en attente.
+
+
+## 18 décembre 2026 — Garage : étude liaison audio R01
+[Compte rendu](interventions/2026-12-18-zululink-audio-r01.md) : prototype hôte C isolé, 6 groupes PASS sous trois modes, sockets locaux et modèle de dérive. Sources et documentation dans le Garage privé. Aucun raccord matériel ou application, ni modification des moteurs ou du banc USB R03. AOO candidat étudié, non intégré. Notion à synchroniser.
