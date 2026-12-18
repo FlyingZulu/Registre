@@ -340,3 +340,7 @@ Demande Flying Zulu : ranger les quatre logos retenus dans les ressources graphi
 
 ## 18 décembre 2026 — Garage : étude liaison audio R01
 [Compte rendu](interventions/2026-12-18-zululink-audio-r01.md) : prototype hôte C isolé, 6 groupes PASS sous trois modes, sockets locaux et modèle de dérive. Sources et documentation dans le Garage privé. Aucun raccord matériel ou application, ni modification des moteurs ou du banc USB R03. AOO candidat étudié, non intégré. Notion à synchroniser.
+
+
+## 18 décembre 2026 — Garage : préparation liaison FM1 R02 / AOO Android R03
+[Compte rendu](./interventions/2026-12-18-zululink-audio-r02-aoo.md) — 6 exécutions hôte C PASS sur deux références FM1 et build verrouillé ; AOO réel Linux, PCM mono/stéréo en UDP local, 1 099/1 099 blocs stables par profil et mode. Pont PCM expérimental, recette et journal privés. Cross-build Android préparé mais NDK absent. Aucun raccord matériel/firmware/APK, aucune modification ZuluLink, moteur ou USB R03. Notion en attente du circuit documentaire.
