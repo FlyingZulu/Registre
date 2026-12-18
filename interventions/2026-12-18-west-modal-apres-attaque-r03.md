@@ -1,0 +1,2 @@
+# Retour WEST Modal R03
+Préférence percussion récente. Le pilote décrit un grésillement surtout après l’attaque, départ plutôt net. Tenue récente utilisée pour comparaison. [Garage R03](https://github.com/FlyingZulu/Atelier-zulu/tree/f926fa0e9f28046c2cd2c068757fe913dcd09fcf/garage/east-west-assemblage-r01/r03/). Essai de réduction temporaire du pliage hors ligne après 10 ms, écoute à confirmer sur Redmi. Aucun changement de moteur, APK ou firmware. Ne pas considérer le diagnostic ou la variante comme validés.
