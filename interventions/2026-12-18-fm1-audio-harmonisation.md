@@ -12,3 +12,11 @@ Ressources Library (références graphiques, non binaires) :
 - [Zulu-LOOP-GATED-Audio-MIDI-HD-Harmonisation.png](https://chatgpt.com/library?file_id=libfile_fde3_f-cf5354206758819188228f780ae7c807_49eb179c2df08191992effac39907316&account_id=personal)
 
 Statut : maquettes révisées, validation de la règle de contraste par le pilote. Pas de nouveau geste validé sur APK ; aucune ligne de recette marquée réussie en exécution. Atelier : `specs/FM1-LOOP-GATED-REPRISE-20261217.md`.
+
+
+## 8. Correction de la géométrie LOOP (18 décembre 2026)
+Décision du pilote : grille LOOP MIDI de même hauteur que LOOP Audio ; référence de hauteur Audio. Sur les maquettes HD 1254×1254, ligne supérieure y392 et ligne inférieure y1054 (MIDI précédent y1078, écart de 24 px, environ 5 px LCD). Séparateur pitch y999/1000 ; chiffres et valeurs de pitch non redimensionnés. Seule la zone de tracé MIDI est raccourcie verticalement ; aucune modification des événements, pas, CC, SEND, faders, barre ou gestes. Les deux GATED sont déjà alignées et restent inchangées. Prévoir un rectangle de grille commun pour LOOP Audio/MIDI dans le renderer natif ; ne pas redimensionner une capture pour la production. Vérification graphique des deux variantes de barre, comparaison pixel à pixel hors zone ; pas de test émulateur ni Redmi exécuté, pas de binaire ou APK créé. Recette GL11 à compléter.
+
+- [Zulu-LOOP-MIDI-HD-Grille-Alignee-Autonome.png](https://chatgpt.com/library?file_id=libfile_fde3_f-ea7af45e5f448191981992720b85a080_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-LOOP-MIDI-HD-Grille-Alignee-Miroir.png](https://chatgpt.com/library?file_id=libfile_fde3_f-c7e546d3c9708191a5294936e8eff580_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-LOOP-Audio-MIDI-Grilles-Alignees.png](https://chatgpt.com/library?file_id=libfile_fde3_f-1edd5920322481919c298e6f402f660c_49eb179c2df08191992effac39907316&account_id=personal)
