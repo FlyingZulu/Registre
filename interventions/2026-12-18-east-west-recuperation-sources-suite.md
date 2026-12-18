@@ -18,3 +18,21 @@ Banc Android vinyle 01.13 : récupération exacte documentée séparément dans 
 
 ## Suite impérative
 Retrouver la session de fabrication du 26/11, son export ZIP/bundle complet ou son checkout Git avec historique. Comparer les deux commits, empreintes APK, arbres, et ensuite seulement établir le lien avec les moteurs et la cible FM-1. Tant que ce dépôt n'est pas retrouvé, les bancs de communication et les maquettes restent isolés ; ne pas présenter un ancien moteur comme le dernier. Aucune modification du firmware, de DSP, des gestes, ni fusion. Aucun essai Redmi effectué. Les tests de non-régression et liaison FM-1 à effectuer sur les références récupérées. Vérification du miroir Notion non réalisée dans cette étape.
+
+## Rectification du périmètre — confirmation du pilote, 18 décembre 2026
+Flying Zulu précise que EAST et WEST n'ont jamais été assemblés dans leur forme instrumentale actuelle : les APK précédentes étaient des bancs de test des moteurs, modules et BLOK, pas des instruments complets avec l'UI harmonisée. Les éléments sonores ont été testés selon le pilote ; la traçabilité et la validité de chaque essai restent à rapprocher des sources et versions. Les APK 0195/0036 demeurent des références utiles lorsqu'elles sont retrouvées, mais leur récupération n'est pas un préalable absolu à l'inventaire des blocs ni au chantier d'assemblage isolé. Ne pas inventer un historique d'assemblage final.
+
+La méthode Garage confirme cette distinction : [carte du circuit](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/carte-circuit-garage.md), [contrat des ports](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/contrat-ports-patch-zulu.md), [passation des bancs audio](https://github.com/FlyingZulu/Atelier-zulu/blob/main/projets/passation-codex-east-west.md).
+
+### Premières sources candidates effectivement localisées (identité des versions à confirmer)
+- Garage commun : [ZuluTek 65b1d287](https://github.com/FlyingZulu/ZuluTek/tree/65b1d2879261cb6a04e9c503d6339b14a2652d97) — C EAST (atek_voice, fx, acid_pattern), drums C, interfaces Java audio, WEST (voix, PCM, granulaire, capture, micro, motion). Recettes Garage présentes.
+- [EAST reprise 0183](https://github.com/FlyingZulu/East-Zulu/tree/c4bd0612c26aec34a94f9ddabfa37d51e9d21bdf) — C voix, FX, rythmes ; EnvelopeLego, TuringLego, WestArp, composants sample. Inventaire de l'arbre, pas une nouvelle validation.
+- [WEST banc 0004](https://github.com/FlyingZulu/West-Zulu/tree/557748d16e5a74eb6eb67189c9af6eebcb1b9530) — C west_zulu, Java voice, envelope, MIDI, ARP, granulaire, PCM, capture, motion. Le numéro 0004 nomme ce banc, pas une preuve de version finale.
+- Archive source WEST 0021 (Atelier, bundle bdcdda80) — témoin réel dont le port C de la voix a déjà été comparé bit à bit au Java en Garage (voir intervention du 16/12). Pas d'équivalence démontrée à tous les modules récents.
+
+### Nouvelle priorité de reprise
+1. Inventorier tous les BLOK sonores et leurs essais historiques en associant source, commit/blob, port, réglages, preuve sonore et statut (identifié / vérifié / à confirmer). Vérifier que les versions retenues correspondent aux validations du pilote plutôt que prendre systématiquement les branches les plus anciennes ou les plus nouvelles.
+2. Rejouer les tests des blocs à l'identique, isolément. Déterminer ce qui est commun et ce qui doit rester spécifique à EAST/WEST (notamment les enveloppes et moteurs). Ne modifier ni son, commandes, gestes ou routages internes approuvés.
+3. Assembler progressivement les blocs dans une branche Garage dédiée via les ports ; intégrer interface commune, graphisme validé et transport miroir testé séparément. Valider écran et raccord avec le pilote à chaque étape critique. Faire émulation puis Redmi/FM-1 ; aucun flash sans autorisation.
+
+État : clarification documentaire et localisation d'arbres Git uniquement. Aucun nouvel assemblage ni test sonore/natif/Redmi effectué. Le présent complément remplace l'interprétation d'un instrument complet 0195/0036 à récupérer et la dépendance absolue de la préparation Garage à ces deux commits ; il ne valide pas de substitution sonore. Notion non vérifié.
