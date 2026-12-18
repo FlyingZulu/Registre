@@ -1244,3 +1244,7 @@ Feu vert explicite de Flying Zulu pour tester dans le Garage avant firmware. Bra
 
 ## 2026-12-18T15:57:10+01:00 — Revue complémentaire Vigie
 [Compte rendu](./interventions/2026-12-18-revue-vigie-apres-midi.md) : récupération APK 1.13 confirmée par SHA local (pas de rebuild), nouvelles références Garage sonore R12 et UI R20 consultées, raccord moteur/commande à préparer et risques STOP/anti-clic/No Input à qualifier. Traçabilité RND, GL06, couverture Deck et DSP à clarifier ; MIDI duo/Link bancs hôte uniquement. Proposition de priorités, aucun correctif ni essai matériel. Miroir Notion en attente.
+
+
+## 18 décembre 2026 — Garage — table commune de raccordement des BLOK R01
+[Compte rendu](./interventions/2026-12-18-table-raccordement-blok-r01.md) : relevé privé versionné, 112 ports documentaires, 4 points de mesure, 87 relations désactivées ; 296 lignes paramètres/symboles et 241 commandes documentées, sources versionnées. Tests structurels et parité donneurs PASS, 12/12 refus. Pas de raccord natif ni d'identifiants runtime ; versions exactes, paramètres fins et backend R20 à résoudre. Aucun changement moteur/UI, APK, firmware ou test appareil. Miroir Notion en attente.
