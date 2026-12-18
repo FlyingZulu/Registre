@@ -20,3 +20,17 @@ Décision du pilote : grille LOOP MIDI de même hauteur que LOOP Audio ; référ
 - [Zulu-LOOP-MIDI-HD-Grille-Alignee-Autonome.png](https://chatgpt.com/library?file_id=libfile_fde3_f-ea7af45e5f448191981992720b85a080_49eb179c2df08191992effac39907316&account_id=personal)
 - [Zulu-LOOP-MIDI-HD-Grille-Alignee-Miroir.png](https://chatgpt.com/library?file_id=libfile_fde3_f-c7e546d3c9708191a5294936e8eff580_49eb179c2df08191992effac39907316&account_id=personal)
 - [Zulu-LOOP-Audio-MIDI-Grilles-Alignees.png](https://chatgpt.com/library?file_id=libfile_fde3_f-1edd5920322481919c298e6f402f660c_49eb179c2df08191992effac39907316&account_id=personal)
+
+
+## 9. Grilles ouvertes — séparations verticales (18 décembre 2026)
+Décision du pilote : supprimer les barres horizontales blanches haut/bas et le séparateur horizontal blanc de pitch dans les quatre grilles LOOP/GATED Audio/MIDI, en conservant les dimensions communes par mode. Priorité aux limites verticales de chaque tranche : traits gris clair, suffisamment visibles, y compris entre les barres de paramètres ; au renderer LCD viser un trait net d'un pixel, à recetter à taille réelle. Préserver la continuité des notes, CC et waveform quand ils croisent la séparation, les valeurs et contours propres aux pads, les repères et contrôles. Les repères de fond horizontaux sombres préexistants restent discrets dans les maquettes, pas de réintroduction de bordure blanche. Vérification graphique des deux variantes de barre, comparaison hors zones retouchées ; maquettes HD seules, aucun APK ni firmware, recette émulateur LCD et Redmi à effectuer.
+
+- [Zulu-LOOP-Audio-Grille-Verticale-Miroir.png](https://chatgpt.com/library?file_id=libfile_fde3_f-7443148aeb988191b349b123872197ec_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-LOOP-MIDI-Grille-Verticale-Miroir.png](https://chatgpt.com/library?file_id=libfile_fde3_f-b77f3f76c1d88191ad3d1f1b0b6024b2_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-GATED-Audio-Grille-Verticale-Miroir.png](https://chatgpt.com/library?file_id=libfile_fde3_f-438e79cb087c8191af20b0b44d517640_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-GATED-MIDI-Grille-Verticale-Miroir.png](https://chatgpt.com/library?file_id=libfile_fde3_f-a9114cc74bc08191ac3701b9f8964bcd_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-LOOP-Audio-Grille-Verticale-Autonome.png](https://chatgpt.com/library?file_id=libfile_fde3_f-2592fa62d68c81918f40edb565b7a7ea_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-LOOP-MIDI-Grille-Verticale-Autonome.png](https://chatgpt.com/library?file_id=libfile_fde3_f-98851bdee3b08191a03e08d5af9acba8_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-GATED-Audio-Grille-Verticale-Autonome.png](https://chatgpt.com/library?file_id=libfile_fde3_f-63590342c1b88191ab647ced6a99fd6d_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-GATED-MIDI-Grille-Verticale-Autonome.png](https://chatgpt.com/library?file_id=libfile_fde3_f-fd2c5d9e9f888191b73880fded49c6f1_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-4-Vues-Grilles-Verticales-HD.png](https://chatgpt.com/library?file_id=libfile_fde3_f-a5a42d42440081919bc3a9a6def1f91b_49eb179c2df08191992effac39907316&account_id=personal)
