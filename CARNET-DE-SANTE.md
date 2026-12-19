@@ -364,3 +364,8 @@ Demande Flying Zulu : ranger les quatre logos retenus dans les ressources graphi
 
 ## 19 décembre 2026 — Bruit!Bruit! MK2 · R04 Sample / Grain
 [Intervention](./interventions/2026-12-19-bruit-bruit-mk2-garage-r04.md) · [Garage](https://github.com/FlyingZulu/Bruit-Bruit-/tree/6a35e6f68b326555631ab09601c87568d0cbd0c0/garage/bruit-bruit-mk2-r04). Candidat Web R04 reprend module et moteur intégrés v51 bit-identiques ; 38/38 hôte (18 donneur, 7+7 R02/R03, 6 R04), 138 fichiers R03 inchangés. Sélection indépendante S1–8, protection de survenue kit/prise, PCM et zoom/bornes réels sur fixtures/contacts simulés ; pas de validation navigateur (Chromium wrapper sans binaire), Redmi, mix réel ni Android. Base Android, renderer, assemblage/resampling/bibliothèque et looper long restent à qualifier. Aucun transfert, DSP, production ni FM1 modifié. Miroir Notion en attente.
+
+
+## 19 décembre 2026 — WEST · validation d'écoute E/F et transfert Zulu System
+
+[Passation et références](interventions/2026-12-19-west-validation-ef-r22.md) : le pilote confirme E combinaison R15 (-1,5 dB / 35 % passe-bas) et F demi-correction R21 (-0,75 dB / 17,5 % dans les aigus), fenêtres 60 ms ; R17 comparatif, R20 abandonné, R14 préservé. Sources de référence vérifiées par empreintes Git, aucune nouvelle recette ni édition moteur ; prochaine étape HPG/BPG, déclenchements et STOP, puis raccord Garage/émulateur FM-1. Le pilote poursuit dans Zulu System, aucune R22 produite. Validation sonore distincte de la recette native ; miroir Notion en attente du circuit existant.
