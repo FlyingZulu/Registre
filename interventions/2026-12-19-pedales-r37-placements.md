@@ -1,0 +1,17 @@
+# R37 — écoute de placements + retouche AutoPan
+
+
+## 19 décembre 2026 — R37 · placements sur porteuse PCM / modulateur, AutoPan P2
+[Garage R37, sources et mesures](https://github.com/FlyingZulu/FZuluTek/tree/ae0cb2924b20d19b65ff5dc576441088ed0acfa3/garage/east-west-emu/pedalboard-r25/r37) · [Intervention](interventions/2026-12-19-pedales-r37-placements.md). Retour pilote : léger clic résiduel sur AutoPan P1, demande de tester porteuse et modulation, surtout le reste; petite correction AutoPan suffisante comme direction, pas validation auditive de P2. P2 témoin hôte même smoothstep 4→8 ms seulement au retour de dent de scie; max contribution du saut de gain .000740687→.000355960 (~2,08× moins), 1492 scalaires touchés sur phrase, tout hors fenêtres exact; P1 PCM16 identique à R36. 27 variantes (22 historiques R33 NORMAL + Phaser 4/6 et Ring 24/180/880 R36), 54 trajets de banc, chaque effet en amont d’un extrait PCM (C) ou flux audio eastSource (M). Source originale déterministe, note tenue 3s+release, N2 R26, deux voix mono explicitement indépendantes pour écoute stéréo, pas un port stéréo/générique ni pré-oscillateur interne temps réel. Freeverb 44,1k uniquement, resampling offline explicite. Partitions voix 128/37 bit-identiques, toutes 54 différentes du dry, aucun clipping, gain commun x3. 7 WAV 48k 28–44s + P1/P2 AutoPan 44,1k 18s. R36 et toutes références intactes, 7 ajouts seuls au Garage. Aucun changement de moteur, port, commande, APK/firmware, ni portage runtime des placements, CPU/RAM simultanés non mesurés. Conserver N2/FM et exclusions Bribri, pas d'acceptation des floats R34/R35 refusés. Écouter en priorité Multibande/Phaser/Ring; puis sélectionner C/M/POST par pédale compatible, vérifier propriétaire et contrat, bypass/STOP/transport/queues/aliasing/charge, gestuelle Redmi sur APK réel. Notion miroir en attente du circuit existant.
+
+### Fichiers d'écoute WAV
+- [Zulu-R37-01-Multibande-Phaser.wav](https://chatgpt.com/library?file_id=libfile_fde3_f-1c22d011f6cc81919e79b4a3a49b9e06_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-R37-02-RingMod.wav](https://chatgpt.com/library?file_id=libfile_fde3_f-fecdd3e0f1f0819194ecad66bcb46af6_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-R37-03-Saturations.wav](https://chatgpt.com/library?file_id=libfile_fde3_f-caaa87b56bdc8191844689582b300bad_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-R37-04-Modulations.wav](https://chatgpt.com/library?file_id=libfile_fde3_f-7d46662622748191913ca35d7c6a04fc_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-R37-05-Delais.wav](https://chatgpt.com/library?file_id=libfile_fde3_f-f99a57a755948191aff10289402a03ee_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-R37-06-Reverbes.wav](https://chatgpt.com/library?file_id=libfile_fde3_f-d1015fb5035c819184e2702f01c9bb37_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-R37-07-LoFi-Textures.wav](https://chatgpt.com/library?file_id=libfile_fde3_f-c1f67f7477b88191be0ecaffedb20ae7_49eb179c2df08191992effac39907316&account_id=personal)
+- [Zulu-R37-AutoPan-P1-P2.wav](https://chatgpt.com/library?file_id=libfile_fde3_f-0d00c0e3d2b88191a1e3942f3a91d974_49eb179c2df08191992effac39907316&account_id=personal)
+
+Chaque fichier de placement : référence dry 0s puis paires C/M de 4s par slot (porteuse PCM, modulation audio). Minutage complet et SHA256 dans placement-results.json. AutoPan : P1 0s, P2 9s. Stockage Library dans Zulu System, lecture/download Redmi à confirmer.
