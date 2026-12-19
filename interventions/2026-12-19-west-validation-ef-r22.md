@@ -1,0 +1,6 @@
+# WEST — validation E/F et reprise Garage · 19 décembre 2026
+
+- Agent ChatGPT ; intervention WEST-20261219-EF-R22 ; ouverture 2026-12-19T17:51:38+01:00 (Europe/Paris), en cours.
+- Registre main initial c9a4bc2b0971b1f89e84ef1b2d07e4707b27d532 ; Garage Atelier branche `garage/east-west-assemblage-r01-20261218` @ `fe2c1482718ef86b8a553fbb882712ee60d4a470` (R21) ; périmètre sonore WEST isolé, sans toucher à la branche UI ni aux moteurs historiques.
+- Flying Zulu confirme explicitement les deux corrections d'écoute et demande de poursuivre WEST. E : combinaison R15 seule (R19 et retour pilote), F : demi-correction R21 dans les aigus. R17 comparaison, R20 abandonné. R14 conserve Fold, gates et optimisation ; aucun changement du caractère sonore validé. [E R15](2026-12-19-west-r15.md) · [Retour R19](2026-12-19-west-r19.md) · [F R21](2026-12-19-west-r21.md).
+- Lecture README, méthodes, fiche d'intervention, passation, santé, mission et dernières entrées Vigie/journal, R14/R15/R19/R21 ; tête Garage R21 confirmée, travaux UI et Bribri distincts. Reprise prévue : recette des modes de gate et protection des références d'écoute, sur hôte d'abord ; émulateur musical FM-1 et matériel restent à qualifier. Aucun déploiement.
