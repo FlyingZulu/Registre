@@ -406,3 +406,7 @@ DA commune approuvée, 24 × 4. [Preuves et blocages](https://github.com/FlyingZ
 
 ### 2026-12-19 — R29 Pedalboard
 Candidat DSP hôte NORMAL/FM1, 1900 comparaisons exactes, 12 détecteurs identiques. [Banc et limites](https://github.com/FlyingZulu/FZuluTek/blob/3ae41b15c839dab90677e862d727337d9ead9bb7/garage/east-west-emu/pedalboard-r25/r29-profils-dsp.md). Statut natif bloqué : .fwsc musical et compteur cycles non disponibles, alerte non raccordée. Freeverb historique à retrouver avant promotion. Aucun changement de production.
+
+
+### 2026-12-19 — R30 Freeverb
+Source historique retrouvée et isolée, [preuve hôte](https://github.com/FlyingZulu/FZuluTek/blob/e7cf59433abc4c4ca789e7cc7f02adcd36ebd359/garage/east-west-emu/pedalboard-r25/r30-freeverb.md). Catalogue 25 au banc, pas de changement runtime. 44,1 kHz seul, mémoire 55 310 octets FM1, compatibilité native et multi-cadences à qualifier. Délais légers historiques à arbitrer.
