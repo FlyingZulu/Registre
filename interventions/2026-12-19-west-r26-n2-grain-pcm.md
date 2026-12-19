@@ -1,0 +1,3 @@
+# WEST R26 sonore — qualification N2 FM1 et Grain/PCM · 19 décembre 2026
+
+Ouverture 20:32 CET. Mandat pilote : qualifier N2 pour FM1, poursuivre Grain/PCM sans régression. R25 et retour N2 4b6e911b6d8376d087b1b146de01006fb629ecb0, passation, Vigie, santé, Notion et références PCM compact relues. Préserver son N2 Q1,2, E/F, Fold, Souffle, routes R23 et FM préférences. Qualification en banc séparé, no touch moteur/commandes/ABI ; ne pas assimiler compilation native isolée à assemblage musical. Tester N2 float/table, 44,1/48 kHz, transitions, marge, reset fixture et coûts ; Grain/PCM propriétaire et bords, 4 têtes, inverse/direct, changement source. Aucun flash, APK ou modification productif autorisés. Rejouer les témoins.
