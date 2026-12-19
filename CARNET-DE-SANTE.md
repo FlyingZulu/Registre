@@ -394,3 +394,7 @@ Demande Flying Zulu : ranger les quatre logos retenus dans les ressources graphi
 
 ## 19 décembre 2026 — R25 Pedalboard / consommateurs EAST, WEST, Bruit!Bruit!
 DA commune approuvée, 24 × 4. [Preuves et blocages](https://github.com/FlyingZulu/Registre/blob/main/interventions/2026-12-19-pedales-r25-da-commune.md). Contrôle C hôte R20/R21 PASS, aucun runtime musical natif raccordé. [Candidat PCM du banc v62](https://chatgpt.com/library?file_id=libfile_fde3_f-27c7d30acbc881919110f22030a1f283_49eb179c2df08191992effac39907316&account_id=personal) : 10 K4 ajoutés expérimentalement, 135 anciens et 90 compatibilités exacts ; crête >1 à qualifier, aucune promotion. Cinq donneurs supplémentaires et ROOT Shimmer ouverts. Suite identités runtime, unités, préservation presets/sons, télémetrie réelle, limites No Input et recette FM-1 puis Redmi pour Bruit!Bruit!. Aucun changement production ni vérification miroir.
+
+
+## 19 décembre 2026 — R26 Pedalboard
+[Rapport](./interventions/2026-12-19-pedales-r26-shimmer-dsp.md) : quinze nouveaux K4 au total en candidats PCM isolés R25/R26, non-régression mesurée sur les donneurs; ROOT Shimmer à choisir par écoute. Cinq fallback v62 intégralement pré-rendus, pas compatibilité flux temps réel. Raccord natif/CPU, paramètres et protections, écoute Redmi encore ouverts. Aucun transfert Web→APK.
