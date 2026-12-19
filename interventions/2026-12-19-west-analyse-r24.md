@@ -1,0 +1,3 @@
+# WEST — analyse R24 isolée · 19 décembre 2026
+
+Ouverture 19:12 CET. Pilote : conserver les modifications et continuer l'analyse WEST. Références R23, E R15/F R21, Ladder/Paléo Notch historique conservées. LPGate Notch non validé à l'écoute. Lecture Garage/Registre et Vigie, miroirs Notion, dossier de reprise R22 19/12 : SDK et émulateur authentifiés, assemblage musical WEST non retrouvé. Pas d'édition des BLOK, ni de firmware, interface ou APK. Étudier une branche Notch expérimentale de gate avec coefficients du BPG, séparée du donneur, et inventorier les prochains blocs. Mesures hôte seulement, ne pas promouvoir sans écoute et raccord autorisé.
