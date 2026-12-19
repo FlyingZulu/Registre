@@ -1324,3 +1324,7 @@ Flying Zulu souhaite garder A (résonances accordées) et B (harmonies quantifi�
 
 ## 2026-12-19 — R30 Freeverb retrouvée
 [Garage](https://github.com/FlyingZulu/FZuluTek/blob/e7cf59433abc4c4ca789e7cc7f02adcd36ebd359/garage/east-west-emu/pedalboard-r25/r30-freeverb.md) : 0024 retrouvé, entrée 25 ajoutée au catalogue hôte sans substitution, 120 rendus exacts. BBD ECO et SLAP/ECHO/DOTTED documentés, borne 2032 échantillons à traiter après choix du pilote. Pas de firmware/APK.
+
+
+## 2026-12-19 — R31 ECHO léger · 26e référence
+[Garage](https://github.com/FlyingZulu/FZuluTek/blob/8c9bb62da7a9c4f93e94f9e448de0a5dd9eb5183/garage/east-west-emu/pedalboard-r25/r31-echo.md) : 60–400 ms réels et 144 comparaisons exactes avec référence corrigée, 25 anciennes préservées, BBD FM1 mono confirmé, C/JS et sanitizers PASS. Pas d'APK ni firmware.
