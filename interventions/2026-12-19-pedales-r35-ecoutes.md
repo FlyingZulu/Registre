@@ -1,0 +1,3 @@
+# R35 — Essais audio A/B des 23 pédales candidates FM-1
+
+Mandat pilote du 19 décembre : préparer les écoutes comparatives sans régression, pour décider du catalogue FM-1. Trois exclusivités Bribri (Shimmer, Tape Delay, Retour) hors périmètre. Reprendre donneurs R33/R34 et PCM WEST R25 authentifiés; Garder masters, versions, paramètres, IDs, gestes, protections, cadence, façade inchangés. Tester rendus R33, C double de référence, C float expérimental; ECHO/Freeverb C R33 intact. Distinguer qualité hôte, émulation CPU antérieure et qualification physique. Les mesures de ce lot ne sont pas un test de l'instrument complet. Aucun flash/APK. Produire WAV et grille d'écoute, consigner résultats; pas d'acceptation avant retour du pilote.
