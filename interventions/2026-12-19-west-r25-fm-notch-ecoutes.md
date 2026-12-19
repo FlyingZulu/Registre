@@ -1,0 +1,3 @@
+# WEST R25 sonore — FM et écoute Notch Gate · 19 décembre 2026
+
+Ouverture 19:29 CET. Demande explicite du pilote : poursuivre FM, préparer essais audio comparatifs, tester le rendu Notch Gate. Garage R24 f45cf3cf9a2a9ee85d11e5303f3095a1329c76af, R23/R22, passation, Vigie et miroirs Notion consultés ; bibliothèque Zulu System. Aucune modification du DSP validé, interface, commande, identités ni route de production. Topologies et valeurs d'essai à documenter, non choix produit. Cible FM-1 mais essais hôte uniquement ; propriétaire musical actuel non retrouvé. Préparer A/B FM interne et Gate Notch R24 puis alternative à Q stable, comparer aux témoins, vérifier sources externes et invariants, livrer WAV ; aucune activation ni validation auditive déduite.
