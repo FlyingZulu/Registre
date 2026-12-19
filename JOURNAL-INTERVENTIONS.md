@@ -1316,3 +1316,7 @@ Suite autorisée de R03 : [dossier Garage R04](https://github.com/FlyingZulu/Bru
 
 ## 19 décembre 2026 — Shimmer R26 · retour d'écoute
 Flying Zulu souhaite garder A (résonances accordées) et B (harmonies quantifiées) via les options de la pédale, avec préférence B si choix unique. [Décision et garde de compatibilité](./interventions/2026-12-19-pedales-r26-shimmer-dsp.md). ROOT reste K4 ; anciens réglages préservés, pas de choix de gamme/défaut imposé, pas de nouveau DSP ni recette native. Cible commune EAST/WEST/Bruit!Bruit!. Notion en attente.
+
+
+## 2026-12-19 — R29 Pedalboard · profils DSP NORMAL / FM1
+[Intervention et preuves](https://github.com/FlyingZulu/FZuluTek/blob/3ae41b15c839dab90677e862d727337d9ead9bb7/garage/east-west-emu/pedalboard-r25/r29-profils-dsp.md) : 1900 comparaisons PCM identiques, gains hôte 6 à 43% sur huit effets. Alerte préventive candidate ; pas de test natif ni d'APK. Freeverb légère historique à identifier, aucune substitution. 
