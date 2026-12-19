@@ -431,3 +431,6 @@ Statut : N2 référence sonore pilote R25, qualification hôte + diagnostic CPU 
 
 ## 19 décembre 2026 — Bruit!Bruit! MK2 · mise à niveau transversale (BB-MK2-MAN-20261219-01)
 [Table de compatibilité et recette proposée](https://github.com/FlyingZulu/Bruit-Bruit-/blob/cff12955a0f3d5c2c108693fd4513c32181f9ca8/bruit-bruit/2026-12-19-mk2-mise-a-niveau-transversale.md). Priorité Android : source MK2 effective et propriétaires non identifiés, R05 candidat Web seulement. R29–R32 FX, R26 Grain/PCM et R22 contrats à qualifier pour les véritables consommateurs Bribri ; aucune activation ni modification moteur. Préserver anciennes validations et différences intentionnelles (BBD FM1 mono, N2 WEST spécifique). Mettre à jour la filiation par BLOK, preuves et versions, puis obtenir feu vert de mise en œuvre. Miroir documentaire à contrôler via circuit existant.
+
+## 19 décembre 2026 — EW-R22-REPRISE-20261219
+[Rapport de reprise et preuves](https://chatgpt.com/library?file_id=libfile_fde3_f-e80ed401e6e48191a27ba691f2ada719_49eb179c2df08191992effac39907316&account_id=personal). Outillage FM-1 authentique restauré et témoin ATEK303 natif audible sur JIT officiel ; aucun assemblage musical EAST/WEST ni owner réel authentifié. K01–X03 bloqués, pas d'APK/flash. Voir journal pour pins, échecs et étapes. Miroir à contrôler.
