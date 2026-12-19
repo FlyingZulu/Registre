@@ -410,3 +410,7 @@ Candidat DSP hôte NORMAL/FM1, 1900 comparaisons exactes, 12 détecteurs identiq
 
 ### 2026-12-19 — R30 Freeverb
 Source historique retrouvée et isolée, [preuve hôte](https://github.com/FlyingZulu/FZuluTek/blob/e7cf59433abc4c4ca789e7cc7f02adcd36ebd359/garage/east-west-emu/pedalboard-r25/r30-freeverb.md). Catalogue 25 au banc, pas de changement runtime. 44,1 kHz seul, mémoire 55 310 octets FM1, compatibilité native et multi-cadences à qualifier. Délais légers historiques à arbitrer.
+
+
+### 2026-12-19 — R31 ECHO
+Candidat léger 26e pédale [preuve hôte](https://github.com/FlyingZulu/FZuluTek/blob/8c9bb62da7a9c4f93e94f9e448de0a5dd9eb5183/garage/east-west-emu/pedalboard-r25/r31-echo.md), 70 624 octets à 44,1k, exact float32, TIME live et charge/capacité mémoire natives à qualifier. BBD FM1 mono, non modifié. Pas de modification de production.
