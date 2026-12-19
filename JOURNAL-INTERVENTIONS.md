@@ -1254,3 +1254,6 @@ Feu vert explicite de Flying Zulu pour tester dans le Garage avant firmware. Bra
 
 ## 19 décembre 2026 — EAST/WEST : clarification du socle de travail
 Flying Zulu confirme firmware FM-1 et émulateur comme base ; Deck ancien hors périmètre, APK historiques non références de produit. [Passation active](PASSATION-ACTIVE.md) et [audit corrigé](interventions/2026-12-18-east-west-audit-couverture-ui-r21.md) actualisés. Recette préparée KIT/SET/SNAP/FING/THUMB, non exécutée. Aucun moteur, code, maquette, firmware ni émulateur modifié. Miroir Notion non vérifié.
+
+## 19 décembre 2026 — FM-1 EAST/WEST : raccords KIT/SNAP/MACROS R22
+[Intervention](./interventions/2026-12-19-east-west-kit-snap-macro-r22.md) : garde C hôte isolée sur R21, tests de frontière fixture PASS, RND exact retesté (16128 combinaisons), R20/R21 témoins PASS inchangés. SDK/émulateur CPU et assemblage musical non retrouvés ; aucune recette CPU/matériel ni validation de persistance réelle. Aucun changement de référence validée. Notion non vérifié.
