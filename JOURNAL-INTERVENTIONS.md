@@ -1320,3 +1320,7 @@ Flying Zulu souhaite garder A (résonances accordées) et B (harmonies quantifi�
 
 ## 2026-12-19 — R29 Pedalboard · profils DSP NORMAL / FM1
 [Intervention et preuves](https://github.com/FlyingZulu/FZuluTek/blob/3ae41b15c839dab90677e862d727337d9ead9bb7/garage/east-west-emu/pedalboard-r25/r29-profils-dsp.md) : 1900 comparaisons PCM identiques, gains hôte 6 à 43% sur huit effets. Alerte préventive candidate ; pas de test natif ni d'APK. Freeverb légère historique à identifier, aucune substitution. 
+
+
+## 2026-12-19 — R30 Freeverb retrouvée
+[Garage](https://github.com/FlyingZulu/FZuluTek/blob/e7cf59433abc4c4ca789e7cc7f02adcd36ebd359/garage/east-west-emu/pedalboard-r25/r30-freeverb.md) : 0024 retrouvé, entrée 25 ajoutée au catalogue hôte sans substitution, 120 rendus exacts. BBD ECO et SLAP/ECHO/DOTTED documentés, borne 2032 échantillons à traiter après choix du pilote. Pas de firmware/APK.
