@@ -40,3 +40,26 @@ Contrôle documentaire : sources lues, pas de test nouveau. Aucun APK/Redmi disp
 
 ## Rectification — 19 décembre 2026
 Flying Zulu précise que le Deck appartient au banc d'essai, pas à EAST ni WEST. Confirmation par [la spécification du Deck d'essai](https://github.com/FlyingZulu/Atelier-zulu/blob/5f5f56fa6585210a32500c2aba67eae866823a22/projets/liaison-east-west.md#composer-et-rappeler-un-deck-dessai) : panneaux épinglables et quatre mémoires de disposition, destinés au Garage. Les anciennes pages DECK de revue ne justifient pas une page instrument. Rectification du périmètre de l'audit uniquement ; aucune suppression ni modification de code. Recette musicale centrée sur SET, KIT, SNAP et MACROS.
+
+## Reprise vigilante — 19 décembre : grille de recette prioritaire (préparation, non exécutée)
+
+Références de reprise : UI [R21](https://github.com/FlyingZulu/FZuluTek/blob/111615fa975d937211502c0515ef3286d5d7bb8d/garage/east-west-emu/ui-control-r21/README.md), [FING/THUMB R13](https://github.com/FlyingZulu/Atelier-zulu/blob/main/specs/FM1-MAQUETTES-MACROS-BULLES-R13-20261218.md), table BLOK R01, [WEST R14](2026-12-18-west-r14.md). R14 valide les travaux de banc d'optimisation, pas le choix sonore final Fold/Gates ni l'assemblage. Aucun retour aux corps de revue R12, données historiques APK ou Deck ancien. Les passages Deck des anciennes chartes sont hors périmètre instrument suivant clarification pilote ; aucune transplantation de raccourcis historiques. Les quatre vues LOOP/GATED et le bandeau commun restent les maîtres.
+
+| ID | Essai à jouer après raccord | Résultat attendu / garde |
+|---|---|---|
+| K01 | Changer de SET puis de KIT en ayant deux kits distincts | Identités et données indépendantes ; 16 kits par SET, 8 boucles et 16 SNAP par kit selon charte récente. |
+| K02 | Sauvegarder, modifier, rappeler, quitter/réouvrir puis redémarrer | Les champs réellement inclus par le contrat KIT sont restaurés ; inventaire des données embarquées et référencées à authentifier. |
+| K03 | Dupliquer un KIT dans un autre slot | Copie indépendante. Vérifier la gestuelle et les confirmations actuelles avant d'appliquer les anciennes règles de duplication/écrasement. |
+| S01 | Capturer deux cibles choisies dans un SNAP ZU, puis LU | SNAP sélectif de paramètres, jamais audio. Paramètres non sélectionnés inchangés. |
+| S02 | Morpher les deux pôles avec ZULU | Trajet conforme à la référence ; aucune autocapture de la commande SNAP/ZULU ; vérifier exclusions FLY selon GLOBAL. |
+| S03 | Manipuler le cutoff pendant ZULU | Action manuelle effective et audible sur cette cible, les autres continuent de morpher ; politique après relâchement à confirmer, pas de nouvelle rampe imposée. |
+| M01 | Assigner puis rappeler fingy/fingo/finga et THUMB | Cibles par identité réelle, aucune assignation déduite d'un indice de knob ; règles 6 pistes/64 et 16 positions conservées. |
+| M02 | Éditer courbe et inversion, changer de vue 64/16 puis rappeler | Même données et courbes ; les maquettes R13 ne sont pas un test de comportement. |
+| M03 | Appliquer RND puis revenir au kit | Vérifier le périmètre RND et son indépendance ; incohérence d'empreintes branche historique à résoudre avant qualification. |
+| X01 | Combiner KIT, SNAP, MACROS et action manuelle | Priorité d'état KIT puis SNAP puis macros, jeu manuel conservé ; pas de récursion. |
+| X02 | Enregistrer/rappeler un kit avec BIM, LOOP, FX, Tools, assignations MIDI | Comparer uniquement le périmètre documenté et les états autoritaires ; toute donnée non définie est marquée à résoudre. |
+| X03 | Rejouer les gestes précédemment validés sur les pages concernées | Aucun déplacement de contrôle, re-mapping, régression de son, disparition d'état ou retour aux visuels anciens. |
+
+Sources des invariants SNAP et priorités : [capture sélective](https://github.com/FlyingZulu/FZuluTek/commit/3aa2b9c7d38b0dbcbc2e8c6755599d767962c2ef), [anti-feedback](https://github.com/FlyingZulu/FZuluTek/commit/a3d80a19dd9a58e59788b703ad947c435d5e781e), [priorité et geste manuel](https://github.com/FlyingZulu/FZuluTek/commit/e7d19e7b7ce26785f40e259e4c2bd5bc82d0716f). Ces décisions historiques corroborent les invariants, ne sont pas reprises comme gabarit d'interface actuel ; les gestes non confirmés sur la version récente sont bloqués.
+
+Tous les essais ci-dessus sont EN ATTENTE : assemblage effectif et identités runtime encore à authentifier. Pour chaque exécution noter commit moteur/UI, version APK ou firmware, cible, événement, résultat et preuve dans la grille Garage. Pas de changement de moteur, renderer, APK, firmware ou geste, ni qualification Redmi. Aucun Deck dans la recette instrument.
