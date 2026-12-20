@@ -4,7 +4,7 @@
 
 ## 1. Garde-fous et état de référence
 
-Priorité Bribri MK2 (APK, pas façade Web) ; EAST/WEST restent des instruments autonomes sur FM-1 et émulation CPU musicale. Préserver tous les moteurs/gestes/charte validés, les différences de timbre (FM profonde WEST avec/sans correction, N2, LPG, enveloppes), les profils et exclusivités spécifiques (Shimmer et KIT Morph A/B exclusivement Bribri). Réutiliser les briques communes C lorsque propriétaire, ports, ABI et licence correspondent, sans réécriture automatique. Pas de nouveau port fictif, ni copie d'interface. GL06 non tranché. Approval pilote avant modification de moteur validé.
+Priorité Bribri MK2 (APK, pas façade Web) ; EAST/WEST restent des instruments autonomes sur FM-1 et émulation CPU musicale. Préserver tous les moteurs/gestes/charte validés, les différences de timbre (FM profonde WEST avec/sans correction, N2, LPG, enveloppes), les profils et exclusivités spécifiques (Shimmer et KIT Morph A/B exclusivement Bribri). Réutiliser les briques communes C lorsque propriétaire, ports, ABI et licence correspondent, sans réécriture automatique. Pas de nouveau port fictif, ni copie d'interface. GL06 non tranché. Accord pilote avant modification de moteur validé.
 
 Sources internes relues : [passation active](../PASSATION-ACTIVE.md) blob 699d155ca2d41fbbd2bc2b1f28794a31f8b962c3 ; [santé](../CARNET-DE-SANTE.md) 72c9bd9a5e662070515a4345d8d204074d79ab9a ; [Vigie 20/12](../JOURNAL-VIGIE.md) 96cca3c0e3c5678b702f7c1b0f1231c3da596c46 (ronde en cours à la lecture) ; [mise à niveau MK2](https://github.com/FlyingZulu/Bruit-Bruit-/blob/main/bruit-bruit/2026-12-19-mk2-mise-a-niveau-transversale.md) blob c9da0351af9683f18355c1b6732c8d261192f6fd. Les résultats des bancs sont des résultats **rapportés**, non rejoués dans cette veille :
 
@@ -12,7 +12,7 @@ Sources internes relues : [passation active](../PASSATION-ACTIVE.md) blob 699d15
 - **ZuluLink Audio R02/AOO R03** : [fiche](2026-12-18-zululink-audio-r02-aoo.md), 1 099/1 099 blocs hôte UDP mono et stéréo, NDK/Redmi non qualifiés. Garder séparés temps réel, commandes/horloge et envoi de fichiers fiables.
 - **R22 EAST/WEST** : SDK/BSP, Pi32v2 et fm1-live récupérés selon dossier de reprise ; son du témoin ATEK303 seulement. Assemblage musical propre, propriétaires KIT/SNAP/MACROS/ports et recette K01–X03 restent à établir. Ne pas confondre diagnostic avec instrument.
 - **R39 pédales** : [banc](https://github.com/FlyingZulu/FZuluTek/tree/c81270c2a40345b74423cc855ab919f728b98e5f/garage/east-west-emu/pedalboard-r25/r39). Ring/Multibande/Pulse candidats, chaîne 24,846% période émulateur 256 trames/44,1k, pas instrument complet ; 7 effets 65,152% non admissible ; Crush/Deci/Feed/Matière refusés pour fidélité, restent en affinage. Tremolo R38 accepté à l'écoute, AutoPan P2 à qualifier. Lissage local ne doit pas dénaturer autres effets.
-- **Bribri** : R05 Web 47/47 hôte, R06 repack historique non signé ; base native MK2 et propriétaires Android non établis. Vinyle Direct In R03 simulateur, KO tactile/matériel non testé ; KIT Morph R04 économie médiane 16,4% hôte mais pics hors délai (max 22,54ms à 48k), à qualifier. Aucun transfert Web→APK implicite.
+- **Bribri** : R05 Web 47/47 hôte, R06 repack historique non signé ; base native MK2 et propriétaires Android non établis. Vinyle Direct In R03 simulateur, tactile/matériel non testé ; KIT Morph R04 économie médiane 16,4% hôte mais pics hors délai (max 22,54ms à 48k), à qualifier. Aucun transfert Web→APK implicite.
 
 ## 2. Candidats audio (apports, décision attendue, qualification)
 
