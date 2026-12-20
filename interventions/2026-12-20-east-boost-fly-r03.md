@@ -1,0 +1,3 @@
+# EAST BOOST FLY R03 — intervention EW-EAST-BOOST-FLY-R03-20261220
+
+20 décembre 2026, 23:02 CET. Agent ChatGPT ; feu vert « Ok procède ». Périmètre Garage privé : reprendre BOOST R12 exact (050b54f861b5990324721bfe14ff58b8906c730c), FLY R08 et EAST R02 (1adc8581439b03bf6e53660dceed0138ec798c53). R10 reste référence stockage ; R12 candidat. R09 Pickup chantier distinct ; aucun remplacement timbre WEST/EAST, aucun changement de BLOK, port produit, façade, APK ni flash. Reconstituer filiation, rejouer témoin natif puis ajout FLY isolé ; vérifier PCM, xrun SDK/JIT, pression, LCD, RAM. Aucune conclusion matérielle. Statut : en cours.
