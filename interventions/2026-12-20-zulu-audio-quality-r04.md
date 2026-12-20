@@ -1,6 +1,6 @@
 # Zulu — profils audio Bribri R04
 
-- Agent : ChatGPT, Garage ; identifiant ZAQ-R04-20261220 ; statut : en cours.
+- Agent : ChatGPT, Garage ; identifiant ZAQ-R04-20261220 ; statut : terminé (Garage hôte, non admis en production).
 - Début : 2026-12-20T17:28:35.648Z.
 - Base : FlyingZulu/Bruit-Bruit-, garage/bribri-audio-quality-r03, 9bd14f7fefdee3a47e10b1d2caa2a7c87bb44729. Donneur Vinyle MK2 R03 archivé ; R02 cubique, R03 FIR F32/F64.
 - Demande : développer différents profils. Périmètre : expérimentation isolée Direct In / Grain de la platine ; réservation mémoire, sélection explicite, transition sûre. Les noms et budgets restent des propositions de banc.
@@ -8,3 +8,16 @@
 - 2026-12-20T17:28:35.648Z | ouverture et reprise des preuves R03 | en cours.
 
 - 2026-12-20T17:32:40.279Z | reprise archive Vinyle R03 (SHA256 2ee6808681d5509b993424ae1a54de6dc573123587734a207c03260371b29703), scripts R02/R03 blobs vérifiés ; worklets régénérés e1ff9d27060bea6564edf5045856a285da9c8b960a8b654cebdfac22b1fdaf4d et 609040a9913d692e7c5412d8ddaa4eb3edc48bf4c31c3a7d5b0b01f54ebb38fe. R04 généré adcd45e2e87a04627cdb62224402fd0717be7fc9b75c446476ce5f5429e17ee0 ; aucun code original modifié. Première recette hôte : 42 statiques + 6 dynamiques, 13 281 280 Float32 exacts, 12 615 680 valeurs REC exactes, 28 transitions validées, 1830 blocs différés, 2 trips/réarmements. Un dépassement de cadence dans fenêtre de mesure F64 48k mono (2,869 ms / 2,667 ms). Test simultané en cours.
+
+- 2026-12-20T17:36:31.492Z | finalisation deuxième passe et stress, WAV enregistré, branche isolée 1efa14536a0728417ca185ce84b51c2ce18b54f8 (7 fichiers ajoutés, 0 supprimé, contenu relu exact) ; pas de fusion. Fin de référence : 2026-12-20T17:36:31.492Z.
+
+
+## 20 décembre 2026 — Bribri profils audio R04 (ZAQ-R04-20261220)
+
+[Fiche d'intervention](https://github.com/FlyingZulu/Registre/blob/main/interventions/2026-12-20-zulu-audio-quality-r04.md) ; [Garage R04, sources et résultats](https://github.com/FlyingZulu/Bruit-Bruit-/tree/1efa14536a0728417ca185ce84b51c2ce18b54f8/garage/bribri-audio-quality-r04). Contrôleur optionnel de banc, sur lecteur réellement issu du donneur Web Vinyle MK2 R03 (SHA256 archive 2ee6808681d5509b993424ae1a54de6dc573123587734a207c03260371b29703), base R03 9bd14f7fefdee3a47e10b1d2caa2a7c87bb44729, généré R04 adcd45e2e87a04627cdb62224402fd0717be7fc9b75c446476ce5f5429e17ee0. Profils provisoires ORIGINAL (historique), CUBIC (R02), F32/F64 (R03 FIR Direct In) ; Grain = CUBIC dans F32/F64 ; normal/Spectral inchangés. Coefficients 0/0/45696/91392 B, 137088 B les deux, partagés et préalloués ; rejet configuration non admise sans repli automatique. Sélection explicite à frontière de bloc après geste et fondu, dernière demande valide, retour à actif annule demande ; refus invalide laisse choix intact. Pas de changement de port, UI, Sample/Looper, Q/CUE, sauvegarde. Recette 42 statiques + 6 dynamiques, PCM 13 281 280 valeurs exactes, REC 12 615 680 valeurs exactes ; 28 transitions, 1830 blocs différés, 2 trips NaN et réarmements ; 44,1/48k, mono/stéréo, sample 32k, ring wrap, CUT, BBD. Stress isolé réel Web 2 Direct + 1 Grain/BBD chacun, 20 cas : médianes .171–.183ms ORIGINAL, .171–.179 CUBIC, .217–.223 F32, .237–.252 F64, .229–.235 mixte ; dépassements respectifs 5/2/4/3/4 sur 3380 blocs/configuration, max 41,176ms ORIGINAL. Pas de preuve d'admission native temps réel, ni de vraie charge Looper/REC simultanée dans stress. R03 limites FIR x32, F64 perte bas de bande à x16 conservées. [Écoute WAV A/B/C/D](https://chatgpt.com/library?file_id=libfile_fde3_f-e8b5fad649c08191a0d7cb67f12e7420_49eb179c2df08191992effac39907316&account_id=personal), SHA256 a70db3eb377f98dfccc5062f1bf0dbd685996827d8e11f487bf6f67fa301da8f, stéréo 24 bits 48k, 0/6,267/12,533/18,800 s. 7 fichiers ajoutés sur branche isolée uniquement, vérifiés byte-to-byte via lecture GitHub ; aucune fusion, APK, firmware, moteur validé, EAST/WEST, BOOST, SNAP/FLY ou morph KIT. Suite : écoute pilote, retrouver base Android MK2/authentiques propriétaires runtime, test natif RAM totale/latence/xruns sous Looper/Pedalboard/REC ; raccord Sackit explicite et choix profil, étudier mutualisation C sans propager aveuglément. Miroir Notion en attente du circuit habituel.
+
+### Clôture
+- [x] Journal projet et carnet de santé actualisés.
+- [x] Recettes et échecs indexés (dépassements ponctuels, première/deuxième passe conservées explicitement dans README et résultats).
+- [x] Sources et mesures relues, comparaison GitHub base/fin limitée au répertoire Garage R04.
+- [ ] Écoute humaine et tests APK/iOS/FM-1 non réalisés ; propriétaires à authentifier ; miroir Notion non contrôlé, synchronisation habituelle à suivre.
