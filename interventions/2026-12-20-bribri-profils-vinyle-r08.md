@@ -1,0 +1,3 @@
+# BB-PROFILS-VINYLE-R08-20261220 — optimisation ciblée Grain
+
+Statut en cours. Agent ChatGPT ; début 2026-12-20T21:53:19.323Z. Feu vert pilote « Ok go » après rapport R07. Références R07 855f6ecf5e35b7a1364e1b301ac4ea821a6f13da, R05 Vinyle 0a574a0caa790b1bb543fa14c3c72b47afcd7bca (repli). Règles Registre, fiche, mission Vigie, passation, méthodes Atelier, carnet santé, journal Bribri et R07 relus. R08 isolée ; aucune écriture moteur produit, APK, firmware, UI, ports, EAST/WEST, Morph ou BOOST. MK2 jamais compilée ; pas d'auto-dégradation ni substitution runtime. Conserver sons, profils, gestes, ordre des calculs et tailles/données REC. Mesurer coût CPU et wall clock ; qualifier sur banc à chaud sans extrapoler au Redmi. 
