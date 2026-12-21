@@ -7,3 +7,5 @@
 
 
 À l'agent CPU2 : R34 conserve la responsabilité garde/CRC/délai, R32 sans garde ne valide pas produit. Le maximum JIT apparaît au démarrage (voir preuves deep), et le strict indique encore une hausse globale. Ne pas déplacer FLY sur CPU2 ni intégrer R13 automatiquement. Préserver toutes les commandes et le contrat de continuité. Reprendre le test apparié quand la garde R34 est qualifiée; candidatures dry→wet sans approximation, sans prélecture des gestes futurs et sans changement d'ordre/tempo. Pas de repli caché ni réduction de qualité.
+
+**R34 clôturée pendant la R13 (00:26)** : [Garage R34](https://github.com/FlyingZulu/FZuluTek/tree/5cb69d50ecf577e616e93b422545a86acbd98c89/garage/east-west-emu/west-r34-guard-native) · strict slicing4 85,58% du budget, 248436 B et pas de perte sur stress ; +7232 B face R33. Variante borrow 246388 B, strict long restant ; refus nibble/byte, repli sûr/délai non résolus, NO-GO. Ne pas additionner ou transposer ces coûts aux mesures indépendantes FLY R13. Prochain raccord uniquement sur copie Garage qualifiée, garder R10/R11 et vrai propriétaire CPU0 du flux FLY.
