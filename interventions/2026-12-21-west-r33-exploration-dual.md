@@ -1,0 +1,4 @@
+# WEST R33 — exploration double cœur / sûreté REC
+- WEST-R33-DUAL-20261221 · agent ChatGPT · ouverture 2026-12-21T23:50:56+01:00 · en cours.
+- Pilote : « Continue exploration ». Registre README, fiche intervention, passation, journal, santé et avertissement Vigie relus. Parent R32 4bc367c4b496e0abaaad7f5cc49ba73ed581f68b; pas de fusion, pas d'édition des BLOK, cadence, paramètres, moteur, sons, gestes, SDK. Objectif : prolonger qualification strict R32 et explorer un commit audio/REC transactionnel en cas de défaut CPU2, sans réduction automatique de qualité. Diagnostic seul, vrai WEST 0036 absent.
+- Le binaire de témoin et émulateur R30 ont été retrouvés; l'arborescence temporaire R15 a été purgée, recherche Library sans copie pertinente. SDK R30 docs diffèrent de R15 : ne pas compiler et comparer comme même SDK. Ne pas modifier le produit. Redmi/APK n/a.
