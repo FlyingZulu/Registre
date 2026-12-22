@@ -1,0 +1,2 @@
+# Audio Clean R02 — banc Garage
+22/12/2026 Europe/Paris ; ChatGPT ; « Continue » ; R01 acda7dd clôturée, C Deep maître sonore, T/K candidats à écouter. Objectif : réduire le pic triangle en préservant T bit exact (si possible), protéger H et chemins non concernés, qualifier 240 MHz strict/JIT. Aucun filtre ATEK/cutoff, moteur produit, geste, port, SDK, flash/APK modifié. R38 et FLY/CPU2 restent chantiers séparés. Registre, Garage, carnet et dernières pistes FM-1 consultés ; résultats à consigner.
