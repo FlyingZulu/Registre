@@ -1,0 +1,2 @@
+# FLY R20 — ouverture (Vigie 2026-12-22)
+Périmètre Garage : reprendre R19 W + R10 témoin; contrôle SDK exact, délai de jointure CPU2 et mise en quarantaine; jamais réutiliser un job non rendu. Pas de modification des BLOK, moteur, SDK ou seuils, ni d'APK/flash. Référence Vigie `d7f2702ac33832ef75e6f83ea30d9a6128535ee0`, R19 `cf2e39590a6097b02cbcbd464ced5904e3ebfceb`. Le commit Android propriétaire `aacd04030ef93e71f135e3059066a29943833ee6` reste non retrouvé: pas de substitution. Mesures témoins exclusivement; R40 indépendant. Clôture et preuves à suivre.
