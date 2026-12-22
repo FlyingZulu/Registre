@@ -1,0 +1,3 @@
+# EAST Audio Clean R04 — VIGIE-20261222-01
+Agent ChatGPT · 2026-12-22T17:52:53+01:00 · en cours.
+Objectif : reprendre préconisation EAST (paire V/V4 avec SDK coop exact et Fast4; réserve UBSan historique), parent Garage R03 2cb01a1fbd158d5e785b0e50f64e3a9e31ec02d2. V reste référence candidate et C maître sonore. Pas de filtre ATEK. FLY R19 et WEST R40 non promus, chantiers indépendants, pas de cumul, pas de retouche des moteurs, SDK propriétaire, commandes, sons, ports, garde, APK ou main. Lire Registre, PASSATION, santé et VIGIE-20261222-01. Scratch de la séance précédente absent après maintenance : retrouver R22/R44 Library et pins authentiques; ne pas substituer de SDK. Résultats à compléter.
