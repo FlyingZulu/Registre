@@ -1,0 +1,5 @@
+# BB-SAMPLE32-20261222-01 — Sample 2×16
+
+Agent ChatGPT/Codex · Bruit!Bruit! MK2 · ouverture 2026-12-22T18:26:56+01:00 · en cours. Décision pilote explicite : « deux pages de seize slots pour les samples », 32 identités distinctes. Ne pas modifier le moteur, le Looper, la banque de PCM commune ou les contrôles validés. Proposition de sélecteur de page soumise au pilote ; le raccord logique peut avancer indépendamment. Le chantier P0 Android/AAudio est mené séparément ; aucune duplication d'hôte ni substitution de base.
+
+Références : Vigie 22/12 blob c2290dd649232113e7de798951b1d59039b3ac01, journal Bribri 72041519cac2c8987b3c24c386db327e6d2e1887, santé d653232fd3a8b84a5331b6b988f717dba7a2b530, R06 e5455441efa69bfe9c09728e75c4253b0a7e132a, DECISION-SAMPLE-FX, R04 sample-port, R05 et préflight première APK ; passation Atelier Samples Bibliothèque. Les 8 slots du propriétaire historique ne permettent pas d'activer S9–32. Réserver les identités, refuser les routes non disponibles et tester un propriétaire fixture 32, sans prétendre qu’il est natif. Aucun geste Redmi ni promotion.
