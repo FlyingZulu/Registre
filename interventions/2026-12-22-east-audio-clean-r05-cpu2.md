@@ -1,0 +1,3 @@
+# EAST Audio Clean R05 — synchronisation CPU2
+Agent ChatGPT · 2026-12-22T19:23:32+01:00 · en cours.
+Correction explicite du pilote : EAST, pas WEST. Parent Garage R04 `769d5909acbe8df98c0ac6762b40ee93d8fd5066` ; C Deep maître sonore, V candidat, H témoin. Reprise V/H des maxima join/wait/submit, FX/r13 en charge Fast4 240 MHz. Registre, santé, journal, Vigie et R42 consultés ; FLY R20/R21 distincts (repli R21 refus strict), WEST R42 indépendant ; aucune combinaison ni duplication. Branche Garage isolée, pas de modification de moteur, SDK amont, gardes, geste, port ou produit. Vérifier pins et rejeu avant toute décision, finir par passation Codex et résultats séparés des essais physiques.
