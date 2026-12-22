@@ -1,3 +1,7 @@
 # WEST R45 • 23 décembre 2026
 
 Ouverture à 00h03 Paris. Accord pilote pour WEST et indications EAST. R44 clôturé, R38 référence, R40 témoin, Vigie et passation consultées, Notion miroir ancien. Cache R42 et SDK R12 rétablis en copie isolée, 833 fichiers et 5 pins vérifiés. Objectif de décomposer les publications et tester une politique indépendante de la phase. Aucun cumul R06, DSP R02 ou FLY, aucun changement produit. EAST en lecture seule.
+
+
+### 23 décembre 2026 • WEST R45 • clôture banc isolé
+[Garage et preuves](https://github.com/FlyingZulu/FZuluTek/tree/78bdbaf4ce4d09f81874f7d9a4c90428ef841ead/garage/east-west-emu/west-r45-reprise) · [Indications EAST après R06](https://github.com/FlyingZulu/FZuluTek/blob/78bdbaf4ce4d09f81874f7d9a4c90428ef841ead/garage/east-west-emu/west-r45-reprise/EAST.md). 37 fichiers vérifiés. 11 images strictes 12 s phase900/240 dont témoin R40 reproduit, 7 refus et 3 traces. Hôte 8 modes O2 et ASan/UBSan. Rescue 2→0 WARN et 2048→2304 trames mais LCD 524→522 et commandes 525→521. RAM liée 262456 B, pile CPU2 380 B stables hors trace. trace-gap fenêtre 4, piste 0 13056→1792 après 44 blocs avant le premier service observé. Trace distincte sans attribution USB. R46 isoler la latence de scrutation avant reprise. Aucune promotion ni cumul, R38 référence, pas de longs après refus. WEST0036, wet/REC, USB, ACK, pile CPU0 et FM-1 physique en attente. Aucun moteur, geste, SDK, APK ou seuil modifié. EAST en lecture seule.
