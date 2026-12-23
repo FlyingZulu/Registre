@@ -1,0 +1,3 @@
+# Zulu Grain & PCM R03 — Garage — 23 décembre 2026
+
+Statut en cours. Agent ChatGPT ; Paris. Base [R02](https://github.com/FlyingZulu/Registre/blob/0d2bc6e5789d78eb1ff8d21b3bd7d692e66820b1/interventions/2026-12-23-zulu-grain-pcm-r02.md). Registre relu à 13b25321596229f2d74ef88401c42a88d9e79784 ; R09 Undo/Redo indépendant non promu. Mandat : retrouver chaîne SDK FM-1 exacte, comparer EAST/WEST et isoler pics CPU2, étudier répartition Grain à RAM constante dans le Garage ; pas de cumul, ni produit, ni SDK modifié, ni APK/flash. R42 identifie le cache R12/R22/R44 et ses empreintes ; récupération depuis Bibliothèque en cours. Heure exacte démarrage non mesurée, ouverture versionnée.
