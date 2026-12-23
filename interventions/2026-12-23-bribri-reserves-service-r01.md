@@ -1,0 +1,3 @@
+# MK2 — Réserves & service R01 — 23 décembre 2026
+
+Ouverture 02:54 Europe/Paris. Mission pilote : poursuivre MK2 et examiner les dernières optimisations EAST/WEST. Garage isolé, sans cumul, sans modification moteur/APK/DA ou geste. R51/R13 : priorité au remplissage avant coupure, refus du déplacement des réserves. Donneurs Bribri P0 AAudio R01 et REC ACK R05 restaurés, manifestes vérifiés. Comparer à RAM et crédit de service constants un tourniquet et un remplissage orienté réserve, hors callback, sur fixtures lecteurs et véritable cœur REC C. Preuve hôte exclusivement, garde REC ACK et PCM exacts. Vérifier 44,1/48 kHz, coupures 180/240 ms, phases multiples, longs, échec explicite. À clôturer après essais.
