@@ -1,0 +1,3 @@
+# Bruit!Bruit! MK2 · AAudio P1 R01
+
+BB-MK2-AAUDIO-P1-20261223-01 · ChatGPT/Codex · début 2026-12-23T03:32+01:00 · Garage isolé. Feu vert pilote : raccord natif AAudio, récupérer outils Android, préparer première APK Redmi API29, pas de régression. Reprise P0 R01 authentifié, REC ACK R05 maître de son cœur et R02 réserves non promu. Vérifier chaîne épinglée et propriétaires natifs ; si outil ou graphe absent, documenter et refuser APK de substitution. Distinguer APK diagnostic du produit musical, garder 01.13 historique, gestes et son. Vérifier les deux ABI sur build si possible, documentation et protocole Redmi. Aucune modification produit sans provenance.
