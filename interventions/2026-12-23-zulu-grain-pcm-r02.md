@@ -1,0 +1,3 @@
+# Zulu Grain & PCM R02 — Garage — 23 décembre 2026
+
+Statut : en cours (agent ChatGPT, Paris). Reprise de [R01](https://github.com/FlyingZulu/Registre/blob/7ff82c7b1615b055cf90b23deab1323d35c6cd80/interventions/2026-12-23-zulu-grain-pcm-r01.md), décision non promu. Registre lu à e80f3268 (Undo/Redo R08 indépendant). Objectif P0 : attribuer pics hôte, comparer A/C, explorer accès pair et arrondi séparément en banc, cadence contrôlée. Pas de modification produit, seuil, son, SDK ni APK ; pas de cumul REC/Undo/Redo/CPU2/FLY. Sources historiques et témoin A02, maîtres exacts à retrouver. Heure de début non mesurée précisément ; ouverture horodatée par Git.
