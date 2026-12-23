@@ -1,0 +1,3 @@
+# WEST R46 — scrutation et reprise (23 décembre 2026)
+
+Statut : ouvert, accord pilote après veille complémentaire. Début inventaire à 01 h 24 CET (heure vérifiée du poste après ouverture). Registre, Vigie, passation, santé, journal, R45 et EAST R09 relus ; priorité WEST diagnostic, EAST suite séparée. R38 référence, R40 témoin ; R45 Rescue refusé (LCD/commandes). Reconstituer sources exactes, vérifier cache, examiner temps du premier appel après coupure et décomposer contrôles/LCD/SRC/média. L'hypothèse USB reste à vérifier et ne peut pas être déclarée cause dans le témoin. Aucune modification produit, SDK amont, moteur, son, geste, seuil ou capacité ; pas de cumul, pas de validation matérielle. Bancs RAM/accélérateurs indépendants uniquement après étude de faisabilité.
