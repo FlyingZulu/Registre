@@ -1,0 +1,3 @@
+# EAST/WEST — préparation assemblage Codex R01 — 24 décembre 2026
+
+Ouverture : autorisation explicite Flying Zulu. Statut en cours. Préparer dossier d'assemblage isolé, références fiables communes, tests P0 par moteur et par port, sans régression, sans promotion de candidats refusés, sans SDK nouveau/APK/flash ni fusion produit. R04 et R56/R18, REC R03, Undo/Redo R11/R12 (selon livraison effective), emu A/B, passations et règles relus. Priorités : service court/2 Kio et réserves individuelles, CPU2, REC/STOP et reprise, verrou de recette. Ne pas confondre dossier prêt avec produit stable ; Bribri P1 reste distinct.
