@@ -1,0 +1,3 @@
+# BIM! Signature R01 — intervention 2026-12-24
+
+Ouverture : 2026-12-24T22:42:59+01:00 (heure relevée pendant l'authentification). Agent ChatGPT ; GO Flying Zulu : résonances physiques, caractère des frappes, gains DSP de LOOM-8, sans régression. Statut en cours. Travail Garage isolé, sans toucher MK2, EAST/WEST, aux gestes ni à aucun moteur produit. Donneur DRUMS FZuluTek f95b6c5efa781f4ae850c418a0c9ed054cfe1580 ; propriétaire musical MK2 non établi. Dernier mandat MK2 audio Codex distinct. Vigie 24/12 b6889767b3a05a8335491f962aab958a495a3db1 et passation sources natives R02 relues ; méthodes et contrat ports. Aucun SDK, flash, APK ou publication. Tests hôte numériques seulement.
