@@ -1,0 +1,6 @@
+# Zulu System — index de reprise Codex / Notion — 24 décembre 2026
+
+- Demande Flying Zulu : accès fiable et séparation des dossiers de reprise. [Index GitHub privé](https://github.com/FlyingZulu/Atelier-zulu/blob/942df0119b89023fbe715b902eefd4a7e3d30521/projets/INDEX-REPRISE-CODEX.md) avec sommaire Notion et six fiches distinctes (EAST, WEST, Bruit!Bruit! MK2, Garage commun, FM-1 et autres dépôts). Sommaire sous Registre Notion existant ; six pages et miroir EAST R02 actualisé, tous relus. Sources, statuts précis, P0 et recettes référencés.
+- R02 EAST ZIP disponible GitHub privé, identité octet par octet prouvée, droits GitHub du connecteur Codex vérifiés ; pas d'élargissement de visibilité. Notion miroir documentaire redondant, pas copie des binaires. Accès Notion depuis l'environnement Codex non testé. Archives autres que R02 EAST non retransférées, liens de provenance conservés. Inventaire des autres dépôts sans audit exhaustif de leurs moteurs.
+- Préserver priorités et contraintes par projet, aucune fusion, flash, SDK, code produit, geste, nouvelle preuve DSP ni essai Redmi/FM-1. Synchronisation automatique inchangée. Aucun accès public ajouté.
+- [Passation EAST R02](https://github.com/FlyingZulu/Registre/blob/f25bc86fd2317b74b4b8a1f5d5fdda74f0b0681f/interventions/2026-12-24-east-passation-github-r02.md).
