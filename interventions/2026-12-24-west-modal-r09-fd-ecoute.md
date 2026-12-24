@@ -1,0 +1,7 @@
+# WEST Modal R09 · décision d’écoute · 24 décembre 2026
+
+FlyingZulu préfère nettement FD. Retenir FD comme référence sonore du pincement interne uniquement. Cette décision actualise le statut de la [comparaison R09](https://github.com/FlyingZulu/Registre/commit/5beecd0f3ecbd041c62e26de58fafe2886924baf). Attaque B identique sur les 2 400 premières trames de chacune des quatre notes, puis adoucissement du Fold et amortissement différencié. Ne pas étendre aux autres timbres. Aucun geste physique ni APK validé, aucune autorisation générale d’assemblage.
+
+[WEST-R09-Pincee-FD.wav](https://chatgpt.com/library?file_id=libfile_fde3_f-941a07666be881918e66e2beeb389b11_49eb179c2df08191992effac39907316&account_id=personal) contient exactement les trames 403200 à 537599 du WAV WEST-R09-Pincee.wav, gain inchangé. SHA-256 dc5c04efd5cf5ff5be0549c739ae6c3cfae09278fdb4b7e955474cdcbc4b4a9f.
+
+Codex doit rejouer MIDI 55, 60, 67, 62 avec la copie FD/voice.c de WEST-Modal-R09-Garage.zip et comparer à proof/FD1.pcm, SHA-256 dd601edf204f3c26f9fa8d16d3bbcb77abde6ad87a7365324687fa54a59b82a9. État de voix 508 octets. Médiane émulée FD 36 199,5 ticks contre B 31 498. Vérifier la résonance sur Redmi puis la charge sur matériel avant promotion.
