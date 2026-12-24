@@ -1,0 +1,7 @@
+# EAST Character R01 — personnalité sonore, Garage isolé
+
+- **ID EAST-CHARACTER-R01-20261224** · Agent ChatGPT · début 2026-12-24T19:45:30+01:00 Europe/Paris · statut EN COURS.
+- Mandat Flying Zulu : « Ok go, prépare le banc dans le Garage pour affiner la personnalité sonore d'East. Fais-moi écouter les différentes variantes, conserve C Deep et les acquis. Pas de régression et consigne tout pour Codex. »
+- Cap : synthé semi-modulaire soustractif entre chaleur Moog et tempérament TB303, identité propre Zulu. C Deep maître, pas d'adoption avant écoute. Variantes indépendantes uniquement, notes isolées et balayages de mesure, sans FX ni création musicale. Maître Rendu R01 C (blobs attestés Deep R02) ; EAST 0183 historique, réel owner FM-1 complet non attesté. R02 préassemblage Codex déjà en cours, ne pas interférer.
+- Règles, fiche, méthodes Garage, passation, journal, santé, veille sonore 22/12 et complément 23/12, Rendu R01 / Deep R02, préassemblage R02 et décisions consultés. Aucun changement de BLOK produit, ports, API, gestes, SDK, firmware, APK, WEST ou Bribri. Branches isolées et pas de cumul. Hôte seulement si chaîne native authentique indisponible.
+- Candidats à explorer séparément : gain de mélange OSC en fonction du point de mélange ; réponse timbrale de l'accent existant ; drive/résonance dans le Ladder, sans toucher Paléo, HP/BP/Notch ou Chip. Tests protégés bit-exact et arrêt, niveaux, pics, métriques hôte, écoutes à niveau apparié. Clôture et liens à compléter.
