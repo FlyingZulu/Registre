@@ -1,0 +1,4 @@
+# EAST Character R04 — Corps, rondeur Ladder
+- Ouverture 24/12/2026 22:31 Europe/Paris · GO recherche/écoute Garage, NO-GO produit.
+- R03 9bd033f134e99e0b700f00e3dbdd4920666eac13 et nouvelle décision pilote relues, manifeste R03 exact. Le pilote précise : **Paléo porte le tempérament acide TB-303, dont le son lui plaît ; Ladder porte l'esprit Moog, rondeur, épaisseur**. C Deep maître exact. DUNE exclusivement WEST. Corps prioritaire, Nerf/Grain archivés.
+- Mandat : affiner le gain d'entrée du Ladder LP pour Corps, sans changement oscillateur de base, Paléo, modes, drive constructeur, commandes ni BLEP, aucun cumul. Comparer les intensités R03, qualifier la marche adjacente élevée de B3 (indice, pas preuve clic), expérimenter deux réglages de Corps plus sélectifs en registre et ouverture. Audition technique de prises sèches, test de protections et coût hôte, pas de qualification FM-1 ni intégration. Aucun geste APK validé par le OK directionnel.
