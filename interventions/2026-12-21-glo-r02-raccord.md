@@ -14,3 +14,6 @@ Nouveau souhait du pilote : choix tempo dès première boucle depuis GLOBAL, mé
 
 ## Précision pilote : accent et choix de sons du métronome
 GLOBAL > TEMPO regroupe les réglages BPM/métronome. Le pilote demande accentuation réglable des clacs et types de clics différents. Proposition accent premier temps indépendant du volume, accent OFF à fort et petit choix de timbres ; réglages exacts et sons à valider, repère visuel indépendant. [Consigne Looper R02 révisée et tests T11–T13](https://github.com/FlyingZulu/Atelier-zulu/blob/7a58ae083286953edcc5267b985e851d198239ea/garage/zulu-looper-r02/TEMPO-FINGER-DRUM-METRONOME.md). Aucun son, code produit, mapping, maquette ni APK modifiés ; tests natifs et Redmi en attente.
+
+## Validation pilote — 24 décembre
+Les quatre timbres WOOD, DIGITAL, SOFT, CLASSIC sont retenus ; métronome capable de battre avant PLAY sans démarrer les pistes. [Clôture Looper R02 et recette](https://github.com/FlyingZulu/Registre/blob/1c66ee787b70048bc439a0657abe7746cac65954/interventions/2026-12-24-zulu-looper-r02.md). Contrat T14 pré-PLAY, aucune implémentation réelle ni nouveau geste, owner et portée du routage à authentifier. GLO R01 graphique reste maître.
