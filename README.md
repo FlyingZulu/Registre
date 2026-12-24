@@ -8,6 +8,8 @@ Ce dépôt conserve le journal des interventions techniques, décisions, vérifi
 
 — Flying Zulu
 
+**Revue graphique fidèle, règle du 24 décembre 2026 :** montrer chaque retouche directement dans la conversation ou par un lien utilisable dans Brave, à partir du fichier ou du rendu exact. Pas de réinterprétation, modification, redessin ni génération d'image de substitution. [Décision et méthode](interventions/2026-12-24-regle-revue-graphique-fidele.md).
+
 ## Protocole de travail Zulu
 
 - [Méthodes Zulu · débrief et feu vert](https://github.com/FlyingZulu/Atelier-zulu/blob/main/methodes/README.md#2-débrief-pause-et-feu-vert)
