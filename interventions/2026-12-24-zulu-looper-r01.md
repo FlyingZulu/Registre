@@ -17,3 +17,6 @@ Ouverture sur feu vert explicite de Flying Zulu. Optimiser DSP/PCM/CPU2 en charg
 
 ## Précision pilote : accent et choix de sons du métronome
 GLOBAL > TEMPO regroupe les réglages BPM/métronome. Le pilote demande accentuation réglable des clacs et types de clics différents. Proposition accent premier temps indépendant du volume, accent OFF à fort et petit choix de timbres ; réglages exacts et sons à valider, repère visuel indépendant. [Consigne Looper R02 révisée et tests T11–T13](https://github.com/FlyingZulu/Atelier-zulu/blob/7a58ae083286953edcc5267b985e851d198239ea/garage/zulu-looper-r02/TEMPO-FINGER-DRUM-METRONOME.md). Aucun son, code produit, mapping, maquette ni APK modifiés ; tests natifs et Redmi en attente.
+
+## Relais R02 — 24 décembre
+[Clôture R02](https://github.com/FlyingZulu/Registre/blob/1c66ee787b70048bc439a0657abe7746cac65954/interventions/2026-12-24-zulu-looper-r02.md) : 4 lecteurs instrumentés et effectivement actifs, 64s strict terminé, 0 WARN, publication PCM scellé/ACK hôte qualifiée uniquement, trois variantes DSP refusées. Validation pilote quatre timbres et avant PLAY ; aucune modification produit.
