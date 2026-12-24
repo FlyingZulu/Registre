@@ -1,0 +1,3 @@
+# EAST/WEST — revue finale EAST et passage au préassemblage Codex R02 — 24 décembre 2026
+
+Ouverture — agent ChatGPT, décision de Flying Zulu : vérifier EAST, terminer le nécessaire et préparer sans attendre les gains facultatifs. Référence R01 commit f1e96fd8ddb08674b8ff9fe62992a217c69ea19e; miroir Notion R01 vérifié. Travail en parallèle WEST signalé par le pilote, ne modifier ni son staging ni sa branche. Deux phases supplémentaires 1337/240 et 2100/240 en strict 12 s sur chacun des témoins R01 non modifiés, cartographie des sources et préparation de recette bloquante. Aucun changement de produit, garde, gestes ni son; aucune fusion, flash ou SDK Android. Début 2026-12-24T10:51:35+01:00. Statut en cours.
