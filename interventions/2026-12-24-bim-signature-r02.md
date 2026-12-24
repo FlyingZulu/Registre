@@ -1,0 +1,3 @@
+# BIM! Signature R02 — intervention 24/12/2026
+
+Ouverture 2026-12-24T23:00:48+01:00. GO Flying Zulu : pics DSP, résonateurs physiques, caractère des frappes, charge simultanée et carnet Codex. Reprise R01 Atelier 22f6e1816a2077c193d23a7f62cde0143d653139 et Registre 6d833d8ab32c6dc289856c048bb0244fec7d93b0. A reste témoin ; O et D/F non validés, aucune promotion ni cumul produit. Passage MK2 audio Codex distinct, propriétaire BIM MK2 non établi ; Looper R01 et Ladder/DUNE en parallèle, pas de modification de ces pièces. Garage isolé, sans SDK/APK/flash/merge ni modification de gestes. Statut en cours.
