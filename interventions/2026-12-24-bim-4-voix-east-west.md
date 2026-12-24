@@ -1,0 +1,10 @@
+# BIM! — décision pilote EAST/WEST, quatre voix
+2026-12-24T23:38:50+01:00
+
+Flying Zulu : BIM! dans EAST/WEST a quatre voix. Cette précision ne concerne que EAST/WEST ; ne pas la généraliser à Bruit!Bruit! MK2 ni à un autre produit. Quatre voix nominales, aucun objectif huit voix ni augmentation de polyphonie. Le donneur historique huit pads reste un diagnostic, non une exigence produit. Conserver les commandes, les sons et les gestes déjà validés. [Addendum Codex R03](https://github.com/FlyingZulu/Atelier-zulu/blob/f58c56a919d981b6b15a7ed6a8c657889eb8f038/garage/bim-signature-r03/CODEX.md).
+
+
+## Rectification pilote — 2026-12-24T23:38:50+01:00 · périmètre EAST/WEST
+Flying Zulu précise : BIM! dans le contexte EAST/WEST possède **quatre voix**, pas huit. C'est la référence de dimensionnement et la seule polyphonie nominale à qualifier pour EAST/WEST. Les essais huit pads/voix historiques R03 sont des diagnostics de surcharge du donneur, pas une exigence ni un motif de refus de BIM! EAST/WEST ; ne pas chercher à ajouter huit voix. Ne pas extrapoler cette décision à Bruit!Bruit! MK2 ou à un autre produit. Le ZIP R03 et ses preuves historiques restent immuables. Relire le propriétaire réel des quatre voix et leurs ports avant de déduire le nombre de banques PLUK : si quatre voix assignables PLUK simultanément, préserver quatre banques complètes, pas seulement les deux du donneur fixe. 
+Relecture des seules observations quatre voix R03 (24 configurations × 6 blocs) : RA 144/144 dépassements ; RZ 72/144 ; RZF 63/144 (81/144 tiennent, 11/24 configurations sans dépassement, pire réserve −199,417 µs). À 48k/64 FX+LFO et trafic synthétique, RZF moyenne 1396,083 µs, max 1429,375 µs, réserve min −96,042 µs. Donc **NO-GO temps réel encore au bon périmètre**, pas de conclusion produit issue des huit voix. R04 : quatre voix uniquement, priorité réserve et pics sous charge réelle EAST/WEST, zéro régression. Aucun changement de geste, commande, son, ABI ou APK ; validation pilote de la spécification de polyphonie, pas un essai appareil.
+
