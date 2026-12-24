@@ -1,0 +1,9 @@
+# WEST R05 · dossier de reprise Codex du 24 décembre 2026
+
+[Reprise et autorisations](https://github.com/FlyingZulu/Atelier-zulu/blob/dc4cf42d42878370ddf2fb1465563dfa188e4caa/garage/west-preassemblage-r05/REPRISE-CODEX-WEST-R05.md) · [ZIP privé](https://github.com/FlyingZulu/Atelier-zulu/blob/dc4cf42d42878370ddf2fb1465563dfa188e4caa/garage/west-preassemblage-r05/WEST-Preassemblage-R05-Codex.zip) · [Prompt](https://github.com/FlyingZulu/Atelier-zulu/blob/dc4cf42d42878370ddf2fb1465563dfa188e4caa/garage/west-preassemblage-r05/PROMPT-CODEX.md) · [Bilan](https://github.com/FlyingZulu/Atelier-zulu/blob/dc4cf42d42878370ddf2fb1465563dfa188e4caa/garage/west-preassemblage-r05/BILAN.md)
+
+Branche privée codex/west-preassemblage-r05. Archive de 5 386 526 octets, SHA-256 a41b5bc5332a33ee0e1510e41863aed256fc1b2c9742f80c24995386b7c3ba64. Relue depuis GitHub et comparée octet par octet. Contrôle depuis une extraction neuve réussi.
+
+R04 et R13 restent des bancs séparés. Rendu sec et Ring conformes, FD préservée. Relecture des 22 essais R13 et nouvelle série stricte à 180 ms sur trois phases. Deux sessions de 64 secondes émulées à 900/240 et 1613/240, chacune avec 10 240 blocs, zéro WARN, réserve minimale de 3 072 trames, 10 Mio de REC vidangés en mémoire et 2 621 440 trames converties conformes. Pic de 3,80 ms sur 5,80 ms. Le stockage physique et le vrai wet vers REC restent à qualifier.
+
+Préassemblage isolé recommandé. Ne pas substituer directement les deux structures de voix. Prouver la source exacte, les ports et les ACK. Conserver l’exclusion du candidat de stockage en régression. Aucun droit modifié, aucun produit modifié, aucune APK, aucun geste utilisateur homologué, aucun flash. Sur Redmi, reprendre la grille après identification d’une APK.
