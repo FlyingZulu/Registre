@@ -1998,3 +1998,6 @@ GO recherche Garage / **NO-GO produit**. Pilote conserve le Ladder actuel, Corps
 
 ## 2026-12-25 — BimBam Fac Smash R02 · réglages
 [Garage](https://github.com/FlyingZulu/Atelier-zulu/tree/cb86f6c55d49d97910d6b9c3404da4b773af9841/garage/bim-bam-smash-r02) · [Registre](https://github.com/FlyingZulu/Registre/blob/0c4b0d7f8d3c3396d157bba9d5955cccc77e2500/interventions/2026-12-25-bimbam-smash-r02-reglages-freeze-transversal.md) · [FREEZE transversal](https://github.com/FlyingZulu/Atelier-zulu/blob/cb86f6c55d49d97910d6b9c3404da4b773af9841/projets/BIMBAM-PREFLIGHT-PCM-LOOP-FREEZE.md). 5053303 contrôles ×2, 147466 Pi32v2 0 erreur/0 starved sonde muette, 48B/section. RATIO/ATTACK/RELEASE/MIX, legacy à coefficients identiques, 1 WAV livré; ratios intermédiaires candidats. FREEZE BimBam/Bribri MK2/EAST/WEST souhaité, pas testé. Aucun produit modifié.
+
+## 2026-12-25 — BimBam STRETCH/GRAIN
+[Préflight](https://github.com/FlyingZulu/Atelier-zulu/blob/c343a1ad3a8193f7726613338363de2afc305831/projets/BIMBAM-PREFLIGHT-PCM-LOOP-FREEZE.md) · [Registre](https://github.com/FlyingZulu/Registre/blob/609e20df8cd339450e532cb9a9273fcf615dc1f4/interventions/2026-12-25-bimbam-stretch-grain-preflight.md). Étirement PCM indépendant de hauteur, textures, reprendre Grain R04, position/pitch indépendants mais stretch non prouvé ; tests après 4+4 ou isolés, aucun produit modifié.
