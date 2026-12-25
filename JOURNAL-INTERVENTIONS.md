@@ -1938,3 +1938,7 @@ GO recherche Garage / **NO-GO produit**. Pilote conserve le Ladder actuel, Corps
 
 ## 2026-12-25 — Turbo PCM bonus autonome et HYB
 [Orientation pilote / Codex](https://github.com/FlyingZulu/Atelier-zulu/blob/2402e0e78d8e67002c637be0228213dbf96b3e46/garage/bim-bam-r03/DECISION-TURBO-PCM-BONUS.md). Quatre voix BIM plus quatre voix principales BAM (Kick/Snare/Hats/CANIF) préservées. Turbo PCM bloc autonome facultatif, PCM léger ou granulaire à qualifier, source HYB tap ou état indépendant compté. 4+4+bonus seulement après validation des ressources ; 0,7 ms marge brute proxy R03, aucun coût Turbo PCM natif ni propriétaires complets prouvés. Pas de changement produit.
+
+
+## 2026-12-25 — Décision révisée BAM : PCM et samples
+[Orientation pilote / Codex](https://github.com/FlyingZulu/Atelier-zulu/blob/21228de8701dfc84a153da358c7e339742086185/garage/bim-bam-r03/DECISION-BAM-PCM-20261225.md). CANIF conservé dans Bruit!Bruit! MK2 : affectation précédente BAM quatrième voie supersédée. BAM quatre familles Kick/Snare/Hats/Bass numérique légère ; Turbo PCM import de samples, granularité, bonus autonome et HYB selon ressources. BIM analogique quatre voix intact. Pas de nouveau son, owner ni résultat natif présumé, aucun produit modifié.
