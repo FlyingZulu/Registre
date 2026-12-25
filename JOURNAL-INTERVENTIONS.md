@@ -1930,3 +1930,7 @@ GO recherche Garage / **NO-GO produit**. Pilote conserve le Ladder actuel, Corps
 
 ## 2026-12-25 — BIM/BAM R03 · endurance collectée
 [Intervention](https://github.com/FlyingZulu/Registre/blob/bb60a70bcbc4b156bd78ea6391101ef4f55ae870/interventions/2026-12-25-bim-bam-r03-endurance.md) · [ZIP final/CODEX](https://github.com/FlyingZulu/Atelier-zulu/tree/194cc6b9096beef4afba1153a1945a04d349b650/garage/bim-bam-r03). 11030 blocs 4+4 en ~64s, pic 5,077 ms, 0 starved, 0 refus, 0 écart préfixe 512, **1 late SDK total V2**. V3 ready zéro late sur 2 × 512, encore à qualifier en endurance. R04 : ready, vrais ports/owners et autres charges. GO recherche, NO-GO produit, pas de régression présumée ni changement moteur.
+
+
+## 2026-12-25 — Décision BAM : CANIF quatrième voie
+[Pilotage Codex](https://github.com/FlyingZulu/Atelier-zulu/blob/d30e96bc101715b852129660703ba7fc588aa4ca/garage/bim-bam-r03/DECISION-BAM-4-CANIF.md). Pilote valide Kick/Snare/Hats/CANIF (basse), quatre voies BAM, quatre BIM intactes. Turbo PCM ressource interne aux slots, aucune cinquième voie. R04 : remplacer le proxy de quatrième voie par l'owner CANIF authentifié à qualifier, pas d'empilement DSP ni de changement moteur produit.
