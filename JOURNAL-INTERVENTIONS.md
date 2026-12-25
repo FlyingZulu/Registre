@@ -1934,3 +1934,7 @@ GO recherche Garage / **NO-GO produit**. Pilote conserve le Ladder actuel, Corps
 
 ## 2026-12-25 — Décision BAM : CANIF quatrième voie
 [Pilotage Codex](https://github.com/FlyingZulu/Atelier-zulu/blob/d30e96bc101715b852129660703ba7fc588aa4ca/garage/bim-bam-r03/DECISION-BAM-4-CANIF.md). Pilote valide Kick/Snare/Hats/CANIF (basse), quatre voies BAM, quatre BIM intactes. Turbo PCM ressource interne aux slots, aucune cinquième voie. R04 : remplacer le proxy de quatrième voie par l'owner CANIF authentifié à qualifier, pas d'empilement DSP ni de changement moteur produit.
+
+
+## 2026-12-25 — Turbo PCM bonus autonome et HYB
+[Orientation pilote / Codex](https://github.com/FlyingZulu/Atelier-zulu/blob/2402e0e78d8e67002c637be0228213dbf96b3e46/garage/bim-bam-r03/DECISION-TURBO-PCM-BONUS.md). Quatre voix BIM plus quatre voix principales BAM (Kick/Snare/Hats/CANIF) préservées. Turbo PCM bloc autonome facultatif, PCM léger ou granulaire à qualifier, source HYB tap ou état indépendant compté. 4+4+bonus seulement après validation des ressources ; 0,7 ms marge brute proxy R03, aucun coût Turbo PCM natif ni propriétaires complets prouvés. Pas de changement produit.
