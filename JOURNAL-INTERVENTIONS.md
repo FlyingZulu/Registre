@@ -2010,3 +2010,6 @@ GO recherche Garage / **NO-GO produit**. Pilote conserve le Ladder actuel, Corps
 
 ## 2026-12-25 — BimBam R18 endurance / STOP
 [Garage](https://github.com/FlyingZulu/Atelier-zulu/tree/cb464e972454fe31061abb3961ecc7042697c286/garage/bim-bam-r18-endurance) · [Registre](https://github.com/FlyingZulu/Registre/blob/cb53b8f1b4b93ad7f332c3df53ca04e26b0d8af3/interventions/2026-12-25-bimbam-r18-strict64-stop.md). R17 exact, 11030 blocs strict64 4+4 aucun fail/late/starved, 512 hashes deux lanes et mix exactes, 4752us pic et marge9264 ticks. STOP/reprise fixture 768 blocs zéro erreur, BAM silence 32 frames, K tails résidu .00292559FS puis 4+4 réactivées, 4833us pic. Vrais owners, REC/PCM/FX/LCD et réserves non prouvés. Aucun produit modifié.
+
+## 2026-12-25 — STRETCH R02 · garde cadence et fin naturelle
+[Préflight](https://github.com/FlyingZulu/Atelier-zulu/blob/675d053f5f10d3a990a209e935672b2bb79acfd9/projets/BIMBAM-PREFLIGHT-PCM-LOOP-FREEZE.md) · [Registre](https://github.com/FlyingZulu/Registre/blob/4a5fc8a50e10b615a75f32a9f86f0d4a52260239/interventions/2026-12-25-bimbam-stretch-r02-garde-horloge.md). R01 native 16384/48000 frames puis STOP ; vérifier 2×/4× durée/pitch à 48k et 24MHz/544 jusqu'à fin, −146 cents naïf est contre-témoin numérique. ECO 2/4 grains à2048 avant réduire fenêtre. Aucun nouveau test ni produit modifié.
