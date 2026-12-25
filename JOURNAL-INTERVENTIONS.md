@@ -2007,3 +2007,6 @@ GO recherche Garage / **NO-GO produit**. Pilote conserve le Ladder actuel, Corps
 
 ## 2026-12-25 — BimBam STRETCH/GRAIN R01
 [Garage](https://github.com/FlyingZulu/Atelier-zulu/tree/a708119be9566e0dd9a68a6785d659bd7eaa03e4/garage/bim-bam-pcm-stretch-r01) · [Registre](https://github.com/FlyingZulu/Registre/blob/71904f82e714e76d3840597b7560f2d571a189e9/interventions/2026-12-25-bimbam-stretch-r01-phase.md). Exact Grain R04, 9096616 contrôles ×2, 81937 Pi32v2 erreurs0/0 starved. Aligné 2×/4× basse 32.7869/32.7670Hz vs plan32.75759, scan non aligné pitch dérive, compression .5× à revoir. 152B, coût .91ms > marge4+4, pas admission native, 2 WAV, aucun produit modifié.
+
+## 2026-12-25 — BimBam R18 endurance / STOP
+[Garage](https://github.com/FlyingZulu/Atelier-zulu/tree/cb464e972454fe31061abb3961ecc7042697c286/garage/bim-bam-r18-endurance) · [Registre](https://github.com/FlyingZulu/Registre/blob/cb53b8f1b4b93ad7f332c3df53ca04e26b0d8af3/interventions/2026-12-25-bimbam-r18-strict64-stop.md). R17 exact, 11030 blocs strict64 4+4 aucun fail/late/starved, 512 hashes deux lanes et mix exactes, 4752us pic et marge9264 ticks. STOP/reprise fixture 768 blocs zéro erreur, BAM silence 32 frames, K tails résidu .00292559FS puis 4+4 réactivées, 4833us pic. Vrais owners, REC/PCM/FX/LCD et réserves non prouvés. Aucun produit modifié.
