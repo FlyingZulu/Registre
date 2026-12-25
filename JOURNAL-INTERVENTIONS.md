@@ -1926,3 +1926,7 @@ GO recherche Garage / **NO-GO produit**. Pilote conserve le Ladder actuel, Corps
 
 ## 2026-12-25 — BIM/BAM R03 · phase courte
 [Intervention](https://github.com/FlyingZulu/Registre/blob/4c278e6469c50e1ba17f408ad5402f511f214332/interventions/2026-12-25-bim-bam-r03-phase-courte.md) · [Garage privé/ZIP/CODEX](https://github.com/FlyingZulu/Atelier-zulu/tree/31d3abdee5043f03b1ec41c25a9b29302a7900b2/garage/bim-bam-r03). CPU2 démarrait au premier boot R02, second boot refusé par bootguard ; vrai callback 4+4 ready dans deux sens 512 blocs chacun, 0 hash diff, 0 late/0 starved, 4,930/5,094ms pic. Donneurs Canif filtre historique parité, coût ~1ms seul, pas de propriétaire musical Canif/Turbo. 64s en cours, aucun produit/SDK/flash ni gain réel validé.
+
+
+## 2026-12-25 — BIM/BAM R03 · endurance collectée
+[Intervention](https://github.com/FlyingZulu/Registre/blob/bb60a70bcbc4b156bd78ea6391101ef4f55ae870/interventions/2026-12-25-bim-bam-r03-endurance.md) · [ZIP final/CODEX](https://github.com/FlyingZulu/Atelier-zulu/tree/194cc6b9096beef4afba1153a1945a04d349b650/garage/bim-bam-r03). 11030 blocs 4+4 en ~64s, pic 5,077 ms, 0 starved, 0 refus, 0 écart préfixe 512, **1 late SDK total V2**. V3 ready zéro late sur 2 × 512, encore à qualifier en endurance. R04 : ready, vrais ports/owners et autres charges. GO recherche, NO-GO produit, pas de régression présumée ni changement moteur.
