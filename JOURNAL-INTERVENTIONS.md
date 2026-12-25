@@ -1989,3 +1989,6 @@ GO recherche Garage / **NO-GO produit**. Pilote conserve le Ladder actuel, Corps
 
 ## 2026-12-25 — BimBam · filtres communs (préflight)
 [Conception](https://github.com/FlyingZulu/Atelier-zulu/blob/a8e73aab203fea175ca4d050af1292eaaa1cf769/projets/BIMBAM-PREFLIGHT-FILTRES-COMMUNS.md) · [Registre](https://github.com/FlyingZulu/Registre/blob/e192368a0166e4b285a337d9d211978df42290e8/interventions/2026-12-25-bimbam-filtres-communs-preflight.md). Ladder/Paléo/DUNE mutualisés BIM/BAM, chaînage WEST, états séparés. Qualification ultérieure des deux inserts par bus, OFF exact, budget 4+4, réserve WEST R06 non rétablie. Aucun raccord ni test nouveau.
+
+## 2026-12-25 — BimBam R16 · basse FM/CHIP et quatre voix
+[Garage](https://github.com/FlyingZulu/Atelier-zulu/tree/5232bc7222fec13429a88d1f208888786dc60dd6/garage/bim-bam-r16) · [Registre](https://github.com/FlyingZulu/Registre/blob/041599142534ca2486e9f60ecb55d7f1263b6a0b/interventions/2026-12-25-bimbam-r16-bass-quatre-voies.md). R15 intact, BLOK K FM/8BIT, un slot, note-off/tune/retrigger/STOP. 8116362 assertions ×2, quatre WAV livrés et appréciés ; 83109 Pi32v2 zéro erreur/0 starved, 424 B quatre voix et LUT1032, pics quatre FM 31412 / CHIP 22490 ticks par 256. Sonde muette isolée, pas de 4+4 ou validation physique. Filtres communs et R12 durabilité restent ouverts.
