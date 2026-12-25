@@ -1,0 +1,4 @@
+# 25/12/2026 — BIM/BAM R03 endurance collectée
+[ZIP final / CODEX / preuves](https://github.com/FlyingZulu/Atelier-zulu/tree/194cc6b9096beef4afba1153a1945a04d349b650/garage/bim-bam-r03). SHA256 ffce0f71100f879fc051c39b59f8c95270b93d53b252bfa245b606e5dda6b298. 
+- 11030/11030 blocs 4+4 sur ~64 s cadencées I2S, strict 240 MHz, BIM CPU2 / proxy CPU0, V2 démarrage immédiat. 0 écart de hash sur préfixe 512, 0 refus/gave-up/bad/invalides, quatre voix par main maintenues, 0 dépassement chronométré budget, pic 5,077 ms, stack worker 1028 B. Boot unique, failed=0/pending=0. 0 starved emu, **1 late SDK total** ; pas de zéro WARN endurance annoncé. 
+- V3 ARM_UI 512 dans chaque sens : 0 late/0 starved et hashes/états identiques. La v3 ready n'a pas encore été testée sur 64s. R04 endurance ready et vraie charge/owners, PCM/REC/FX/Looper. Pas de nouveau son, SDK ni firmware produit modifié ; aucun gain natif physique. Canif/Turbo non prouvés en propriétaires musicaux.
