@@ -1922,3 +1922,7 @@ GO recherche Garage / **NO-GO produit**. Pilote conserve le Ladder actuel, Corps
 
 ## 2026-12-25 — HYB local EAST/WEST R01
 [Intervention](https://github.com/FlyingZulu/Registre/blob/15601152264c52f69618f00f5dd0398db123910d/interventions/2026-12-25-hyb-local-east-west-r01.md) · [Garage privé/ZIP/CODEX](https://github.com/FlyingZulu/Atelier-zulu/tree/7804ac8ebb8d3d22654bb391aff93ce908791285/garage/hyb-local-east-west-r01). Deux contrats compilés séparément ; 30 294 assertions PASS, pic routeur quatre locales 4,167 µs en strict, rack 84 B, objet ~1 Kio. Préserver quatre voix, K et personnalité, BIM/BAM reprend certaines briques. Économies conditionnelles, propriétaires finaux et charge réelle à qualifier. Aucun moteur produit modifié, aucun gain DSP/RAM produit ni validation physique.
+
+
+## 2026-12-25 — BIM/BAM R03 · phase courte
+[Intervention](https://github.com/FlyingZulu/Registre/blob/4c278e6469c50e1ba17f408ad5402f511f214332/interventions/2026-12-25-bim-bam-r03-phase-courte.md) · [Garage privé/ZIP/CODEX](https://github.com/FlyingZulu/Atelier-zulu/tree/31d3abdee5043f03b1ec41c25a9b29302a7900b2/garage/bim-bam-r03). CPU2 démarrait au premier boot R02, second boot refusé par bootguard ; vrai callback 4+4 ready dans deux sens 512 blocs chacun, 0 hash diff, 0 late/0 starved, 4,930/5,094ms pic. Donneurs Canif filtre historique parité, coût ~1ms seul, pas de propriétaire musical Canif/Turbo. 64s en cours, aucun produit/SDK/flash ni gain réel validé.
