@@ -9,3 +9,5 @@
 - Codex : préciser propriétaire, appelant, build ELF, quatre identifiants, cadences, buffers/ports dry-wet/REC et ACK CPU2 séparément. Si introuvable demander le commit/bundle authentique au pilote. Rejouer charge utile complète, fautes, 900/1337/2100 ×180/240 et endurance, tous sous-pics, RAM/stockage/IRQ. A modifie l'ordre de refus W avant REC sur faute de préparation donc ne pas porter tel quel. FM-1 physique non essayé, Redmi API29 non essayé, aucune APK, aucun flash, aucun nouveau geste. Notion miroir.
 
 - [Looper R05 passation et plan R06](https://github.com/FlyingZulu/Registre/commit/b75df9dd3dc7e20c7e2fc8db53ab4fb6633b53c1) clôturée pendant R08 : garder R02, ne cumuler aucun candidat.
+
+- [Miroir Notion vérifié](https://app.notion.com/p/441b14594f0381f09221de0ec539c21a?pvs=204), lien Garage et Registre présents.
