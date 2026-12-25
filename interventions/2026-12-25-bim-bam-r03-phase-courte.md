@@ -1,0 +1,6 @@
+# 25/12/2026 — BIM/BAM R03, phase courte vérifiée
+[Garage privé, sources et ZIP](https://github.com/FlyingZulu/Atelier-zulu/tree/31d3abdee5043f03b1ec41c25a9b29302a7900b2/garage/bim-bam-r03). SHA256 phase courte 476cb72414147b35b67a55042f5900e785e55fcd3dd6564fc86497a92f07b26b. 
+- R02 long512 : contre-épreuve 7 s montre premier boot encore dans app_init, CPU2 on, 96 jobs courts réussis ; dump 20 s boots=2 failed=1 et fm1_ms=12000. Refus du 2e démarrage expliqué par bootguard, watchdog probable. Ne pas assouplir de garde.
+- Deux contextes K 4+4 proxy en vrai app_render du SDK coop strict, état final et 512 hashes/main identiques à oracle pour les deux sens prêts après premier écran. Pics entiers 4,930/5,094 ms, 0 WARN SDK/late, 0 starved emu, 0 refus, pile worker 1028 B. V1 et V2 refus temporels documentés.
+- Canif : deux donneurs historiques authentifiés, 423968 assertions hôte, 131072 valeurs finies port strict filtre seul, hashes identiques par plateforme. Un filtre ~1 ms, quatre ~4 ms isolés, à substituer/qualifier, pas empiler. Turbo PCM : historique WestPcm quatre familles, aucun fichier PCM généré ni moteur réel attesté.
+- Endurance 64 s lancée, résultat en attente. Aucun son, firmware, SDK, produit, flash ou propriétaire final modifié/validé. Pas de preuve de réduction DSP sous charge réelle FX/Looper/REC. GO recherche, NO-GO produit.
