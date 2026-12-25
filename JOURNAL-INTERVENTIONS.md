@@ -1906,3 +1906,7 @@ GO recherche Garage / **NO-GO produit**. Pilote conserve le Ladder actuel, Corps
 
 ## 2026-12-25 — EAST/WEST · continuation Codex et nouveautés
 [Intervention](https://github.com/FlyingZulu/Registre/blob/dc8a5aa9ebd03e1db26175eabb946ea23d101d8a/interventions/2026-12-25-east-west-continuation-codex-nouveautes.md) · [Feuille de route versionnée](https://github.com/FlyingZulu/Atelier-zulu/blob/e6e40f27a047b12df80878719769cba3b346bf05/projets/REPRISE-CODEX-EAST-WEST-CONTINUATION-20261225.md). **Documentation seulement :** parcours EAST/WEST audio isolés, propriétaires à établir à l’assemblage, passations et ZIP, BIM R09/R10, Looper R06, nouvelles recettes Vigie proposées/non exécutées, gates et repli. Aucun cumul, moteur, SDK, APK, flash ni nouvelle validation. Index GitHub/Notion vérifiés.
+
+
+## 2026-12-25 — BIM! autonome R01 · 4/6/8 voix et piste BIM & BAM
+[Intervention](https://github.com/FlyingZulu/Registre/blob/df0f9c2ff836422ec3935692c5bddc74e1f9d574/interventions/2026-12-25-bim-autonome-r01-bim-bam.md) · [Garage privé/ZIP/CODEX](https://github.com/FlyingZulu/Atelier-zulu/tree/46eed1ec28e27344dfd1f8327d20a8c6c9d0d4a1/garage/bim-autonome-r01). 1728 blocs stricts, hashes K/I identiques, I 4/6/8 pics edge 4,773/6,445/7,894 ms (deadline 5,803). **NO-GO six/huit owner unique** ; BIM/BAM deux mains proposé par pilote, 4+2/4+4 et partage CPU à éprouver, Canif propriétaire non prouvé. Aucune modification produit/EAST/WEST/MK2, APK/flash ou validation physique.
