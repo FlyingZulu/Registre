@@ -2156,3 +2156,5 @@ Le pilote demande explicitement toutes les fonctions communes EAST/WEST/Bribri i
 [Intervention](./interventions/2026-12-26-bimbam-r40-p2-gated.md)
 
 - 26/12/2026 — [BimBam R41 P3 Finger Drum / GATED](interventions/2026-12-26-bimbam-r41-p3-fingerdrum.md) : capture et relecture réelle 4+4 sur master unique, strict 0 WARN, écart OFF 1 LSB à isoler.
+
+- 26/12/2026 — [BimBam R42 P4 Turbo PCM](interventions/2026-12-26-bimbam-r42-p4-turbopcm.md) : deux PCM réels, SHOT/CYCLIC/HYB, 64s strict zéro WARN/xrun. Capture refus hérité reproduit, correction avant admission.
