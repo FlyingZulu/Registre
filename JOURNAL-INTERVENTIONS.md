@@ -2100,3 +2100,8 @@ Pilote constate crépitement, A/B R31 exact montre GLITCH historique .08 (floor 
 
 ## 26/12 11:29 — BimBam LOUD (décision pilote)
 [Préflight contrôles LOUD R34](https://github.com/FlyingZulu/Atelier-zulu/blob/2a87d0687af03a2d2af7d84aa8f2dac0d7c1ddc8/projets/BIMBAM-LOUD-CONTROLES-R34.md) : macro LOUD 0–100, sec exact à zéro, réglages indépendants ratio/attack/release/mix, protection niveau et transitions ; pas de second compresseur ni modification de BIM. À qualifier dans R34 avant admission, puis réutilisable dans Zulu après validation indépendante. Aucun résultat produit ou matériel supposé.
+
+## 26/12 — R34A contrôle LOUD (Garage hôte)
+[Sources, résultats, passation](https://github.com/FlyingZulu/Atelier-zulu/tree/aea332463138656a85ce0d6d86a9e41d90fad115/garage/bim-bam-r34a-loud-controls), ZIP SHA256 3042f10025732af7cd92260589ef4c874f306bcd843760c7916cf4b5c56c4bd3 (50 pins). R33 saut MIX 0→epsilon .75→.703125 prouvé. Nouveau contrôle LOUD progressif et PUNCH/SMASH, wet-only clip + mix convexe, état148B (+88B), descriptor28B, 17 504 208 checks O2/SAN chacun×2 plafonds, chemin immobile 16 793 600 checks bit exact chacun×2. Hôte médiane OFF -28.58%, ON -3.1%, non cible. Signature 120 complète traitée comme bus externe test (pas vrai BAM). .65 refusé: +1.4dBTP, .45 candidat PUNCH -13.9 LUFS / -0.7dBTP contre sec -15.3/-0.1, SMASH -14.9/-1.0; transitoires encore atténués, pas de garantie vrai pic. OFF bit exact. R34B poursuivre SDK strict isolation BAM, vraie comparaison 4vs4 même cœur et coût des rampes ; aucun produit/SDK/flash ni BIM modifié, aucun cumul. Phase hôte uniquement.
+
+[Intervention](./interventions/2026-12-26-bimbam-r34a-loud-controls.md)
