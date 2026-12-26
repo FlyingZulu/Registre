@@ -2158,3 +2158,7 @@ Le pilote demande explicitement toutes les fonctions communes EAST/WEST/Bribri i
 - 26/12/2026 — [BimBam R41 P3 Finger Drum / GATED](interventions/2026-12-26-bimbam-r41-p3-fingerdrum.md) : capture et relecture réelle 4+4 sur master unique, strict 0 WARN, écart OFF 1 LSB à isoler.
 
 - 26/12/2026 — [BimBam R42 P4 Turbo PCM](interventions/2026-12-26-bimbam-r42-p4-turbopcm.md) : deux PCM réels, SHOT/CYCLIC/HYB, 64s strict zéro WARN/xrun. Capture refus hérité reproduit, correction avant admission.
+
+
+### R42 — APK P4 réellement compilée
+CI privée run 51963208521 / job 160660969838, [résultat APK](https://github.com/FlyingZulu/Atelier-zulu/tree/c00db163fdfef5fd04bbd0c6fb9e89cb8be898d7/garage/bim-bam-r42-apk-result) : succès complet build et push fast-forward, ZIP 122 pins vérifié, Java17 Gradle8.7/AGP8.5.2 SDK34 préinstallés, pas SDK installé. APK 255900 B, SHA256 84cefa0d719dea932d86c828844abac854d684d2e24babb61606939511c6c5e4, ZIP vérifié et deux libs ARM64/ARMv7a, aapt min29 target34 label BimBam P4 (test), versionCode4, ID com.flyingzulu.bimbam.preview.p4 (side-by-side P0), apksigner v2 valide cert SHA256 5bf5d7ce8ce4920a6a5cc9d9d3faf47e6800036096717720a5f4525f56ac88ef différent P0, **pas d'écrasement/désinstallation**. Library libfile_fde3_f-c2618b335abc8191baf0dab68e5ef9ad_49eb179c2df08191992effac39907316 livrée, aucun test installation/son physique Redmi supposé. Le cas limite capture connu reste à corriger avant final.
