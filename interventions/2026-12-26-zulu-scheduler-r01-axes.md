@@ -1,3 +1,5 @@
 # Scheduler R01 — cinq axes EAST / WEST
 
 2026-12-26T23:52:46+01:00 · ChatGPT/Codex · demande pilote de comparaisons A–E sur charge réelle, son intact. Base Registre main 88c8ddde9d146be0afdeb4652ba280793483a598, Atelier-zulu garage/zulu-scheduler-r01 1cb20f7ccea75587e97f6dc243688176c1d04831. Relu R01 clôturé (modèle fictif), R02 refusé, règles, journal et passations. Recherche des témoins, SDK et propriétaires. Extension isolée, sans cumul, sans modification produit ni blocage de l’assemblage. En cours.
+
+23:59 CET · Restauration R12/R22/R44 avec contrôles SHA, compilation Pi32v2, deux témoins OFF strict 900/240 12s identiques aux compteurs archivés. Charge DSP des témoins du préassemblage R02, stockage et entrées simulés, sans FM-1 physique. Cinq variantes indépendantes, 12 builds propres, JIT instrumenté 1792 blocs et contrôle strict supplémentaire en cours. Tests SRC hôte 8 × 12 288 PASS. Scripts dans [l’extension du banc](https://github.com/FlyingZulu/Atelier-zulu/tree/garage/zulu-scheduler-r01-east-west/garage/zulu-scheduler-r01/east-west). Aucune intervention sur le chantier parallèle BIM BAM.
