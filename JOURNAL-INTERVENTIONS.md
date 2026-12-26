@@ -2178,3 +2178,7 @@ La session Codex EAST vient de valider Alpha5.1+Tremolo et MIDI/LFO, branche loc
 Préflight R45 : [CI privée donneur m-card exact](https://github.com/FlyingZulu/Atelier-zulu/tree/93e5e03d9d8fd5534762822689817b4d64c496cb/garage/bim-bam-r45-card-ci), run 51967946517, compilation Rust/C existante, pin fm1-emu + modèle exact, résultat en attente. Aucun SDK installé/produit modifié, ne pas pousser sur bimbam pendant CI avant résultat fast-forward.
 
 - 26/12/2026 — [BimBam R45 P7 D32 REC/LOOP média](interventions/2026-12-26-bimbam-r45-p7-card-loop-rec.md) : vraie carte émulée, REC/reload exact, quatre barrières durables testées, 64s strict blackout 240ms sans WARN, atelier cumulatif distinct.
+
+
+### 26 décembre · BimBam P8 R46 — LOUD BAM réellement raccordé
+[Atelier cumulatif](https://github.com/FlyingZulu/Atelier-zulu/tree/ac48089d60654fa497fbd7a1b7a493a5448e3fc0/assemblage/bimbam) · [sources/preuves Garage](https://github.com/FlyingZulu/Atelier-zulu/tree/ac48089d60654fa497fbd7a1b7a493a5448e3fc0/garage/bim-bam-r46-p8-loud-bam). R34B réutilisé avant PCM/mix/REC, K1 six positions, OFF par défaut. 17s strict 2862 callbacks/9 publications, pic LOUD4795 ticks; 12s carte avec interruption 240ms 1999 callbacks, pic112252/marge11012, réserves REC15616 lecteur4096, 70588 frames hash identique, 0 WARN/xrun/CRC. +352 B RAM, +2124 B flash, pool stable. P8 émulateur seulement, P6 APK dernière compilation. Réglages individuels et autres BLOK non intégrés; poursuivre assemblage, pas de régression ni flash.
