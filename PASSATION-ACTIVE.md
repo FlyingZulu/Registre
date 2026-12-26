@@ -2,6 +2,9 @@
 
 Statut : consolidation documentaire autorisée, aucun changement de code ni nouvelle APK. Cette fiche indexe les décisions existantes ; elle ne remplace pas une validation de Flying Zulu. Relire les nouvelles entrées du journal avant toute reprise.
 
+## 26 décembre 2026 — séparation laboratoire / assemblage
+Décision de Flying Zulu : les recherches et BLOK validés au Garage constituent les ressources à assembler. La phase d'assemblage doit réutiliser ces références, suivre les ports et protocoles établis, compiler et livrer des instruments testables ; le retour au laboratoire est réservé à une anomalie d'intégration démontrée. Les recettes de liaison et de non-régression restent obligatoires. [Règle canonique du Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/main/methodes/README.md#séparation-obligatoire--laboratoire-et-assemblage-26-décembre-2026). S'applique à tous les projets Zulu, notamment aux missions EAST/WEST jusqu'au firmware et émulateur prêts pour tests finaux, sans autorisation de flash ni de fusion stable. Aucun changement audio ou graphique.
+
 ## Bruit!Bruit!
 
 [Passation du projet](https://github.com/FlyingZulu/Bruit-Bruit-/blob/main/PASSATION-ACTIVE.md) · [Journal du projet](https://github.com/FlyingZulu/Bruit-Bruit-/blob/main/JOURNAL-INTERVENTIONS.md) · [Grille des gestes](https://github.com/FlyingZulu/Bruit-Bruit-/blob/main/GRILLE-GESTES-GARAGE.md).
