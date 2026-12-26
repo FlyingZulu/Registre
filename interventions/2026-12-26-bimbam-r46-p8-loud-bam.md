@@ -12,3 +12,8 @@ Atelier assemblage/bimbam/native est la source de référence; preuves distincte
 
 
 [Atelier](https://github.com/FlyingZulu/Atelier-zulu/tree/ac48089d60654fa497fbd7a1b7a493a5448e3fc0/assemblage/bimbam) · [Garage](https://github.com/FlyingZulu/Atelier-zulu/tree/ac48089d60654fa497fbd7a1b7a493a5448e3fc0/garage/bim-bam-r46-p8-loud-bam)
+
+### Complément R46 — endurance carte native 64s
+10961 callbacks/2822912 DAC frames, 1424 gate, 36 finger drum cycles/284 events, 36 PCM/24 HYB, 6 publications LOUD, 8874 blocs LOUD actifs, pic LOUD4752, global112628/marge10636. 36 cycles loop/2453189 frames, min REC23552 et lecteur13058, 70588/141176 FNV227450200 exact audio/drain/carte exportée, 201 ACK, zero WARN/xrun/CRC/clip/starve. Test sans blackout; 12s 240ms déjà prouvé. Script e3 initial K2 sans effet puis e2 K1 (mode final SMASH50); ne pas présenter comme LOUD activé dès la capture. Un reader/REC séquentiel. FWSC Library libfile_fde3_f-7835458b79948191bda3e5e265d5eee5_49eb179c2df08191992effac39907316 et audio DAC WAV libfile_fde3_f-d00fbef8f6488191a5edde28a44c5ca7_49eb179c2df08191992effac39907316, pas firmware physique.
+
+[Preuves endurance](https://github.com/FlyingZulu/Atelier-zulu/tree/c40a33ada4fed1c25f5b6841ecadede987bbbf04/garage/bim-bam-r46-p8-loud-bam/endurance)
