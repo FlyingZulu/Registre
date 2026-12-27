@@ -2504,3 +2504,7 @@ Suite indépendante : mesurer prédiction de coût worker et limiter M4 aux tick
 ## 27/12/2026 — Scheduler 2 CPU2/MEDIA R07
 
 [Fiche intervention](https://github.com/FlyingZulu/Registre/blob/main/interventions/2026-12-27-scheduler-cpu2-media-07.md) · [Garage](https://github.com/FlyingZulu/Atelier-zulu/tree/21959bc5ab1cc2bcc005738c035b8ac7692129af/garage/zulu-scheduler/cpu2-media-r07). R34 mixte 309→0 famines; stress 901→16 après partage double, non admis; trente traces et preuves archivées. 0/1664 trames récupérées; CARD4 et Modal R14 authentifiés avec Dot, R25 BUILD et west-emu R19 restent à authentifier. EAST REC A6 sans preuve; aucun moteur produit modifié, aucun flash/APK/Redmi. S1 et Dot indépendants.
+
+
+## 27/12/2026 — Scheduler 2 R08 prévol strict média
+[Fiche](https://github.com/FlyingZulu/Registre/blob/main/interventions/2026-12-27-scheduler-cpu2-media-08-prevol.md) · [Garage](https://github.com/FlyingZulu/Atelier-zulu/tree/adfb7bf3cc72f4bdaf94cdec5ea8ce52dffeaa61/garage/zulu-scheduler/cpu2-media-r08). R25 strict historique bit exact restauré et archivé, trace18 compilée séparément, CARD4 et volume vérifiés. R19 west-emu reste dernier verrou pour A/A, pas de nouveau strict ni de gain, 1664 trames toujours manquantes m-card optionnelle. Aucun flash/APK/Redmi ni changement production.

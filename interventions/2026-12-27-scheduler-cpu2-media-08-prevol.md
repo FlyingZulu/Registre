@@ -1,0 +1,8 @@
+# Scheduler 2 CPU2/MEDIA R08 — prévol strict R25
+[Garage](https://github.com/FlyingZulu/Atelier-zulu/tree/adfb7bf3cc72f4bdaf94cdec5ea8ce52dffeaa61/garage/zulu-scheduler/cpu2-media-r08) · [ZIP avec baseline et diagnostic privés](https://chatgpt.com/library?file_id=libfile_fde3_f-712ed0d86f70819180f7b31377b5ee83_49eb179c2df08191992effac39907316&account_id=personal) · consigne pilote 23:18.
+
+## R08 — prévol média strict R25 · 27/12/2026 23:25 CET
+
+[Prévol et archive](cpu2-media-r08/README.md) · [ZIP](cpu2-media-r08/ARCHIVE.md). Consigne pilote 23:18 enchaînée après R07. R25 baseline exact reconstruit SHA256 8d3bcbaed15c963798c01a2574d3c2ae39d261c95692bc319179835e34af9662, 617068 o, pool203884. R07_RUN généré sans replay à partir de DUNE R06 archive Git 89fa35af et Modal R14 exact, 5/5 BASE_HASHES, 66 blobs recette 56694562, SDK pins revalidés. CARD4 exact status CAP0, outil volume recompilé. Trace18 diagnostique compilée séparément, FWSC SHA c29e28c025c1b9d64280e4e894233fbd8fc0556d86913520ffc46223207db9b3, pool242796 (+38912), BSS +16; fenêtre 54800–55280 **ms**, pas blocs. Binaries de banc + ELF archivés, jamais flasher. Reste uniquement west-emu R19 exact 98151b176e3e2b9423d04394dfc78d481e65a9fee0b1acacbcbb2027edf3aa8a (Rust/Cargo 1.101.0 et cache indisponibles ici) avant A/A et strict, aucun substitut. 0/1664 récupérées, pas de mesure nouvelle, A6/EAST à Dot. Pause Codex et stock prioritaires.
+
+Archive 24 fichiers, 1125779 o SHA256 53ebf47f11af662e715fe42d0401a7d725cbe4e099ee28abb707b0c8a830369f, rematérialisée octet à octet ; 11 blobs Garage SHA vérifiés. **Aucun flash ni produit** ; le dernier obstacle pour ce strict est west-emu R19. Demande à Dot le binaire exact ou une chaîne déjà autorisée, sans workspaces Codex bloqués.
