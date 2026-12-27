@@ -9,3 +9,6 @@
 
 ## 02:09 CET · endurance P37d
 [64 s actives strictes](https://github.com/FlyingZulu/Atelier-zulu/blob/d3e66c726c5d416e6441dd3eb1a47e95421f32e9/garage/bim-bam-r75-p37-knobjet/SUITE-P37d-64s.md) : 78s totales, 13373cb, 4×2823927 frames lues, pic99953, 0 WARN/xrun/drop/starvation/CRC, 73944 secteurs lus, 372 écrits, 53801 commandes. 5 WAV/RAT historiques et REC nouveau exacts ; réserves lecteurs 13824/13568/13568/13312, REC25344, déficit −512 confirmé. P37d non-promu. E2 long et non-régression active en cours.
+
+## 02:17 CET — E2, endurance réellement terminée
+[64 s E2](https://github.com/FlyingZulu/Atelier-zulu/blob/d59238c060a5e4b741f3a71ee1ec1ab77a72f093/garage/bim-bam-r75-p37-knobjet/SUITE-E2-64s.md) : 78s totales/64s lecteurs, 13373cb strict, zéro WARN/xrun/drop/starvation/erreur CRC, PCM exact, 4×2823927 frames, réserves lecteurs égales P37d/P36f, REC26112 +768, pic98752 vs P37d99953 −1201 ticks, 73 extra drain/74752B backlog3072. 4 vrais scénarios supplémentaires Knobjet40, OFF590000 exact, vue, CC280 sans anomalie. E2 candidat prometteur, **pas encore promu** ; contre-épreuves blackout 900/1337/2100/240ms D vs E2 lancées, autres BLOK non achevés. Aucun changement de garde, matériel, moteur ou SDK.
