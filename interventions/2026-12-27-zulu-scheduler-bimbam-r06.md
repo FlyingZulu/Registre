@@ -1,0 +1,3 @@
+# BIM BAM Scheduler R06 — Garage
+
+Début 2026-12-27T02:05:31+01:00, agent ChatGPT Garage. Règles, fiche, passation, journal, santé, Vigie, R05 et latest CURRENT blob 00f8f1d4 relus. R74/P36f non promu, PoW 10 boutons et Knobjet 8×5 contractuels; P35b reste témoin pour recherche isolée, pas source d'assemblage conforme. Aucun cumul AW01/AW02 (NO-GO Airwindows R02), R10 C ABI compacte (NO-GO), Repitch ou autre. R05 TUVW 125174 ticks/5 WARN, budget123264; TUVWX125100/5. Vérifier corrélation tickets et ablations exactes, préserver quatre voix, son, garde et propriétaires. Aucun changement produit/SDK/flash. État EN COURS.
