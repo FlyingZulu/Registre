@@ -1255,3 +1255,8 @@ Placement et garde conservés, nouveau test stress SNAP et historique saturé : 
 ### R09 Scheduler principal — 27 décembre 2026
 - EAST K05 H refusé : 18s, PCM/états exacts et quatre voix, mais CPU2 +400 ticks et callback +365. Aucun gain RAM, owner K05 intact.
 - WEST R34 J : brique Garage isolée positive, coût bus -6,99%, pic -4,95%, marge IRQ +4 o, PCM et état exacts ; aucune RAM persistante gagnée. H refusé (-4 o IRQ), I disasm seul. J pas admise assemblage : vérifier charge complète, vrais propriétaires KIT/SNAP/REC et quatre voix. S2 distinct, aucune addition de gains, aucun flash/APK/Redmi. [Preuves et reprise](https://github.com/FlyingZulu/Registre/blob/main/interventions/2026-12-27-scheduler-texture-r09.md) · [Dot](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8131744857).
+
+
+### R10 Scheduler principal — 27 décembre 2026
+- WEST J : R34 musical, 2333 tickets, 740352 PCM exactes, 4 voix, bus pic −6,02% et cumul −7,43%; 494/494 famines, trace légère 496→491 sans timeline identique. Borne 73/73; pas de média REC/CARD4, KIT/SNAP complet, ni admission. Oracle 360 MHz émulé seul zéro famine et PCM exactes. RAM/pool/pile identiques. Ne pas cumuler S2.
+- EAST E/F/G/H refusés : 3034 tickets et 793344 PCM stéréo exactes, 0 WARN/famine/fault/clip, 4 voix, marge CPU2 +64/+104/+124/+164 o selon variante, mais pic critique accru. Aucun gain RAM statique et aucun ajustement de garde. Nouveau parent reconstruction Dot R03 47b6a0ee distinct d'A6, pour futurs transferts positifs uniquement. Codex pause, aucun APK/flash/Redmi. [Preuves](https://github.com/FlyingZulu/Registre/blob/main/interventions/2026-12-27-scheduler-texture-r10.md) · [Dot](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8132078092).
