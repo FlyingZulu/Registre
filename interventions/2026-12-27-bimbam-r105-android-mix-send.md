@@ -15,3 +15,7 @@
 
 
 Source et archive: [R105](https://github.com/FlyingZulu/Atelier-zulu/blob/a67a662ac82ffbfcbafcff04788929e485928234/garage/bim-bam-r105-android-mix-send/CODEX.md) ; SHA256 6668cffb9586e309bf4a521092f393c72521303e83de29cca43f529ac44a0782. CI déclenchée, résultat natif à vérifier.
+
+
+### R105 APK réellement compilée — 27/12 09:03
+[CI run52078554071](https://github.com/FlyingZulu/Atelier-zulu/actions/runs/52078554071) succès, résultat 38bc139ceb85e59c7727c7cce098221c009723d0. APK 1766116 B, SHA256 504ede9e3fc4ad8f98e43ae83fd9477edccbd6082ee01fedb65634f54a3870ef, ZIP relu exact, API29 cible34 ARM64/ARMv7a signature v2; ID/versionCode R105 correct, label launcher encore R104 (corriger prochain lot). [APK privée](https://github.com/FlyingZulu/Atelier-zulu/blob/38bc139ceb85e59c7727c7cce098221c009723d0/garage/bim-bam-r105-apk-result/BimBam-R105-debug.apk) · [Library](https://chatgpt.com/library?file_id=libfile_fde3_f-5c326d721ac081919cabfe9715609cc2_49eb179c2df08191992effac39907316&account_id=personal). [Source et preuves 64s](https://github.com/FlyingZulu/Atelier-zulu/blob/a67a662ac82ffbfcbafcff04788929e485928234/garage/bim-bam-r105-android-mix-send/CODEX.md), pas de validation appareil. Les renderers authentiques R20/R21/R19 et R05 ont été récupérés sans changement (hash objets Git vérifiés) et témoins exacts R21 3291620 assertions, R20 1204086 assertions/41 callbacks stub ; état UI BimBam réel à raccorder ensuite. FM1 R100 non promu.
