@@ -2508,3 +2508,7 @@ Suite indépendante : mesurer prédiction de coût worker et limiter M4 aux tick
 
 ## 27/12/2026 — Scheduler 2 R08 prévol strict média
 [Fiche](https://github.com/FlyingZulu/Registre/blob/main/interventions/2026-12-27-scheduler-cpu2-media-08-prevol.md) · [Garage](https://github.com/FlyingZulu/Atelier-zulu/tree/adfb7bf3cc72f4bdaf94cdec5ea8ce52dffeaa61/garage/zulu-scheduler/cpu2-media-r08). R25 strict historique bit exact restauré et archivé, trace18 compilée séparément, CARD4 et volume vérifiés. R19 west-emu reste dernier verrou pour A/A, pas de nouveau strict ni de gain, 1664 trames toujours manquantes m-card optionnelle. Aucun flash/APK/Redmi ni changement production.
+
+
+## 27/12/2026 — Scheduler principal R10
+[Fiche](https://github.com/FlyingZulu/Registre/blob/main/interventions/2026-12-27-scheduler-texture-r10.md) · [Garage](https://github.com/FlyingZulu/Atelier-zulu/tree/df8d3a30cc2fadc03317467997bea72450eb6546/garage/zulu-scheduler/texture-r10) · [Dot](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8132078092). WEST J confirmé en R34 musical : bus −7,43%, 740352 PCM exactes, 4 voix, mais famines 494/494 et pas admission. EAST E/F/G/H refusés : marge pile CPU2 +64 à +164 o mais au moins un pic critique augmente; son exact, aucun gain RAM statique. R03 Dot nouveau parent autorisé pour futurs donneurs positifs, pas A6. S2 distinct, aucune modif production/flash/APK/Redmi.
