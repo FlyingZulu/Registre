@@ -1,0 +1,7 @@
+# Scheduler Zulu — consolidation des deux historiques (27/12/2026)
+
+- Intervention SZ-CONSOLIDATION-20261227-01 · agent Scheduler de consolidation dans Zulu System ; mandat direct Flying Zulu, 27 décembre 2026 à 18:31 CET (heure du message).
+- Ouverture 2026-12-27T18:32:39+01:00 (horloge constatée), statut EN COURS ; Registre main 73817cd36113615af184b44758555b5157c25e32.
+- Suite explicite à la [décision pilote de 18:24](2026-12-27-supervision-zulu-reprise-codex.md#complément-pilote-1824-cet) : un agent de consolidation reprend les deux historiques Scheduler, en coordination avec Dot ; trois Codex restent chargés de l'assemblage EAST, WEST, BimBam. Ne pas présumer que les deux anciens agents ont cessé leurs exécutions.
+- Lecture des règles Registre, fiche d'intervention, passation, journal, santé, mission Vigie, méthodes et carte Garage ; historique EAST/WEST R01–R08 et BIM/BAM/Bribri R01–R09/PCM R07 repérés dans GitHub, Notion utilisé pour retrouver les chemins et vérifier la fraîcheur. R08 E4/B3 gardés ; R09 QS strict refusé ; Compact4 candidat uniquement. Pas de modification moteur, ABI, commande, garde, budget, code produit, flash ou assemblage.
+- Première action : indexer les sources épinglées, les acquits et les refus, retrouver les résultats tardifs et établir un carnet unique de recherches dans le Garage ; Dot supervise et reçoit les informations via le Registre partagé. Aucun nouvel essai déclaré à ce stade. Synchronisation Notion via circuit habituel.
