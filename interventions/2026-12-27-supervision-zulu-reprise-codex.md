@@ -8,3 +8,6 @@ Passation BimBam dans le dépôt privé du projet : `assemblage/bimbam/CODEX-DEM
 
 ## Complément pilote 18:22 CET
 Les agents ponctuels « freelance » sont mandatés directement par Flying Zulu. Dot surveille régulièrement les apports déposés dans les espaces prévus, la Vigie, le carnet de santé et les nouvelles entrées du Registre, et vérifie leur provenance et leurs effets sur les priorités avant transmission. Aucun changement de mission des deux Scheduler ni des trois Codex.
+
+## Complément pilote 18:24 CET
+Flying Zulu va lancer dans le projet Zulu System un agent Scheduler de consolidation pour regrouper les recherches des deux chantiers existants, sans reproduire leurs preuves ni perdre les pistes. Les deux historiques restent références ; pas de supposition sur leur arrêt effectif. Les trois Codex demeurent EAST, WEST, BimBam (nouveau lancement par le pilote avec la passation). Dot supervise les travaux et transmet les acquis, suit le nouveau consolidateur dès qu'identifié. Les recherches ponctuelles restent pilotées par Flying Zulu. Aucun changement de code ni de budget.
