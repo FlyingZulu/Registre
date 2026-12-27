@@ -4,3 +4,6 @@ Scheduler [E4 trois phases valides sur court](https://github.com/FlyingZulu/Atel
 
 ## 02:35 CET — BKO3 reboot effectif
 [Preuve cold P38e](https://github.com/FlyingZulu/Atelier-zulu/blob/86fb95684470e8344df316ce8f5fb269b0d2ce2b/garage/bim-bam-r77-p38-note-checkpoint/SUITE-BKO3-COLD.md) : charge 696B seq2 valeur25 supérieure seuil16, source DIN CC80, bank1 ; aucune note fantôme au boot ou CC0. CC20 explicite : 2 NoteOn indépendants, CC123 source : les 2 NoteOff, 0 debt/active restant, 622 callbacks pic28324 sans WARN/xrun/drop/fault. P38e matrice de non-régression en cours (stress, vue, REC, 40, quad), aucune promotion ou preuve physique.
+
+## 02:38 CET — matrice P38e terminée
+[Preuves strictes](https://github.com/FlyingZulu/Atelier-zulu/blob/394905bdf691ad41c96b3a08ef4418bd09b4d79c/garage/bim-bam-r77-p38-note-checkpoint/SUITE-P38E-MATRICE.md) : 13 376 callbacks supplémentaires, zéro WARN/xrun/drop/fault/starved, 40 contrôles vrais, quatre lecteurs 335616 frames chacun et réserves 13824/13568/13568/13312, REC25856 (égales P36f), six WAV/RAT exacts. REC isolé exact réserve26368. P38e récupère les marges P38c dans cette charge; 64s et blackout P38e, BKO3 cuts, Teach/USB IN/gestes encore à qualifier. Aucun cumul E4/E5 ni promotion. 12 fichiers relus à l'identique.
