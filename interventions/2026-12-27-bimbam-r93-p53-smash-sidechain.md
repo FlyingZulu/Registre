@@ -1,0 +1,3 @@
+# BIM BAM R93 — P53b (27/12/2026)
+
+[Sources, preuves et carnet Codex](https://github.com/FlyingZulu/Atelier-zulu/tree/4a837e2cbb7c98547d53d3e0d41d1aa50bbe389b/garage/bim-bam-r93-p53-smash-sidechain). Deux Smash indépendants, sidechain inter-bus réel, ratio/attack/release/mix/loud, cache KIT compressé exact. OFF 590000 frames bit-exact ; 15685 callbacks strict, 0 WARN/drop/xrun. Réserves 13312/13312/13056/13056 REC25344 sous P40c : NO-GO promotion. Flash 404532 RAM 97860 pool 335788. 6 WAV/RAT exacts. FWSC émulateur exclusivement, aucune validation physique. Reste KIT V10, Pedalboard réel, GATE scope, OSC/GAP/Labos, FLY low tempo et marge finale, APK/firmware. Ne pas substituer de faux BLOK ni réduire les gardes.
