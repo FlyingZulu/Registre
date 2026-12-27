@@ -1,0 +1,9 @@
+# BIM BAM R132 — gardes OSC AUTO / R133 APK de test (27 décembre, 13:00 CET)
+
+R132 FWSC SHA256 eabd0f8dfdc7deb6b89a70bf18a4b2a28a83d7010c6df7e927a0fa0a897203b4. Émulation stricte à 120 BPM :
+- AUTO FM puis tentative de média A : 3 551 callbacks / 21 s, pic 97 822 ticks, 2084 blocs AUTO et 2003 changements, route directe 1/16, A non ouvert, zéro lecture/écriture et zéro WARN, starve, xrun, erreur, CRC.
+- A réellement chargé puis tentative AUTO : 3 723 callbacks / 22 s, pic 95 700, lecteur A 176 470 octets vérifiés, 291 136 consommés, réserve min 15 616, config FM conservée mais quantité0, aucun bloc AUTO/TAP. Sept refus, zéro WARN, erreur, starve/CRC, aucune écriture. Cinq WAV/RAT intacts dans chaque essai. [Preuve](https://chatgpt.com/library?file_id=libfile_fde3_f-fcce1262e04c819188da643fbb97586c_49eb179c2df08191992effac39907316&account_id=personal), SHA256 a4b2e94b8fd22df3b383613b698ae716262afd27656aa47aaf5159b8b5f8ebee.
+- GATE TREM/LOFI 64 s encore en exécution, ni admission finale ni validation physique supposée.
+
+## R133 Android
+[CI 52104065322](https://github.com/FlyingZulu/Atelier-zulu/actions/runs/52104065322) statut succès, APK réelle signée v2, SHA256 d6cbe9cf07cc9d65d0967d9827aa69965bb2e52124eedce7af1942a8a3b1e773 vérifié sur le fichier récupéré. ID com.flyingzulu.bimbam.preview.r133, version 133, API min29/target34, ARM64 et ARMv7, 2 083 736 octets. [APK de test](https://chatgpt.com/library?file_id=libfile_fde3_f-2f7b08b36d30819182a27ed35cacce49_49eb179c2df08191992effac39907316&account_id=personal), transmise au pilote. R106 reste intact; R133 provisoire, pas de validation Redmi, interruption de service KIT hôte encore possible. R134 préremplissage non admis. Tests de source restant à terminer; pas d'installation ni flash.
