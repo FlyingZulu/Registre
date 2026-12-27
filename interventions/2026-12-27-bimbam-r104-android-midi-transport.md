@@ -3,3 +3,7 @@
 FM1 R100 reste EMU ONLY non promu. Prochain raccord : Mixer SEND par piste, BIM quatre voix = un SEND et LO-FI distinct par voix, Pilox original owner, PB1/PB2/PB3, TRIGLESS sans retrigger. Ne pas inventer granulosité BAM ni DSP OSC/GAP/Sailor/Lula. 
 
 Source [R104](https://github.com/FlyingZulu/Atelier-zulu/blob/fb8f1c492fa50e8886f7c0348623d03d02328ff2/garage/bim-bam-r104-android-midi/CODEX.md). SHA 7b1a798dcb737704182d31c1e6e35913a216160858b5e1d42758567fcd0b7232. CI privée déclenchée, résultat à vérifier.
+
+
+### R104 — APK réellement compilée, 27/12
+[CI run52077431255](https://github.com/FlyingZulu/Atelier-zulu/actions/runs/52077431255) job161025957658 succès, résultat f05f854b42e62ec0edd1f21bff964da1d4519345. APK 1723468 octets, SHA256 81da248b920f8587cdc867dc1409937ce2b7455e2288e439329aea3dc591dbb6, API29 cible34 ARM64/ARMv7a signature v2. [APK privée](https://github.com/FlyingZulu/Atelier-zulu/blob/f05f854b42e62ec0edd1f21bff964da1d4519345/garage/bim-bam-r104-apk-result/BimBam-R104-debug.apk) · [Library](https://chatgpt.com/library?file_id=libfile_fde3_f-2f32554838f0819191dfbc775c368387_49eb179c2df08191992effac39907316&account_id=personal). MIDI Android réel, BMA/BKO restauration hôte. Aucun appareil Redmi/MIDI physique testé. R105 MIX/SEND en cours, FM1 R100 non promu.
