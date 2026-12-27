@@ -1,0 +1,3 @@
+# Scheduler Zulu — recherche Airwindows · AIR-20261227-01
+
+Ouverture 2026-12-27T01:34:42+01:00 (Europe/Paris), ChatGPT, périmètre documentaire/recherche seulement, demande pilote : ajouter pistes au Scheduler et approfondir. Registre main 6dd0e774c5ede8647ac1dee0c52658040d025469 ; Atelier main be082f65d9b73a12fe7f8ce71f5085a0392a897a. README, FICHE, méthodes, passation, journal et santé relus. R04 EAST/WEST et R05 BIM BAM en cours d'après leurs fiches (6dd0e774 et 746d3ffd). Ne modifier ni leurs branches ni les références WO/EO/P35b, ni le produit, SDK ou APK. Étudier provenance, architecture DSP et compatibilité, publier pistes expérimentales séparées, aucune validation ni calcul de gain supposé. Miroir via synchronisation habituelle.
