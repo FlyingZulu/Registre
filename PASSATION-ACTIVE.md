@@ -1,5 +1,9 @@
 # Passation active — 30 novembre 2026
 
+## 27 décembre 2026 — 19:44 CET : profils DSP et BOOST
+[Confirmation pilote](https://github.com/FlyingZulu/Registre/blob/bd12572fa555abe927876091dd3ddbe674fbe8a7/interventions/2026-12-27-supervision-zulu-reprise-codex.md). Reprendre le [contrat des quatre profils](https://github.com/FlyingZulu/Atelier-zulu/blob/7be7dec2422180cb31c3d22a93fa43bc6a525746/garage/zulu-dsp-manager-r01/PROFILES.md) BALANCED/SYNTH/AUDIO/MULTI (concessions explicites), à ne pas confondre avec NORMAL/BOOST stockage. USB BOOST piste d'usage la plus probable, m-card facultatif. Pas de nouveau mode ou renommage arbitraire, pas de dégradation silencieuse, aucune admission physique supposée. Les capacités et réserves doivent être qualifiées par profil réel, sans dépendance de la version de base à un accessoire.
+
+
 ## 27 décembre 2026 — 19:41 CET : référence matérielle et stockage
 [Rectification pilote](https://github.com/FlyingZulu/Registre/blob/6b09ae7cd63c48e78299ab95989b784d31b26a66/interventions/2026-12-27-supervision-zulu-reprise-codex.md) : **FM-1 d'origine sans m-card obligatoire**, aucune validation du lecteur SD additionnel. BOOST USB et m-card restent profils facultatifs à qualifier séparément ; smartphone/Bribri relais piste existante. Les bancs FatFs m-card WEST/BimBam et garde 4 lecteurs/REC conservent leur périmètre de recherche, pas une preuve du profil stock ni un prérequis d'assemblage. Vérifier fonctionnement et dépendances sans support, préserver les fonctions et gardes, remonter les limites de chaque profil au pilote. Aucun changement de code, de câblage, flash ou validation physique. Priorité aux raccords stock et preuves indépendantes du matériel optionnel.
 
