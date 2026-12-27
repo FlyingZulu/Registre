@@ -6,3 +6,6 @@
 
 ## 02:07 CET — vraie reprise marge REC, E/E2
 [Complément](https://github.com/FlyingZulu/Atelier-zulu/blob/2ebdaaf4f774a1ef58a25074116fe5d391f6f965/garage/bim-bam-r75-p37-knobjet/SUITE-SCHEDULER-E2.md). Deux essais 3982cb chacun, 0 WARN/xrun/drop/starvation/erreur CRC, PCM/WAV/RAT exacts anciens et prise nouvelle. E : 4 réserves +256 vs P36f, E2 égales P36f, REC26112 (+768 vs P37d/+256 vs P36f), pics98635/98638 vs P37d98843. E2 73 transactions réelles 74752B backlog maximal3072, une transaction bornée après service des quatre lecteurs, gardes inchangées. RAM E94976 E2 94988, aucun changement produit. Longs 64s et phases, matrice R75 complète encore à vérifier, P37d 64s en cours. **Non-promu** malgré récupération marge sur ce témoin. Reprise R76 des vrais propriétaires et conformité.
+
+## 02:09 CET · endurance P37d
+[64 s actives strictes](https://github.com/FlyingZulu/Atelier-zulu/blob/d3e66c726c5d416e6441dd3eb1a47e95421f32e9/garage/bim-bam-r75-p37-knobjet/SUITE-P37d-64s.md) : 78s totales, 13373cb, 4×2823927 frames lues, pic99953, 0 WARN/xrun/drop/starvation/CRC, 73944 secteurs lus, 372 écrits, 53801 commandes. 5 WAV/RAT historiques et REC nouveau exacts ; réserves lecteurs 13824/13568/13568/13312, REC25344, déficit −512 confirmé. P37d non-promu. E2 long et non-régression active en cours.
