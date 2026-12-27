@@ -1,5 +1,9 @@
 # Passation active — 30 novembre 2026
 
+## 27 décembre 2026 — coordination d'équipe BLOK / capsules / briques
+Décision pilote 17:50–17:52 : réemploi à chaque niveau, transferts bidirectionnels BIM/BAM/EAST/WEST et consommateurs Zulu compatibles, pas de réorientation ou doublon. [État recoupé des branches et consignes de transfert](https://github.com/FlyingZulu/Registre/blob/ab3d7b5a7684b2d3d13cb84b2ec47090c84d9b98/interventions/2026-12-27-coordination-zulu-blok-capsules-briques.md). EAST RC01+REC/A6, quatre lecteurs/SRC restent Garage selon dernière direction; WEST R26 BAM R38 trois pads avec Alpha, R25 réserve 1408/3072; MK2 owner musical encore à authentifier; Scheduler R08/R09 non cumulable; BimBam R132/R133 inchangés, R147/R148 candidats non promus. Pause de développement BimBam pendant coordination. Texture courte locale sur les deux mains + AUX externes, DynaCrush déjà commun R133; réutiliser vrais donneurs/ports. Les agents doivent remonter version et preuves consommables, pas dupliquer travaux. Ce point de coordination n'impose pas un changement produit.
+
+
 Statut : consolidation documentaire autorisée, aucun changement de code ni nouvelle APK. Cette fiche indexe les décisions existantes ; elle ne remplace pas une validation de Flying Zulu. Relire les nouvelles entrées du journal avant toute reprise.
 
 ## 26 décembre 2026 — séparation laboratoire / assemblage
