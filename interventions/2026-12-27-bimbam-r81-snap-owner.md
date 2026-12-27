@@ -1,0 +1,4 @@
+# 2026-12-27 — BIM BAM R81 / P41b–c
+Sources et preuves : https://github.com/FlyingZulu/Atelier-zulu/tree/cac4c711936151bca8f1818e5ab2736ffcc22b6a/garage/bim-bam-r81-p41-snap-native
+Raccord SNAP par KIT sur propriétaire réel, 8 ZU + 8 LU, capture sélective des 4 ports R22 et définitions PoW. P41b : 3 sauvegardes durables dans 2 kits, 1 rappel, Undo/Redo ; redémarrage 2 imports, 3 rappels, nouvelle capture BODY 84, PoW BIM A71. Deux KIT historiques intacts. OFF 590000 frames exactes. Quad 4×335616, six WAV/RAT exacts mais baisse de réserves (13568/13312/13312/13056, REC 25344) : candidat refusé pour promotion, P40c référence.
+P41c : -1488 B RAM vs P41b (95804/98304), +1168 B pool (335788/344064), build réussi ; essais stricts en cours. Aucun flash, aucune validation Redmi ni FM-1 physique. SET définitif, Undo 16, FLY audio et assemblage final restent ouverts.
