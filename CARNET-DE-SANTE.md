@@ -1231,3 +1231,7 @@ Vrai candidat texture PR4, trois copies Garage : placement mémoire et garde con
 
 ### 2026-12-27 · 21:17 CET — Scheduler RAM/TEXTURE R05
 Placement et garde conservés, nouveau test stress SNAP et historique saturé : PCM bit-exact, quatre voix BIM et BAM réellement sollicitées, aucun starve sur le banc. Pile CPU2 stable entre variantes R05, différence R02 antérieure non close. Deux KIT natifs côté propriétaire (hôte FatFs) après redémarrage, huit banques GATE et manifeste, Undo/Redo, grades et rejet de banque corrompue vérifiés ; pas de média PCM/REC/lecteurs ni carte physique, aucune certification FM-1/Redmi. Variante SNAP reste candidate (pics locaux mixtes), capture groupée refusée, pas de nouveau transfert moteur. Aucun flash, strict64, doublon CPU2/MEDIA. [Retour privé Dot/Codex](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8129545293). Miroir Notion via circuit habituel.
+
+
+### 2026-12-27 · 22:02 CET — Scheduler RAM/TEXTURE R06
+[Preuves](https://github.com/FlyingZulu/Atelier-zulu/tree/140c5e50648d456f80949e836dff636e14527d03/garage/zulu-scheduler/texture-r06) · [Dot](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8130400421). Gain SRAM R02 conservé, garde8192, libre12440 o. V 0 WARN, PCM/48 commandes/4+4 exacts, CPU2 pile +52 o mais pic local +96 ticks et R02 split PCM divergent : **candidat non admis**. KIT natif média et Redmi non testés, R05 full KIT hôte non répété. Aucun changement de production. Prochain : divergence R02 et maxima locaux.
