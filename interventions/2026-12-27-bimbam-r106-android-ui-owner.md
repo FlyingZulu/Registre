@@ -16,3 +16,7 @@ Contre-épreuve owner R105 (64 secondes, 12000 callbacks) avec publication UI ac
 
 
 Source et archive: [R106](https://github.com/FlyingZulu/Atelier-zulu/blob/b0411d52433e580de9d577a183c19ac86297f7e2/garage/bim-bam-r106-android-ui-owner/CODEX.md) ; SHA256 ab68439f415ecde8616174e519ca83c6c7dbc8895d418572d8e2587f78b0f61e. CI déclenchée, résultat natif à vérifier.
+
+
+### R106 APK réellement compilée — 27/12 09:13
+[CI run52079589767](https://github.com/FlyingZulu/Atelier-zulu/actions/runs/52079589767) succès, résultat 84fe0b278d967b8993b8912716783cb0e15bf4fd. APK 2076344 B, SHA256 025746bc0f6e6efdfddd7bf8854dae2833b86b19e6fa0229e9daf45cc3ab9e5c, ZIP relu exact, API29 cible34 ARM64/ARMv7a signature v2, label R106 confirmé. [APK privée](https://github.com/FlyingZulu/Atelier-zulu/blob/84fe0b278d967b8993b8912716783cb0e15bf4fd/garage/bim-bam-r106-apk-result/BimBam-R106-debug.apk) · [Library](https://chatgpt.com/library?file_id=libfile_fde3_f-e088a3e56e308191a04ab2b2b28ac7d0_49eb179c2df08191992effac39907316&account_id=personal). [Source et preuves 64s](https://github.com/FlyingZulu/Atelier-zulu/blob/b0411d52433e580de9d577a183c19ac86297f7e2/garage/bim-bam-r106-android-ui-owner/CODEX.md), pas de validation appareil. R100 FM1 non promu. Piste native à isoler: SDK coop authentique APP_STORE_BOUNCE1 (gain théorique 3584 octets BSS, backup interdit), APP_CANVAS_PX et découpage pixel exact du diagnostic 144→84+60 (gain théorique 28800 pool). Tester séparément, ne pas annoncer gain cible avant build et garde quad strict.
