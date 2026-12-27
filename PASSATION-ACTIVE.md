@@ -1,5 +1,9 @@
 # Passation active — 30 novembre 2026
 
+## 27 décembre 2026 — 18:17–18:21 CET : pilotage commun
+[Décision de supervision et reprise Codex](https://github.com/FlyingZulu/Registre/blob/a4488be724ce859327dc5200186bd644ea0c725b/interventions/2026-12-27-supervision-zulu-reprise-codex.md). 3 Codex assemblage (EAST, WEST, BimBam), 2 Scheduler maintenus (EAST/WEST, BIM/BAM/Bribri), Dot supervise et mutualise les recherches, pilote décide. Point d'entrée BimBam dans Atelier-zulu/bimbam : `assemblage/bimbam/CODEX-DEMARRAGE.md`. Ce point met fin à la reprise de développement parallèle par Dot ; préassemblages inchangés, pas de promotion. Relire priorités timecodées et carnets avant chaque intervention, réutiliser BLOK/capsules/briques, partager les preuves et refus. Suivre les trois chantiers via leurs branches, tickets et PR ; remonter les vrais conflits et avancer sur les points indépendants.
+
+
 ## 27 décembre 2026 — coordination d'équipe BLOK / capsules / briques
 Décision pilote 17:50–17:52 : réemploi à chaque niveau, transferts bidirectionnels BIM/BAM/EAST/WEST et consommateurs Zulu compatibles, pas de réorientation ou doublon. [État recoupé des branches et consignes de transfert](https://github.com/FlyingZulu/Registre/blob/ab3d7b5a7684b2d3d13cb84b2ec47090c84d9b98/interventions/2026-12-27-coordination-zulu-blok-capsules-briques.md). EAST RC01+REC/A6, quatre lecteurs/SRC restent Garage selon dernière direction; WEST R26 BAM R38 trois pads avec Alpha, R25 réserve 1408/3072; MK2 owner musical encore à authentifier; Scheduler R08/R09 non cumulable; BimBam R132/R133 inchangés, R147/R148 candidats non promus. Pause de développement BimBam pendant coordination. Texture courte locale sur les deux mains + AUX externes, DynaCrush déjà commun R133; réutiliser vrais donneurs/ports. Les agents doivent remonter version et preuves consommables, pas dupliquer travaux. Ce point de coordination n'impose pas un changement produit.
 
