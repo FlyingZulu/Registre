@@ -1,0 +1,3 @@
+# Zulu Repitch commun R01 — en cours
+
+2026-12-27 01:51 CET · agent Garage · GO recherche du pilote, pas de modification produit. R65/P27b `f5b92ea8d4992fd5844329010e3e61ef69c3dfbd`, P35b `d060bab9efc640c6d722f6f5bbc158329d350b92`, WO/EO conservés. Registre README, passation, journal, santé, mission, méthodes et carte Garage consultés. Chantiers Scheduler R04 EAST/WEST, R05 BIM BAM et Bribri PCM indépendants, non cumulés. Recherche isolée quatre lecteurs et REC, FX témoin, réserves et coût hôte; pas de preuve native sans propriétaires et runtime. Erreur initiale 404 sur chemin Garage des headers : corrigé vers assemblage/bimbam/native/core au commit épinglé, aucune écriture produit. Miroir Notion en attente.
