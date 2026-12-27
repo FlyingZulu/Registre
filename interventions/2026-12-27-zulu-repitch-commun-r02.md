@@ -1,0 +1,2 @@
+# Zulu Repitch R02 — ouverture
+2026-12-27 01:59 CET · Garage, agent ChatGPT · feu vert pilote recherche isolée WEST et Bruit!Bruit! MK2, 4 lecteurs/REC/FX, 64 s, CPU2/DSP/RAM, sans promotion. Parent R01 271e3d7e675de7f9e3ac9c60570d8bf396dd6f0c ; Registre, santé et passation consultés, Scheduler R04 ea7fc1bc2f3173203dc55f9ac4365bd7e1617fca, Airwindows R02 non promu, WO conservé. Pas de cumul, ni modification produit, ni flash. Vérifier accès au runtime exact et owners avant essais ; distinguer banc témoin et produit.
