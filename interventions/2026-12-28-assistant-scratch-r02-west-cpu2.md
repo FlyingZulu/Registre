@@ -1,0 +1,11 @@
+# 28/12/2026 — Assistant optimisation P2 WEST, scratch R02
+
+**NON ADMIS — mesures émulateur Garage, aucun fichier produit modifié.**
+
+[Codex](https://github.com/FlyingZulu/Atelier-zulu/pull/2#issuecomment-8144821059) confirme que R42 est le seul pin stock retenu, R45 et REC/Shift non admis/hors cumul. [S2](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8144901054) confirme aucun lot A/B P2 et conserve R21 FatFs/ACK stock sans injection de retard worker. R45 (4fe16ab39…) audit statique sur 12 blobs authentifiés : rhythm.inc/texture_bus.c/capture.c identiques, apply_fx/app_render identiques, Keyjet touche ingress/GATE ; durée de vie scratch identifiable mais aucun link/rejeu R45.
+
+R02 complément inédit, paire courte strict 4,2 s R42/P2 avec sondes symétriques et délai injecté. 381 dispatchs, 368 résultats acceptés, 13 replis CPU0, 2 blocs à 4 BAM, Ring/Phaser, un STOP, 128 ACK, REC 32768 trames/réserve13568, zéro famine/WARN/CRIT/CRC/faute. Link −2048 B, pool204004 constant ; hors sonde R01 intact. Max calcul CPU2 normal **42782→43148 (+366 ticks24)**, calcul retardé 42464→42390, dispatch→wait retour accepté 70242→70016, retrait ancien 138284→138358, wait SDK seule 269→240 /111→65, fallback CPU0 42968→43027 et callback 124186→124424 (+238). PCM 184576 trames exact. WAV WET complet non exact : toutes 32768 trames à offset zéro différentes ; recouvrement exact de 32512 trames à décalage 256 (diagnostic, aucun trim, aucune attribution causale, pas de contrôle non instrumenté de même scène). Admission refusée, aucun −2048 B crédité produit, R01 reste historique limité, R42 repli. Aucun effet sur gestes ou maîtres. Ne pas répéter R02/R01, ni variante de placement ni travail S2. Dot arbitre, attente base admise et instrumentation non perturbatrice si nouvelle hypothèse. Pas de FM-1 physique, APK ou Redmi.
+
+- [Garage rapport](https://github.com/FlyingZulu/Atelier-zulu/blob/ce9f47d23f4f26dc9ada16af8b27c407e9f89442/garage/zulu-scheduler/assistant-scratch-r02/README.md)
+- [Mesures/hashes](https://github.com/FlyingZulu/Atelier-zulu/blob/e1252706c4215570687ac1c1a4e6f738630d898e/garage/zulu-scheduler/assistant-scratch-r02/evidence.json)
+- [Reproduction archivée](https://github.com/FlyingZulu/Atelier-zulu/blob/ff2f17d4b4ea5f4e96c7efc66dee805e7773c2d9/garage/zulu-scheduler/assistant-scratch-r02/REPRO.md)
