@@ -1,0 +1,11 @@
+# Quantize REC — Global / Swing
+## Demande pilote, 28/12/2026 (CET)
+13:38:46–13:39:13 : Quantize REC dans Global, avec réglages de Swing. 13:40:24 : « On devrait pouvoir choisir le niveau de quantize » (inspiration samplers/loopers). Cette demande est distincte du PRE REC réservé aux APK et Bruit!Bruit! (13:09 puis 13:23). Aucun pré-buffer FM-1.
+## Maîtres et état
+- [GLO R02](https://github.com/FlyingZulu/FZuluTek/blob/d5e1fe63b2a6e6aac14af1ca12a9029a93790cdc/garage/east-west-emu/glo-r02/README.md) : entrée Swing dédiée ; non quantifié préservé.
+- [Bruit!Bruit! décision antérieure](https://chatgpt.com/c/6b0e8ab5-9404-83ed-9006-d9232a47b73e?messageId=bbb2156f-2451-441e-bf67-6dde130a9459) : timing joué par défaut, quantification à la prise sur activation volontaire. Son placement REC Master antérieur ne fixe pas celui du FM-1.
+- [Koala Tempo](https://manual.koalasampler.com/mobile/5-sequence/#53-tempo-menu) : division de grille et LIVE distincts ; ne pas lui attribuer à tort une force en pourcentage.
+## Proposition technique Dot (à qualifier, non admission)
+- GLO : Swing, Quantize REC (OFF par défaut), division, force réglable 0–100 %. 0 conserve timing exact, 50 rapproche de moitié, 100 grille. Grille swing existante, pas appliquer le Swing deux fois ; triolets uniquement selon grille définie. Paramètres persistants selon propriétaire GLO authentique, pas nouvelle adresse.
+- Le jeu live, les prises antérieures et les événements non ciblés restent inchangés. Réutiliser propriétaire horloge/événements GATE, pas second séquenceur. Déclenchements Note On/Off, longueur/gate et P-locks, bords de boucle, tempo et wrap : vérifier les invariants historiques, ne pas réinventer les gestes. REC officiel au relâchement non consommé après préparation ; aucun changement de latence ou d'origine d'enregistrement PCM. Pour LOOP AUDIO, respecter la fenêtre de lecture quantifiée et la queue originale ; pas de quantification destructive du son ni force MIDI appliquée au PCM sans autre validation.
+- Priorité : assemblage, pas de régression. Banc léger hors callback, coût statique/peak CPU et preuve OFF bit-exact avant toute admission, no auto-réduction RAM/PCM. S1 R29 est une étude, aucune concession de capacité admise. R57 protégé. Maintenir les quatre voix et tous les gestes. 
