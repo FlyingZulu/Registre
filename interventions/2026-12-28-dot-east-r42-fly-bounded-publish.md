@@ -1,0 +1,5 @@
+# EAST Dot R42 — publication bornée FLY
+28/12/2026 04:46 CET — Garage, candidat isolé, pas de promotion produit.
+
+[Sources et preuves](https://github.com/FlyingZulu/East-Zulu/tree/af6b3787a50fed2adbe86324acf45ea3dfb85b3d/garage/dot-east-r42-fly-bounded-publish). Parent R36, exact FWSC. Publication PCM24_SEG <=8 positions en fin de callback; listes denses propriétaire foreground inchangé. Pas de scan PCM, nouvelle attente, allocation, réduction window ni modification du son.
+120 BPM : PCM et REC exacts, 119040 frames FLY, 1 publication 1022 ticks/2 positions, pic129348. 90 BPM : exact, 1 publication 1005 ticks/4 positions, pic129776. 60 BPM : refus historique de FLY sous REC, prise et PCM exacts. Dense 120 : propriétaire foreground, exact, pic131206 contre130705. PoW ancien court exact, pic138021. Zéro late/famine sur tous ces scénarios. RAM96856 (+16), pool277520, image428200. R36 conservée; endurance et cumul non démontrés. ZIP EAST-Dot-R42-FLY-Bounded-Publish-Garage.zip sha256 79d9899fd777cfb7ecac260af915b2c116af01c95c03cd8d17d5f574384da768. Aucun test matériel.
