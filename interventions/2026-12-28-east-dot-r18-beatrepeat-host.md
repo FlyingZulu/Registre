@@ -1,0 +1,2 @@
+# Beat Repeat R18 — 28/12/2026 01:43 CET
+[Sources et oracle](https://github.com/FlyingZulu/East-Zulu/tree/3612ef37f6ac71f1f74b05dfe79911307c4464bd/garage/dot-east-r18-beatrepeat-host). Capsule FWD/REV/MIX 52 B, histoire préexistante 4096 sans copie, condition exclusive à raccorder, 99 cas valides et 36 refus longueur sur 3 taux/BPM 60–180. 19800 cycles, dérive cumulée <1 trame, source intacte. 1/16 à120 sur 44,1k dépasse, refus; 1/32 tient. Pas de remplacement ID historiques, pas de validation native.
