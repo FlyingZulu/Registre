@@ -1,0 +1,2 @@
+# 2026-12-28 08:13 CET — EAST R57 PoW/HOME/REC/FLY OFF
+[Preuves et runner](https://github.com/FlyingZulu/East-Zulu/tree/4953e2c738b5e33f0ef027ba3482c7fe788d4102/garage/dot-east-r57-off-pow-home). Binaire R57 inchangé. PoW 9s PCM exact R54b, 5 starts, pic136042/139264. HOME REC FLY 12s PCM+prise 32768 frames exact R54b, HOME 4/15/108/4, fenêtre119040, pic127802. 4BIM et zéro late/bad/famine. R54b reste référence cumulative; FREE66 et PoW66 à compléter. Aucun changement produit, flash/APK, validation physique ou gain matériel supposé. Ne remplace aucune validation antérieure.
