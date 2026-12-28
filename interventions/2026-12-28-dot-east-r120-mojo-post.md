@@ -1,0 +1,12 @@
+# EAST R120 — MOJO POST, qualification Garage 28/12/2026 20:53 CET
+Parent R119d (6825b939), décision pilote LFO/Tools 20:44. Donneur exact BimBam R132 `light_pedal.c/h` et licence, MOJO K1 BIT/K2 HOLD/K3 LEVEL/K4 MOJO conservés; pas les autres modèles dont les paramètres ou formes sont dépassés. POST sur vrai bus synthé EAST avant mix BIM/Looper, conformément au routage R25/R36. Scratch stéréo CPU0 existant, coefficients préparés au démarrage, fade de 64 trames du donneur, aucun nouveau chemin REC. CC31=3 est seulement une sonde Garage, paramètres 50/50/50/50 de banc; pas d'affectation façade, pas de commande produit, pas de sauvegarde pedalboard revendiquée. Phaser et Ring inchangés.
+
+## Résultat
+Candidat borné admis dans l'assemblage Garage (pas firmware final, pas FM-1 physique, pas validation sonore nouvelle). 11 témoins historiques R119d strictement identiques sur PCM, états, notes, prises, liens et protections; seules mesures de temps de calcul et temps hôte changent. MOJO actif 16 s, 705024 trames, 4 BIM, 4 lecteurs, cinquième REC WET : 875 blocs, 1 ON/1 OFF confirmés, 0 refus, 45/45, 194 wraps, 5 prises intègres, quatre premières prises bit-exactes, cinquième volontairement modifiée par traitement WET à même taille 14848 octets. 0 late/starved/fault. Pic 132841/139264 ticks (6423 ticks de marge = 267.6 µs), traitement maximum 14264 ticks. OFF 121507 ticks vs 121217 parent (PCM strict). Pire des autres témoins 126533 ticks; +192 B statiques (95560), pool inchangé 278096 B, contigu 212480 B après cinq prises. FWSC 2168d7d9fef145b03eba7cccfbb30d4949f946f554c2246ef057535dbc8d3358. Pas de cumul d'autres pédales admis sur cette preuve; marge serrée. Repli R119d exact.
+
+## Suite
+Raccorder commandes et sauvegarde de la vraie façade seulement sur donneur/contrat authentique. Aucun modèle ancien substitué aux quatre paramètres R25; pas de Trem/Pan dégradé. Les coûts réels doivent être confrontés à S1 et aux budgets, pas d'APK intermédiaire. Les rapports sont ceux du banc natif émulé et non de la cible matérielle.
+
+## Passation
+Sources et preuves : https://github.com/FlyingZulu/East-Zulu/tree/656a9d464d11a9d6edc5d63268a1aad067ea4efd/garage/dot-east-r120-mojo-post
+Archive privée EAST-Dot-R120-Source-Checkpoint.zip, 483898 octets, SHA256 a4961ceabfeea8e2c2c8c4eaa5eedc7e84df4273b052b714eba8f00c06835430. Accessible dans Library, aucun code SDK ni audio brut diffusé.
