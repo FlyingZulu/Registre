@@ -1,0 +1,3 @@
+# 28 décembre 2026 23:39 CET — palier adaptatif
+
+Flying Zulu précise « Ou bien plutôt adaptatif ». Dot recommande la sélection adaptative à la préparation REC : durée attendue si connue, RAM contiguë disponible, profil, garde DSP, destination, choix manuel prioritaire. 5 s repère et non seuil obligé ; jauge affiche format et durée possible avant REC. BFP7 32 kHz premier candidat, 22,05 kHz seconde qualité candidate. Pas de changement silencieux en cours de prise ; adaptation intra-prise distincte à qualifier si nécessaire, aucun écrasement, aucune recompression ancienne. Un refus/action explicite si pas de marge. Cette direction guide R06, sans admission de codec ni seuil définitif. [Consigne](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8166619017).
