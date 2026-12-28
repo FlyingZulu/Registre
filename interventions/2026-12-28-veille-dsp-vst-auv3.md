@@ -1,0 +1,2 @@
+# Veille DSP légère — 28/12/2026 01:38 CET
+ChatGPT, mandat pilote. [Dossier Scheduler](https://github.com/FlyingZulu/Atelier-zulu/blob/686cd1dad91d5ae713eff13625c7b735b13502fc/garage/zulu-scheduler/veille-dsp-vst-auv3-20261228.md). Règles, parité et journal S1 R16/S2 R12 consultés. DaisySP/MDA/Soundpipe/AudioKit : pistes index/coefficients/états locaux et groupes résonateurs, pas de substitution sonore, pas de répétition des bancs existants. P0 parité/assemblage inchangé. Aucun code produit, mesure, APK, flash ni test Redmi. Notion miroir non confirmé.
