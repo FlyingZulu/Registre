@@ -15,3 +15,5 @@
 - **EXCEPTION EXPLICITE : MOJO et tous les drives constitutifs des moteurs de synthèse restent propres à leurs moteurs**, notamment leurs réglages/lois, identité et parcours. Ne pas déplacer MOJO dans Pedalboard. Ne pas assimiler un drive de synthèse à un traitement générique. Ce classement est décidé par Flying Zulu ; l'admission, les nombres d'instances, la migration et l'économie restent à qualifier. Aucune suppression ni portage produit aujourd'hui.
 
 17:36 CET — précision pilote : inclure également **Chorus** dans le catalogue Pedalboard commun, selon les mêmes règles que Ring Mod / Phaser. Vérifier propriétaire exact, taps, caractéristique sonore et coût réel (buffer éventuel) ; pas de nouvelle instance ni suppression automatique, MOJO et drives moteurs inchangés.
+
+17:37 CET — trémolo également proposé par le pilote pour la banque commune. Conserver intégralement le donneur maître R38/R39, ses six formes, anti-clic, anciens réglages et taps, ne jamais substituer le candidat R04 sinus seul refusé ni refaire les recherches. Classement candidat, admission/migration conditionnelle ; pas de doublon.
