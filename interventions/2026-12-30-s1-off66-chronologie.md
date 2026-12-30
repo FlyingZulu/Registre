@@ -1,0 +1,10 @@
+# 30/12/2026 — S1 : clôture de la revue chronologique OFF66 (933ab26e)
+
+Mandats Astra [#8224384299](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8224384299) / [#8224582693](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8224582693). [Dossier Garage 4/4 fichiers relus à l'identique](https://github.com/FlyingZulu/Atelier-zulu/tree/f8eb9461f589d805030c22e375dbb0b7bd6aa75f/garage/zulu-scheduler/east-off66-chronology-review). Lecture exclusive des captures et ELF existants R83 et 933, aucune exécution/build ou modification produit/SDK. Aucun doublon avec Astra, WEST, S2, SPARSE.
+
+- Identité stimulus, 2910976 trames ; 2429446 exactes depuis zéro ; premier écart 9490+6 (-1 LSB/canal), 377253 trames différentes. Zéro demi-tampon perdu ; quatre voix, 5 prises, 8 liens exacts sur rapports existants. Refus PCM de 933 maintenu (même si pic 120819).
+- Ring MIDI : 231/231 consommés, aucun overflow, 64/64 derniers paquets correspondent exactement au stimulus ; 55075/55315 ms ordinals 199/200, slots 7/8 exacts. Aucun horodatage de publication/consommation inspectable dans les deux ELF.
+- RAM arrêtée en callback dans les deux : in_audio=1, east.div +7, main_y/phase/historiques filtre différents ; états BIM/GATED/REC sélectionnés identiques. Les positions d'arrêt et le temps écoulé interdisent de conclure à une première cause interne.
+- Premier observable PCM, premier état interne inconnu : pas de trace ciblée d'IRQ, publication/dépilage, ordre direct/GATED et offsets au bloc. Hypothèse d'ordre de consommation seulement, aucun retiming ni correction. Le dossier contient script hors ligne, sommes et relevé complet.
+
+[Astra #8225019258](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8225019258) confirme le **nouveau** 92ce0ab6 avec OFF66 exact (0 trame différente) et ON20 132350 ticks24, marge 6914 ; Lot10 est confié à Codex EAST. La conclusion sur l'ancien SHA ne suspend pas ce nouveau jalon. S1 en réserve, aucun rejeu, aucun crédit RAM Looper ni DSP supplémentaire imputable à S1. Aucun essai Redmi dans ce lot documentaire.
