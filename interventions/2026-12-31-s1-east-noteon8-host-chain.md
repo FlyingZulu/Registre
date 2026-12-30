@@ -1,0 +1,5 @@
+# S1 — EAST NoteOn8 — 31/12/2026
+
+Mandat Astra/Dot : issue Atelier-zulu #5, dispatch [8237894226](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8237894226). Aucun doublon avec S2/WEST/CHOKE.
+
+[Preuves et protocole complet Garage](https://github.com/FlyingZulu/Atelier-zulu/blob/e57fea04d057ae5b2e326af8747d9bb3c7f18733/garage/zulu-scheduler/east-noteon8-host-chain-20261231/README.md). R121 ELF authentifié, rustc historique 1.101.0 (4fe83d837), recette retrouvée, reconstruction source-only et trois empreintes R62 concordantes. Options strictes : JIT et loop-skip désactivés effectivement par le mode strict ; skip-idle périphérique conservé. Pas d'assertion de neutralité dynamique. Premier blocage : compilateur et archives core/isa/SD exacts absents du workspace ; oracle START/front66/gardes/skips exacts incomplet. Aucune compilation, aucun lancement de FWSC, aucun essai déjà qualifié répété. Réserve RAM et DSP du Lot10 conservées comme référence, candidate non admise. Aucun moteur ni firmware modifié. Pas de nouveau gain mesuré ni de validation matérielle. Attente arbitrage Astra sur chaîne authentique et observateur hôte.
