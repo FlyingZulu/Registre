@@ -1,0 +1,7 @@
+# 31/12/2026 00:33 Paris — S2 CPU2/MEDIA, WEST STOP R101/R139
+
+Mandat Dot [dispatch nuit](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8237894226). Reprise strictement lecture seule, sans doublon avec Astra/S1. [Audit exact et table PC/RAM]( https://github.com/FlyingZulu/Atelier-zulu/blob/e7db6a338b6d55f677da9cde7f290bdbd1fefe53/garage/zulu-scheduler/west-r101-r139-stop-observation/README.md ).
+
+Deux ELF vérifiés SHA256 R101 db92576c… / R139 3e644740… ; table physique et remap authentifiés. Scan PA6 colonne 10 → anti-rebond 2 appuis / 8 relâchements → store physique 0x1000 PC 0200cd4e / 0200d7c4 → lecture transport plus remap 0x400 callsite 02006faa / 02007562 → front previous_buttons → STOP 02007322 / 02007a4c → view.stops stores 02005cac / 02005f10, ACK ALNK 0200c240 / 0200ccb6. Miroir GATE et tick séparés. R139 ajoute une lecture du propriétaire KIT avant décision et dans le test repos ; cause du décalage non attribuée.
+
+Les fenêtres antérieures Astra confirment STOP DMA482→483, PCM trame 123648, +18,78µs phase TIMER5 relative ALNK. Pas de nouvelle mesure ni lecture redondante des logs. Aucun rejouage, build, modification SDK, firmware, retiming, flash, carte, changement de loi ou protection. Aucune nouvelle preuve WET/CPU2 ou validation Redmi ; R101 conservé et R139 archivé NO-GO, acquis de placement conservé. Arbitrage Astra/Claude : prévol observateur host neutre, opération effective et PC/callsite/half ; stop si neutralité non prouvable. Aucun deuxième candidat.
