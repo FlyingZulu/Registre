@@ -297,3 +297,6 @@ Pilote rappelle code knobs : K1 turquoise, K2 orange, K3 rose, K4 jaune, indépe
 
 ### 21:14 CET — VOICE R02 reçu favorablement
 Pilote répond « Bien 👍🏼 » au comparatif R02 repos/geste. Conserver cette direction graphique et les quatre couleurs/états. Aucune validation native ni choix de mapping, ni effet sur les sources audio, sur la foi de la maquette.
+
+### 21:15–21:16 CET — jauge élastique R03, nouvelle épaisseur proposée
+Pilote demande à épaissir encore la jauge. [Comparatif R03](https://chatgpt.com/library?file_id=libfile_fde3_f-88f87bce263c81918fef5706acde885c_49eb179c2df08191992effac39907316&account_id=personal) : 1,6 → 2,3 px natifs, +44 % ; rayon, indicateur, secteur et plafond tous inchangés. [JS](https://github.com/FlyingZulu/Atelier-zulu/blob/a9fa0d0ce638093ca7620924d22ef5e85a31875d/garage/dot-snap-kit-grilles-r01/render-osc-knob-states-r03.js), [Python](https://github.com/FlyingZulu/Atelier-zulu/blob/a9fa0d0ce638093ca7620924d22ef5e85a31875d/garage/dot-snap-kit-grilles-r01/render-osc-knob-states-r03.py). 44 pixels modifiés au repos (77..102/137..143) et 54 au geste (75..104/134..141) sur corps 240×194. Le reste est exact. Reprise transversale seulement après retour pilote, aucune mesure native ni changement audio. Ne pas modifier style des autres commandes.
