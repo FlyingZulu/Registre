@@ -94,3 +94,7 @@ Pilote questionne la pertinence d'une voix dédiée MODS sur FM1 (sorties sonore
 
 ### 16:32 CET — ordre des tranches Mixer (décision pilote)
 **EAST/WEST → BIM/BAM → MODS → LOOP → MASTER L/R.** Inversion visuelle des positions 2 et 3 du Mixer R14 validé, sans autre redesign. Préserver couleurs propres des tranches, valeurs/identités/assignations, P-locks/SNAP/KIT et routage (ne pas permuter identifiants par index). En navigation horizontale, les quatre commandes correspondent à l'ordre de présentation confirmé ; vérifier propriétaire et gestes avant raccord, aucun changement DSP ni produit à ce stade. MODS audio proposition conditionnelle du 16:31, pas de suppression de tranche.
+
+
+### 16:33 CET — polarité des pictogrammes Mixer
+Pilote préfère les icônes **blanches sur fond coloré**, lisibilité meilleure ; sélection = passage en négatif selon la convention existante. Cohérent avec [cassette LOOP SEND validée](https://chatgpt.com/c/6b21ca27-7f00-83eb-b69c-98ac1f973d50?messageId=6f36d828-95d9-5954-bf4a-90e428272225), blanc sur noir et négatif sur ligne sélectionnée. Ne pas assombrir automatiquement les pictos des tranches en fonctionnement normal ; conserver le contraste des valeurs numériques, VU et couleurs de rôle distincts. Inversion de la sélection, pas changement d'identité ni de valeur. R14 confirmé, ordre 16:32, rien d'autre modifié.
