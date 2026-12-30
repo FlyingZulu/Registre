@@ -1,0 +1,8 @@
+**S1 R81 — clôture du discriminant EAST premier ACK (30/12/2026)**
+
+Mandat #8216811246 / #8216838111. Donneur WEST R121 authentifié (10 fragments, SHA observateur exact). 5 FWSC/ELF R79/R80 × 2, 10/10 gardes non-intrusion, 5/5 traces répétées identiques ; les deux Lot6 identiques entre eux. 
+- Devant le front 66, retour rendu R174 +3,985 µs ; Lot6 +0,252 µs ; Lot7 c949 -7,262 µs et d79 -5,196 µs (négatif = après). Fenêtre fetch ACK→lecture suivante R174 +3,820…+3,814 µs, Lot6 +0,0865…+0,0807 µs ; les deux Lot7 entièrement après le front. Le rendu lui-même revient en retard. R122 hook ACK non requis : aucune fenêtre ne chevauche le front. Pas de timestamp bus physique revendiqué.
+- Dans le modèle strict, surcoût rendu Lot7 vs Lot6 +9615 et +16800 subticks, dont +9600 et +16800 attribuables aux misses XIP (4/7 misses ; résidu +15/0). Chaîne post-rendu identique. Ce n'est pas une preuve matérielle.
+- R174 et Lot6 102 blocs/0 xrun ; Lot7 101/1. PCM et compteurs R61/R62 inchangés par l'observateur. Aucun moteur, assemblage, voix, KIT/SNAP/Undo retouché ; banc de démarrage, non nouvelle qualification musicale.
+- Verdict : R174/Lot6 distincts ; Lot6 fragile, Lot7 toujours refusé. Lot8 non rejoué (aucune décision changée), R122 inutile selon critère Dot. Aucun gain RAM/DSP revendiqué.
+- [Dossier Garage immuable](https://github.com/FlyingZulu/Atelier-zulu/tree/df1b365a396ccc8a5bcecdd518a222026fc00780/garage/zulu-scheduler/boot-r81-east-first-ack) : README, résultats 10 passages, analyse, traces complètes normalisées en 8 fragments SHA-256, 12/12 fichiers relus à l'identique sur GitHub. Attente du prochain mandat, pas de régression introduite.
