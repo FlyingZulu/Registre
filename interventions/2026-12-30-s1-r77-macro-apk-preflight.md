@@ -1,0 +1,6 @@
+# S1 R77 — 30/12/2026 03:34 CET — REFUS
+Mandat Dot #8207301379/#8207311712. [Garage, patch et preuves](https://github.com/FlyingZulu/Atelier-zulu/tree/1fb8245c6355c0d646d6289aaf268bdc978b7e78/garage/zulu-scheduler/ram-r77-macro-apk-preflight). R174 exact, un seul candidat, pas de nouveau moteur/mapping/UI ni SDK/flash. R101 inchangé.
+
+125 B d'états macro retirés ; 224 B probes, mc_bank 320, ecx_macro_extra 256, ecx_saved 992 conservés. Validateurs, copies, direct pitch 100/101, identité mcp_white KIT conservés. Refus macro diagnostique uniquement ; signalement utilisateur et persistance d'anciens KIT non qualifiés.
+
+Lien stat 98204→98124 (80 B nets), flash525280→519696 (-5584), pool293848/ramtext3668 inchangés. Strict mixed 16,5s, 727296f exactes, 5 prises/liens exacts, 0 late/starved/fault. MAIS PCM 9af99c2e→747bb37a, pic137443→137787 ticks (seuil139264), marge1821→1477. **0 B/0 ticks admis**. Refus ferme : ne pas relancer, pas de cumul, pas de greffe. KIT/SNAP/Undo/Redo/piles/anciens champs et UI non entièrement qualifiés car arrêt au premier garde négatif. R174 seul maître. P0 assemblage prioritaire, aucune recherche de remplissage. Aucun essai Redmi demandé. Miroir Notion au synchroniseur.
