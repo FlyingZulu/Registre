@@ -359,3 +359,5 @@ Pilote demande épaissir le tracé. Courbe unique : **2 px au repos et segments 
 
 ### ENV EAST R03 (21:50 CET)
 Pilote souhaite bandeau enveloppe discret en haut. Ajouter ENVELOPE au centre du corps, Zulu Hand 12, fond charbon, sous-ligne fine, 65×18 natif (x87–151/y2–19). Courbes, knobs, valeurs et bandeaux permanents inchangés ; zéro différence hors titre. [Aperçu](https://chatgpt.com/library?file_id=libfile_fde3_f-43310c0dd3788191875dc7b69ba6a922_49eb179c2df08191992effac39907316&account_id=personal), [script](https://github.com/FlyingZulu/Atelier-zulu/blob/ed111afb79479d3cbd16511125a7745cfcc3bdd4/garage/dot-snap-kit-grilles-r01/render-env-title-r03.py). R02 validé ; R03 livré, à confirmer.
+
+**Validation finale ENV R03 21:52 CET** : Flying Zulu confirme « Validé » après précision orthographe anglaise ENVELOPE (un P), cohérente avec ATTACK/DECAY/SUSTAIN/RELEASE. Maître graphique R03 adopté, R02 conservé dessous. Utiliser sur pages similaires, titres/units authentiques, ne pas confondre enveloppe d'amplitude EAST, contour WEST et modulations Tools. 
