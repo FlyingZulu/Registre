@@ -106,3 +106,7 @@ Pilote préfère les icônes **blanches sur fond coloré**, lisibilité meilleur
 
 ### 16:34:45 CET — correction de périmètre pilote (prévaut sur 16:33–16:34)
 Le pilote précise que ses remarques sur blanc/noir et inversion de la totalité de la case concernent **uniquement la Patch Bay Brain** (les smileys), PAS le Mixer. Les deux entrées précédentes sont donc à lire comme règles Patch Bay : connecté normal smiley blanc sur fond coloré, inactif atténué, sélection case entière en négatif (fond ivoire, pictogramme noir). Préserver pictos originaux, couleurs source, absence de confusion activité/sélection, à appliquer au vrai maître FM1 restant à récupérer. **Mixer R14 reste inchangé dans son graphisme et sa polarité validés** ; seul ordre 16:32 EAST/WEST → BIM/BAM → MODS → LOOP → MASTER est la modification concernant le Mixer. Aucun nouveau dessin ni code.
+
+
+### 16:35:11 CET — clarification finale (annule la confusion de 16:34:45)
+Pilote : « Non, non, je parlais bien du mixeur là. » Les règles blanc sur fond coloré et case entière en négatif à la sélection concernent **bien le Mixer**. R14 confirmé, ordre EAST/WEST → BIM/BAM → MODS → LOOP → MASTER. Ne pas imposer cette nouvelle polarité à Brain/Patch Bay ; la décision authentique pour Brain demeure smiley à chaque connexion, dernière source graphique à retrouver. Ne pas modifier les autres éléments de la façade. 
