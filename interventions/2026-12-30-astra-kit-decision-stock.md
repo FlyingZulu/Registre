@@ -1,0 +1,5 @@
+# FM-1 d’origine · décision KIT
+
+[WEST, preuves du banc hôte](https://github.com/FlyingZulu/Atelier-zulu/tree/c9c212b11069674c75a8fabb7f41d3d79535695d/garage/astra-west-virgin-pile-480/pin/decision/). 256 masques synthétiques acceptés, 256 réutilisations et 573 erreurs refusées par configuration. Cible et résolution Finger encore simulées. Aucun gain RAM ou DSP produit revendiqué. R101 inchangé. [S1 a pris la résolution Finger](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8227767794).
+
+[EAST, mandat de démarrage à froid](https://github.com/FlyingZulu/East-Zulu/issues/1#issuecomment-8227719519). La preuve historique sur 58ad7a94 refuse la capture sans ouverture préalable de PoW. Le succès après ouverture ne valide pas le démarrage sans visite. Le donneur local contient une dépendance aux emplacements PoW et au tampon partagé. Conserver les gardes et l’absence d’activation d’effet.
