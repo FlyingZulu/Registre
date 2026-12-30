@@ -98,3 +98,7 @@ Pilote questionne la pertinence d'une voix dédiée MODS sur FM1 (sorties sonore
 
 ### 16:33 CET — polarité des pictogrammes Mixer
 Pilote préfère les icônes **blanches sur fond coloré**, lisibilité meilleure ; sélection = passage en négatif selon la convention existante. Cohérent avec [cassette LOOP SEND validée](https://chatgpt.com/c/6b21ca27-7f00-83eb-b69c-98ac1f973d50?messageId=6f36d828-95d9-5954-bf4a-90e428272225), blanc sur noir et négatif sur ligne sélectionnée. Ne pas assombrir automatiquement les pictos des tranches en fonctionnement normal ; conserver le contraste des valeurs numériques, VU et couleurs de rôle distincts. Inversion de la sélection, pas changement d'identité ni de valeur. R14 confirmé, ordre 16:32, rien d'autre modifié.
+
+
+### 16:34 CET — contraste case sélectionnée (accord pilote)
+« Top » après proposition Dot : **inverser toute la case à la sélection**, fond ivoire et pictogramme noir ; hors sélection pictogramme blanc lorsqu'actif sur fond de couleur, atténué lorsqu'inactif. Distinguer sélection et activité, pas de pictogramme noir sur aplat coloré sombre. Respecter niveaux/valeurs réels, couleurs de rôle, grille R14 et ordre recent. Aucun changement de geste ni de code produit.
