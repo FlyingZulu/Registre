@@ -1,0 +1,24 @@
+# Budget des décisions Liquide — 30/12/2026, 03:20 CET
+Demande pilote : « Combien rapportent les dernières décisions ? » Lecture seule des preuves et des deux ELF conservés. Ne pas additionner RAM statique, pool, stockage, flash, DSP et dépenses évitées ; aucune nouvelle modification produit.
+
+## FINGY/THUMB réservés aux APK — inventaire actuel mesuré sur ELF
+EAST R174 FWSC e336b38e3a60b809276041edece106211c523a3ecdfe6e8dbc86bee0c65460e5 (SHA vérifié), ELF 686b5c26a86113df92d3075300d4b3b10b2e8ebfd50025d0c5fc4d8dd8fdc7d3, `readelf -sW` :
+- `.bss` macro `mc_*`, `mcp_*` état/capture/édition =125 B, probes `probe_mc`, `probe_mcp`, `probe_mcp_cap`, `probe_rnd`, `probe_thumb` =224 B, total349 B identifiés. Probes pourraient être retirées d'une version release indépendamment ; ce n'est pas forcément le gain lié à la suppression de macros.
+- `.pool` `mc_bank` =320 B (5×64), `ecx_macro_extra` =256 B (4×64), total576 B. Les 64 B de `ecx_record.macro` embarqués dans KIT/stage ne sont pas inclus dans ce compte, **aucun crédit de mémoire KIT**.
+- 925 B d'objets identifiés =349+576, pas économie nette. Garder données/ABI historiques au rappel/export, ne pas effacer l'ancien contenu ; `ecx_macro_extra` est une vraie sauvegarde KIT. Le delta de lien peut différer. 125 B + un pool actif éventuellement recyclé seulement après owner et compatibilité, état des gardes. 
+- 3082 B de fonctions nommées `mc_*`/`mcp_*` dans .text, incluant validateurs KIT, hors fonctions inlinées/partagées ; pas gain flash mesuré. `mcp_service` conditionnel au callback et capture/édition, macro R101 historique transactions 2136/1799ticks24 (~89/75µs) via événement, pas par sample. Retirer un moteur inactif ne libère pas son plein DSP en continu. 
+- WEST R101 ELF db92576c2b1386f9fc81526c40c4873fa997f0d0bfaa2d74b1fd63a71a869ee0 : aucune instance nommée mc/mcp/FINGY/THUMB. `R22_MACRO` dans raccord/snap/zu_lu représente une provenance commune, ne pas retirer ces ports utilisés par SNAP/ZULU. Aucun gain RAM WEST directement attribuable au retrait d'un moteur non raccordé.
+- Stat EAST100 B libre, pool328 après gardes : même un petit delta vaut la peine, mais test de placement indispensable (S1 R75 refus 480 B). [Décision](https://github.com/FlyingZulu/Registre/blob/6a21e1b1c3992627c1ed5c39219548456d817e97/interventions/2026-12-30-dot-macros-fingy-thumb-apk.md).
+
+## Autres décisions, scope des résultats
+| Décision | Quantité | Statut |
+|---|---|---|
+| Pedalboard 2×3 | 3×148 = 444 B d'états évités si neuf alloués ; 96029→62000 ticks24 (-35,43%, 1,418ms) de 9 à 6 actifs, banc PB01 isolé | Pas neuf instances actuellement liées, 0 B produit admis. Six actives/9 emplacements 61923 ticks : ce sont les effets actifs qui coûtent. |
+| Voix polyvalentes | éviter 3 autres états EAST de 976 B =2928 B ; WEST 3×548=1644 B, ou 2640 B avec SRC séparés | Réemploi auxiliaire, pas poly homogène ni delta réel. |
+| EAST BFP7 32 kHz | 49664→32336 B sur cinq prises, 17328 B =34,89% ; durée moteur inchangée | vrai owner R169, qualification R174 en émulation, ne pas additionner avec pool statique |
+| Palier BFP7 22,05 kHz | 5 s 141276→97320 B, -43956 B (-31,11%) | Calcul exact géométrie BFP7, pas nouveau stock global ni dégradation automatique |
+| SPARSE / TAPE | R01/R02 16 pages locales sur942 → journal coté1864 vs image106472, dense109280 > image ; deux images + scratch max4,224s32 /6,133s22 /8,454s16 avec 4 anciennes EAST | Banc isolé, 0 octet/trame produit admis. Refus dense/feedback et owners/ACK à traiter. |
+| S1 RAM | R75 480 B au lien refus musical ; mutualisation scratch224 B théorique | 0 net admis |
+| FX lourd intégral APK | Plate22k 25008 B & BBD22k 25610 B évités par non allocation de nouveau gros effet | Pas RAM libérée car non alloués ; préserver signatures/remix existants conditionnels. |
+
+Sources : [PB01](https://github.com/FlyingZulu/Registre/blob/f538198aa0ba2045f76fed0ea73ebf0ec52c1b02/interventions/2026-12-29-scheduler-pb01-rack-2x3.md), [R169](https://github.com/FlyingZulu/Registre/blob/54fa5b9dff9a9c124813136f84bdd5e304b72d91/interventions/2026-12-29-dot-east-r169-bfp7-prequalification.md), [Liquide R02](https://github.com/FlyingZulu/Atelier-zulu/blob/73fbbe83d41ecfb0116e4d8d21764280d9b3f77a/specs/FM1-ZULU-ARCHITECTURE-LIQUIDE-R02-RELEVE-20261230.md), [TAPE R01/R02](https://github.com/FlyingZulu/Registre/blob/79d05b0e8fb6cec4e7aaa31532b91e047c639400/interventions/2026-12-30-zulu-looper-tape-r01-r02.md). P0 assemblage sur vrais maîtres, Pedalboard/Tools/LFO/ENV/Labos + ARP/Turing. Priorité au delta réel et produit jouable, ne pas ouvrir plusieurs chantiers concurrents.
