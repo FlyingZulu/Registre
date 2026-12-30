@@ -41,3 +41,20 @@ Sources exactes : [R20 lab_texture.h](https://github.com/FlyingZulu/FZuluTek/blo
 4. Si nécessaire seulement, proposer photo comparative fidèle des simplifications (pas de recréation). Le pilote tranche toute différence visible avant raccord. Aucun gain RAM, DSP ou flash natif admis ici.
 
 **Recommandation Dot :** conserver la charte ; réduire d'abord le coût des données et des boucles, pas la personnalité ni les éléments fonctionnels. Les grands titres, textures Labos et rerenders de zones hors bande sont les vraies cibles. Les icônes de 20×20, Casio, indications de jeu et contours fins ont beaucoup de valeur pour peu de données.
+
+## Complément R04 — 30 décembre, revue design efficace
+
+Demande pilote : repenser l’efficacité visuelle de FM1 sans dénaturer la charte ; revue ensemble avant changement esthétique. Pas de modification produit.
+
+Sur le vrai source R20 `ui_r20.c` (blob 7a5528d719b5f8085c21eb294e9cd522b886b2ee) et 9 textures (blob d3d90f47b1d5f21d45ac7f60852a7b66fa1a5929), calcul géométrique conservateur : le fond texture est écrasé par titre (16 px), rectangle du graphe XY et, en détail, quatre rectangles de libellés. Ne pas écarter les cadrans car les paramètres peuvent être absents. Préserver toutes les écritures ultérieures et coordonnées globales. Remplacer la division d'index horizontal avec accumulateur de reste entier, résultat exact.
+
+| disposition | texels écran tentés | restant après exclusion des aplats | baisse |
+|---|---:|---:|---:|
+| 236×190 détail | 44840 | 17004 | 62.08% |
+| 116×190 | 22040 | 14156 | 35.77% |
+| 116×93 | 10788 | 6692 | 37.97% |
+| 236×93 | 21948 | 11132 | 49.28% |
+
+Contrôle modèle sur les neuf textures et 4 dispositions : 896544 pixels, zéro différence des valeurs RGB565 restantes ou sur aplats constants. Pas un test complet du renderer, pas un chiffre DSP mesuré. Les recouvrements indépendants du signal et des paramètres permettent aussi, sur les quatre dispositions actuelles uniquement, de ne lire que 1726/2304 texels source par texture : 578 jamais visibles ; 9771 B palette+indices5bit au lieu de 13022 (3251 B bruts, avant indexation des 67 intervalles de lignes et coût de décodage). Ne pas compter ce gain sans représentation effectivement testée ; plus fragile à une évolution des dispositions, préférer d'abord saut des pixels occultés, palette exacte et clipping de bande.
+
+Direction visuelle proposée : mêmes silhouette, typo, couleurs, motifs d'identification ; priorité aux informations vivantes réellement utiles (paramètres, modulation, VU, XY), décor fixe; potentiel version texture latérale plus discrète en FM1, détail intégral APK. Ne pas simplifier sans comparaison à la source ni accord. Ordre revue avec pilote : Labos/Pedalboard, Brain/Mixer, LFO/Tools, puis jeu/transport. Anciennes planches R12 fournies à nouveau étiquetées rendus de banc, pas produit. Astra démontre −55.67% octets DMA via zones modifiées sur son R111 indépendant ; PCM/STOP toujours divergents. Pas de duplication S1/S2. Prompt Claude ciblé sur consommation des commandes vs coût LCD, avec faits R83/R125/R111 et preuve canvas R101; transmis au pilote, pas à Claude directement.
