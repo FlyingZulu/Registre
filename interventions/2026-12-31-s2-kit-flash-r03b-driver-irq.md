@@ -1,0 +1,8 @@
+# 31/12/2026 — Scheduler 2 / Astra-Dot : R03b driver flash, IRQ et CPU2
+Mandat #8239908966 et #8239939323. [Preuves Garage relues exactes](https://github.com/FlyingZulu/Atelier-zulu/blob/2aa2c5660529d1a4a433d524b62f8bdc2048f4f5/garage/zulu-scheduler/kit-flash-r03b-driver-irq-r101-20261231/README.md), blob c9450bf277b403e1e79f9177eb3ec1884ae525a3.
+- R12/BSP : 14 blobs exacts, désassemblage ELF WEST R101 exact, 109/109 sources déjà authentifiées. Pas de nouvelle exécution.
+- Premier blocage neuf : timeout SPI non remonté par fl_tx/fl_rx, confirmé ELF R101 01c00c60–78 → retour rc=0. Erreur silencieuse possible (pas observée matériellement), interdit de transférer preuve R03b hôte à ce driver sans contrat vérifié. UNKNOWN sans ACK ni retry aveugle.
+- CPU2 attente sous ICFG masqué seuil nominal 8 ms puis retrait possible ; période moitié DMA 5,805 ms. ACK stockage ≠ travail DSP achevé. Cache/SFC et SPI non bornés globalement, program/erase synchrones, SAVE panel lié efface abuf DMA 4096 o. WCET IRQ/flash non établi, pas de mesure charge réelle nouvelle.
+- Projection du cas nominal fixture 3588 o : SAVE 81 entrées (64 READ, 16 PROGRAM, 1 ERASE), LOAD 47 READ. Pas de conversion en WCET. Corpus hôte existant intact.
+- R101 uniquement OBJ_PANEL ; aucune autorisation secteur KIT. R101 maître, R139 NO-GO. S1 garde le stage, WEST garde STOP. Aucune greffe, build, flash/SD, aucun nouveau test, aucun moteur modifié ; 0 crédit RAM/DSP, non-régression dynamique non mesurée.
+- Suite soumise à Astra/Dot : contrat driver explicite et observation non intrusive sous mandat séparé ; codec & bail S1 et autorisation secteur restent indépendants.
