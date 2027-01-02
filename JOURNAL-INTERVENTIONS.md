@@ -2804,3 +2804,7 @@ Départ Atelier 1058ea6b, Registre 00c8b421. Clôture documentaire Atelier 526b7
 ## 2027-01-02 · Astra · WEST R181 · ASTRA-W-KS-01
 
 [Garage et preuves](https://github.com/FlyingZulu/Atelier-zulu/blob/3d96837b65418f68e46af106d0b6d8bcf85f0119/garage/astra-west-kit-snap-r01-20270102/README.md) · [Retour Dot/WEST](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8311112109). Reconstruction propre, KIT puis SNAP isolés, 606 valeurs KIT, 72 paires silencieuses et 72 attaques exactes avec cible injectée. Cas de refus et échecs du banc documentés. Aucune migration réelle de KIT démontrée. BGT1 en attente. Aucun changement produit, flash ou validation physique. Miroir en attente.
+
+## 2027-01-02 · Dot · certification avant publication R02
+
+[Décision de méthode et suivi](interventions/2027-01-02-dot-certification-publication-r02.md). 15/15 contre-tests H, B8 exclue. Porte disponible, intégration CI réelle et contrôle indépendant des preuves en attente ; aucun produit certifié.
