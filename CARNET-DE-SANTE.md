@@ -1645,3 +1645,7 @@ Hôte R101 (109/109) : patch réversible deux déclarations, reutilisation rhyth
 ## 02/01/2027 · ASTRA-LIAISON-R03
 
 [Preuves](https://github.com/FlyingZulu/Atelier-zulu/blob/54b2418d2378b94484e513ec02084d30ecc134fe/assemblage/astra-r03-liaison-20270102/README.md) · [Garage](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8312222574). Contrat workspace sans commit incompatible avec la base R02. Copie H corrigée, deux provenances sur le pont WEST FM1 synthétique et quatre refus. R10 masques vérifiés hors transaction. Canal de remise, sélection SNAP et couple binaire à démontrer. Aucun certificat ni produit. Miroir en attente.
+
+## 02/01/2027 · ASTRA-R04-RELAIS
+
+[Contre-recette et limites](https://github.com/FlyingZulu/Atelier-zulu/blob/e19331a764ffe0638117cd0e9c969cf2b93e6cef/assemblage/astra-r04-relais-20270102/README.md) · [Retour Garage](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8312769250). Pont 18 parcours additionnels et 36 refus H, deux intégrations de remise synthétique. WEST R182 sources exactes, contrôle ELF à compléter, huit pixels R183 reproduits hors cible, MIX/SNAP/LFO ouverts. EAST A lean protégé et MP2 à qualifier. APK sans nouvelle livraison. Aucun certificat ni flash. Miroir en attente.
