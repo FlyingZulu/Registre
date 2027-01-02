@@ -2812,3 +2812,5 @@ Départ Atelier 1058ea6b, Registre 00c8b421. Clôture documentaire Atelier 526b7
 ## 2027-01-02 · Dot · procédure de travail avec agents externes
 
 Décision Flying Zulu 17h43 CET : conserver une procédure réutilisable dans l’Atelier. [Méthode canonique](https://github.com/FlyingZulu/Atelier-zulu/blob/main/methodes/AGENTS-EXTERNES.md) : mission ciblée, ZIP minimal autonome et vérifié, transfert autorisé via le pilote, revue indépendante, retour et raccord par le propriétaire, certification avant livraison. Aucune intervention sur les moteurs.
+
+Complément 17h45 CET : le pilote exige de consigner tous les retours méthodologiques et techniques utiles. Capitalisation obligatoire dans les fiches canoniques existantes, avec provenance, état de preuve et limites ; [Techniques](https://github.com/FlyingZulu/Atelier-zulu/blob/main/methodes/TECHNIQUES-TEST-ASSEMBLAGE.md) pour les méthodes, [Grimoire](https://github.com/FlyingZulu/Atelier-zulu/blob/main/ressources/GRIMOIRE-ZULU.md) pour les recettes, Garage pour les preuves. Les acquis des dernières contre-expertises sont indexés ; aucune greffe produit.
