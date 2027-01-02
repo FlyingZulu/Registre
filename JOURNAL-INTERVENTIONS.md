@@ -2808,3 +2808,7 @@ Départ Atelier 1058ea6b, Registre 00c8b421. Clôture documentaire Atelier 526b7
 ## 2027-01-02 · Dot · certification avant publication R02
 
 [Décision de méthode et suivi](interventions/2027-01-02-dot-certification-publication-r02.md). 15/15 contre-tests H, B8 exclue. Porte disponible, intégration CI réelle et contrôle indépendant des preuves en attente ; aucun produit certifié.
+
+## 2027-01-02 · Dot · procédure de travail avec agents externes
+
+Décision Flying Zulu 17h43 CET : conserver une procédure réutilisable dans l’Atelier. [Méthode canonique](https://github.com/FlyingZulu/Atelier-zulu/blob/main/methodes/AGENTS-EXTERNES.md) : mission ciblée, ZIP minimal autonome et vérifié, transfert autorisé via le pilote, revue indépendante, retour et raccord par le propriétaire, certification avant livraison. Aucune intervention sur les moteurs.
