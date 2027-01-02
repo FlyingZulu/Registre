@@ -1641,3 +1641,7 @@ Hôte R101 (109/109) : patch réversible deux déclarations, reutilisation rhyth
 ## 2027-01-02 · Astra · WEST R181 · ASTRA-W-KS-01
 
 [Garage et preuves](https://github.com/FlyingZulu/Atelier-zulu/blob/3d96837b65418f68e46af106d0b6d8bcf85f0119/garage/astra-west-kit-snap-r01-20270102/README.md) · [Retour Dot/WEST](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8311112109). Défaut reproduit au rappel des six bases Modal. KIT seul exact sur hôte, 288 scènes. SNAP ouvert côté sélection physique, huit essais sans offre. Contrôler pool, pile, DSP et couple ELF/FWSC avant émulation. Aucun changement produit, flash ou validation physique. Miroir en attente.
+
+## 02/01/2027 · ASTRA-LIAISON-R03
+
+[Preuves](https://github.com/FlyingZulu/Atelier-zulu/blob/54b2418d2378b94484e513ec02084d30ecc134fe/assemblage/astra-r03-liaison-20270102/README.md) · [Garage](https://github.com/FlyingZulu/Atelier-zulu/issues/5#issuecomment-8312222574). Contrat workspace sans commit incompatible avec la base R02. Copie H corrigée, deux provenances sur le pont WEST FM1 synthétique et quatre refus. R10 masques vérifiés hors transaction. Canal de remise, sélection SNAP et couple binaire à démontrer. Aucun certificat ni produit. Miroir en attente.
